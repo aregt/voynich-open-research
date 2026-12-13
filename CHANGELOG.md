@@ -1,6 +1,20 @@
 # Changelog / Değişiklik günlüğü
 
-## Unreleased — V5.3 · Gate 1.2 pending / bekleniyor
+## Unreleased — V6.0 WP-6.2 · Gate 2.2 pending / bekleniyor
+
+- Gate 2.1 P1: fail-closed ledger (`"x"`), context managers with `aborted` status and `error`/`abort` entries; neutral `semantic_env` in the BECDA adapter and an honest `neural_allowed` manifest field. P2: `ReplayEngine.learn(date)`, rule routes counted as abstentions, wider hygiene test, ADR-002 figure 1,519, AGENTS.md status, no local workspace paths.
+- Clean A–Z Old Turkic lexicon from Clauson, Dirim and Starling (7,638 keys). The A/E share falls from 79.38 % to 16.95 %. The ATA words stay in a separate layer. Lexicon profile in `results/v6_0_lossless/`.
+- Exp03: lossless four-profile comparison on Development and Validation, with hash-chained ledgers, replay and a byte-identical rerun. v5-legacy reaches 3+ letter roots in 10.01 % of tokens; the single rotation sample control-rotated reaches them in 22.25 % (not fully budget-matched; no evidence for V5, random-assignment test deferred to V6.1). BECDA CLI flag ready. EN/TR report.
+- Gate 2.1 P1: üzerine yazmayan defter (`"x"`), `aborted` durumu ve `error`/`abort` kayıtlarıyla bağlam yöneticileri; BECDA adaptöründe nötr `semantic_env` ve doğru `neural_allowed` alanı. P2: `ReplayEngine.learn(date)`, kural yollarının çekimserlik sayılması, genişletilmiş hijyen testi, ADR-002'de 1.519, AGENTS.md durumu, yerel çalışma yolları temizlendi.
+- Clauson, Dirim ve Starling'den temiz A–Z Eski Türkçe sözlük (7.638 anahtar). A/E payı %79,38'den %16,95'e indi. ATA kelimeleri ayrı katmanda kalır. Sözlük profili `results/v6_0_lossless/` içinde.
+- Exp03: Development ve Validation üzerinde kayıpsız dört profil karşılaştırması; özet zincirli defterler, yeniden oynatma ve bayt düzeyinde aynı yeniden koşu. v5-legacy tokenların %10,01'inde 3+ harfli köke ulaşır; tek kaydırma örneği control-rotated %22,25'inde ulaşır (tam bütçe eşli değil; V5 için kanıt yok, rastgele atama sınaması V6.1'e bırakıldı). BECDA CLI bayrağı hazır. EN/TR rapor.
+
+## V6.0 WP-6.1 — 05fc535 · Gate 2.1 PASS WITH NOTES / notlu geçti
+
+- ADR-002: lossless sign engine with three provenance layers, Top-K and search freedom, open DecisionEngine protocol, BECDA HTTP /v2 adapter, hash-chained JSONL Evidence Ledger with Record–Replay, HoldoutGuard. DR-002 EN/TR summary.
+- ADR-002: üç köken katmanlı kayıpsız işaret motoru, Top-K ve arama serbestliği, açık DecisionEngine protokolü, BECDA HTTP /v2 adaptörü, özet zincirli JSONL Kanıt Defteri ve Kayıt–Yeniden Oynatma, HoldoutGuard. DR-002 EN/TR özeti.
+
+## v5.3.0 — 0654a51 · Gate 1.2
 
 - Reversible transcription records, rule provenance, loss and branching audit, bifolio lock and English DR-001 summary. Independent review pending.
 - Kayıpsız kayıt şeması, kural kökeni, kayıp ve dallanma denetimi, bifolio kilidi ve İngilizce DR-001 özeti. Bağımsız inceleme bekleniyor.

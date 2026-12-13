@@ -21,6 +21,6 @@ A, aynı sayıda ses alternatifi taşıyan işaretlerin eşlemelerini değiştir
 
 A, %5 eşiğini geçmedi. B'de gözlemi yakalayan koşu çıkmadı. Bu sonuç işaret sırasına duyarlılığı gösterir. Karşılaştırmalı dil testi yapılmadı. Üç folyo önceden görülmüş, kontroller keşifseldir. Oranlar çeviri doğruluğu ölçmez. Eski koşuların yalnız özetleri mevcut. Sözlük kusurları ve harf kaybı bilerek korundu. %92 uyum ve SOV sonucu doğrulanamadı.
 
-V5.2 ve V5.3 için workspace/deep_research/DR-001-green-sources-and-voynich-transcriptions.md mevcut. Doğrulanmamış bu belge analize alınmadı.
+V5.2 ve V5.3 için yerel DR-001 derin araştırma belgesi (dağıtılmaz) mevcut. Doğrulanmamış bu belge analize alınmadı.
 
 [JSON](../../results/v5_1_baseline/baseline.json) · [CSV](../../results/v5_1_baseline/runs.csv) · [Audit](v5-1-claim-audit.md)

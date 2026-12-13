@@ -1,6 +1,6 @@
 # DR-001 · Kaynak adayları ve fiziksel gruplama
 
-Kaynak belge `workspace/deep_research/DR-001-green-sources-and-voynich-transcriptions.md` (yerel). Aşağıdaki sınıflar belgenin önerileridir. Dış URL’ler, sürüm bilgileri, lisans beyanları ve panel eşlemeleri bağımsız doğrulanmadı. Bazı bağlantılar satır sonlarında parçalanmış. Bu özet yeniden dağıtım izni vermez. V5.2’ye yeni transkripsiyon alınmadı.
+Kaynak belge yerel DR-001 derin araştırma belgesidir (dağıtılmaz). Aşağıdaki sınıflar belgenin önerileridir. Dış URL’ler, sürüm bilgileri, lisans beyanları ve panel eşlemeleri bağımsız doğrulanmadı. Bazı bağlantılar satır sonlarında parçalanmış. Bu özet yeniden dağıtım izni vermez. V5.2’ye yeni transkripsiyon alınmadı.
 
 | DR-001 sınıfı | Adaylar | Proje kararı |
 |---|---|---|

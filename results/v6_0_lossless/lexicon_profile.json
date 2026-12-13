@@ -1,0 +1,241 @@
+{
+  "a_e_share": {
+    "a_e": 1295,
+    "keys": 7638,
+    "share": 0.169547
+  },
+  "by_family_a_e_share": {
+    "clauson_family": {
+      "a_e": 1276,
+      "keys": 7302,
+      "share": 0.174747
+    },
+    "starling": {
+      "a_e": 140,
+      "keys": 1074,
+      "share": 0.130354
+    }
+  },
+  "entries": 7638,
+  "families": {
+    "clauson_family": 6564,
+    "clauson_family+starling": 738,
+    "starling": 336
+  },
+  "initial_az": {
+    "A": 792,
+    "B": 758,
+    "C": 367,
+    "D": 29,
+    "E": 503,
+    "G": 27,
+    "H": 2,
+    "I": 296,
+    "J": 1,
+    "K": 1339,
+    "L": 13,
+    "M": 79,
+    "N": 20,
+    "O": 467,
+    "P": 10,
+    "R": 2,
+    "S": 881,
+    "T": 772,
+    "U": 412,
+    "V": 5,
+    "W": 2,
+    "X": 15,
+    "Y": 842,
+    "Z": 4
+  },
+  "initial_letter": {
+    "a": 792,
+    "b": 758,
+    "c": 10,
+    "d": 29,
+    "e": 503,
+    "g": 21,
+    "h": 2,
+    "i": 210,
+    "j": 1,
+    "k": 1339,
+    "l": 13,
+    "m": 79,
+    "n": 18,
+    "o": 209,
+    "p": 10,
+    "r": 2,
+    "s": 804,
+    "t": 772,
+    "u": 248,
+    "v": 5,
+    "w": 2,
+    "x": 15,
+    "y": 842,
+    "z": 4,
+    "ç": 357,
+    "ö": 258,
+    "ü": 164,
+    "ğ": 6,
+    "ı": 86,
+    "ŋ": 2,
+    "ş": 77
+  },
+  "input_sha256": {
+    "data/330933 (1)_entries.json": "744eb8f31d3633112f618d906b6933d0f7125e87824b53f435098afe9404adbe",
+    "data/330933_entries.json": "f19a34015621db234b3ec79df487b8231315eb75a971ff8e4b30aa026bdeaace",
+    "data/EtymologicalDictionary/clauson_edt.csv": "4c8179802552298141137cbe7e51c2cc2082659f8f6aa3449087deec45d0c6f7",
+    "src/ata_dictionary_v5.py": "2df0dc4a4d7401c07d4c2d3993c70dffbd28b94729480fbd5a135dac02e81ecd",
+    "starling_turkic_etymology.json": "0f0fbbfa728f1581a45db492c2ecaa7b846c81680b3a88255d568499dd1579c1"
+  },
+  "lexicon_sha256": "21ec0f4c1f0d79ee057f42dc54f410fe8e829b4c076a5eaf2ab9ffd9538407a6",
+  "normalization": {
+    "common": {
+      "q": "k",
+      "ä": "e",
+      "é": "e",
+      "î": "i",
+      "ï": "ı",
+      "ñ": "n",
+      "ā": "a",
+      "č": "ç",
+      "ē": "e",
+      "ī": "i",
+      "ĭ": "ı",
+      "ō": "o",
+      "ś": "s",
+      "š": "ş",
+      "ū": "u",
+      "ž": "j",
+      "ə": "e",
+      "ɣ": "ğ",
+      "ɨ": "ı",
+      "ḏ": "d",
+      "ṣ": "s",
+      "ṭ": "t",
+      "ẓ": "z"
+    },
+    "dirim_only": {
+      "ġ": "g"
+    },
+    "remove": [
+      "homonym number prefix",
+      "':' length mark",
+      "'-' verb or morpheme hyphen"
+    ],
+    "starling_only": {
+      "j": "y"
+    },
+    "valid": "[a-zçğıöşüŋ]+"
+  },
+  "origins": {
+    "clauson_edt": 5581,
+    "clauson_edt+dirim_330933": 751,
+    "clauson_edt+dirim_330933+starling_old_turkic": 104,
+    "clauson_edt+starling_old_turkic": 619,
+    "dirim_330933": 232,
+    "dirim_330933+starling_old_turkic": 15,
+    "starling_old_turkic": 336
+  },
+  "root_length": {
+    "1": 13,
+    "10": 39,
+    "11+": 34,
+    "2": 146,
+    "3": 636,
+    "4": 1189,
+    "5": 2496,
+    "6": 1597,
+    "7": 726,
+    "8": 622,
+    "9": 140
+  },
+  "schema": "voynich-lexicon-profile/1",
+  "sources": {
+    "ata_hypothesis_manual": {
+      "family": "ata_hypothesis_manual",
+      "in_clean_lexicon": false,
+      "layer": "separate",
+      "overlap_with_clean_keys": 23,
+      "words": 33
+    },
+    "clauson_edt": {
+      "accepted_forms": 9031,
+      "family": "clauson_family",
+      "legacy_regex": {
+        "legacy_missed": 4284,
+        "legacy_prefix_cut": 4005,
+        "legacy_same": 742
+      },
+      "new_keys": 7055,
+      "reasons": {
+        "accepted_lines": 8921,
+        "century_numeral": 56,
+        "cross_reference_or_prose": 4876,
+        "front_matter_page": 3,
+        "inside_quotation": 803,
+        "reconstructed_form": 272,
+        "slash_variant_lines": 104,
+        "unmarked_ascii_form": 765
+      },
+      "repeated_keys": 1976
+    },
+    "dirim_330933": {
+      "accepted_forms": 2300,
+      "distinct_keys": 1102,
+      "family": "clauson_family",
+      "new_keys": 247,
+      "reasons": {
+        "330933 (1)_entries.json": {
+          "accepted_forms": 1146,
+          "comma_variant_rows": 1,
+          "no_letters": 1,
+          "non_lexical_chars": 1,
+          "outside_thesis_scope": 8,
+          "space_inside": 1,
+          "stray_parenthesis_removed": 2,
+          "ya_da_alternate": 2
+        },
+        "330933_entries.json": {
+          "accepted_forms": 1154,
+          "comma_variant_rows": 1,
+          "no_letters": 1,
+          "non_lexical_chars": 1,
+          "outside_thesis_scope": 8,
+          "space_inside": 3,
+          "stray_parenthesis_removed": 2,
+          "ya_da_alternate": 2
+        }
+      },
+      "repeated_keys": 1198,
+      "shared_with_clauson": 855
+    },
+    "starling_old_turkic": {
+      "accepted_forms": 1201,
+      "distinct_keys": 1074,
+      "family": "starling",
+      "new_keys": 336,
+      "reasons": {
+        "accepted_forms": 1201,
+        "multi_form_rows": 167,
+        "no_old_turkic": 986,
+        "non_lexical_chars": 9,
+        "rows_with_accepted_form": 995,
+        "single_form_rows": 864,
+        "slash_alternation": 8,
+        "space_inside": 32,
+        "uncertain_rows": 1
+      },
+      "repeated_keys": 127,
+      "shared_with_clauson_family": 738,
+      "v5_2_ambiguous_rows": 530,
+      "v5_2_ambiguous_rows_recovered": 494
+    }
+  },
+  "v5_2_reference": {
+    "a_e": 1132,
+    "keys": 1426,
+    "share": 0.793829,
+    "source": "results/v5_2_lexicon independent layers, recomputed"
+  }
+}

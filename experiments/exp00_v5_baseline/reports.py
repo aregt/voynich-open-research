@@ -8,7 +8,7 @@ def render(root, data):
     gain = b["gains"][0]
     v4 = b["v4_matches"]
     exp = data["experiments"]
-    ref = "DR-001-green-sources-and-voynich-transcriptions.md"
+    ref = "DR-001"
 
     def save(path, text):
         (root / path).write_text(text.strip() + "\n", encoding="utf8", newline="\n")
@@ -105,7 +105,7 @@ A, aynı sayıda ses alternatifi taşıyan işaretlerin eşlemelerini değiştir
 
 A, %5 eşiğini geçmedi. B'de gözlemi yakalayan koşu çıkmadı. Bu sonuç işaret sırasına duyarlılığı gösterir. Karşılaştırmalı dil testi yapılmadı. Üç folyo önceden görülmüş, kontroller keşifseldir. Oranlar çeviri doğruluğu ölçmez. Eski koşuların yalnız özetleri mevcut. Sözlük kusurları ve harf kaybı bilerek korundu. %92 uyum ve SOV sonucu doğrulanamadı.
 
-V5.2 ve V5.3 için workspace/deep_research/{ref} mevcut. Doğrulanmamış bu belge analize alınmadı.""",
+V5.2 ve V5.3 için yerel {ref} derin araştırma belgesi (dağıtılmaz) mevcut. Doğrulanmamış bu belge analize alınmadı.""",
                   f"""WP-0.3 technical output. PM and independent review pending. No release tag.
 
 ## What was measured?
@@ -124,7 +124,7 @@ A permutes mappings within equal sound-option counts. B shuffles within each dis
 
 A did not meet the 5% threshold. No B run reached the observation. This indicates sensitivity to sign order. No comparative language test was performed. All three folios were previously seen and controls are exploratory. Rates do not measure translation accuracy. Only summaries survive from the historical runs. Dictionary defects and alphabetic loss were deliberately retained. Neither 92% agreement nor SOV dominance was verified.
 
-workspace/deep_research/{ref} exists for V5.2 and V5.3. This unverified document was excluded from analysis.""")
+The local deep-research document {ref} (not distributed) exists for V5.2 and V5.3. This unverified document was excluded from analysis.""")
         save(f"docs/{lang}/phase-0.md", title + "\n\n" + phase +
              "\n\n[JSON](../../results/v5_1_baseline/baseline.json) · [CSV](../../results/v5_1_baseline/runs.csv) · [Audit](v5-1-claim-audit.md)")
         if not tr:

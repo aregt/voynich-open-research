@@ -32,3 +32,6 @@ dist/
 /data/samples/*
 !/data/samples/.gitkeep
 .ipynb_checkpoints/
+
+# Evidence ledgers derived from YELLOW sources stay local (ADR-002); manifests are public
+/results/v6_0_lossless/*.jsonl

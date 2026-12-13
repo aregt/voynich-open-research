@@ -1,6 +1,6 @@
 # DR-001 · Candidate sources and physical grouping
 
-This summarizes the local workspace/deep_research/DR-001-green-sources-and-voynich-transcriptions.md. Its URLs, versions, rights statements and panel mappings were not independently verified for the original summary. Some links wrap across lines. The summary grants no redistribution rights. V5.2 imported no new transcription.
+This summarizes the local deep-research document DR-001 (not distributed). Its URLs, versions, rights statements and panel mappings were not independently verified for the original summary. Some links wrap across lines. The summary grants no redistribution rights. V5.2 imported no new transcription.
 
 | DR-001 category | Candidates | Project decision |
 |---|---|---|

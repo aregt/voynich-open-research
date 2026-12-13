@@ -21,6 +21,6 @@ A permutes mappings within equal sound-option counts. B shuffles within each dis
 
 A did not meet the 5% threshold. No B run reached the observation. This indicates sensitivity to sign order. No comparative language test was performed. All three folios were previously seen and controls are exploratory. Rates do not measure translation accuracy. Only summaries survive from the historical runs. Dictionary defects and alphabetic loss were deliberately retained. Neither 92% agreement nor SOV dominance was verified.
 
-workspace/deep_research/DR-001-green-sources-and-voynich-transcriptions.md exists for V5.2 and V5.3. This unverified document was excluded from analysis.
+The local deep-research document DR-001 (not distributed) exists for V5.2 and V5.3. This unverified document was excluded from analysis.
 
 [JSON](../../results/v5_1_baseline/baseline.json) · [CSV](../../results/v5_1_baseline/runs.csv) · [Audit](v5-1-claim-audit.md)
