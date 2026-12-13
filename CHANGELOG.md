@@ -1,6 +1,13 @@
 # Changelog / Değişiklik günlüğü
 
-## Unreleased — V6.0 WP-6.2 · Gate 2.2 pending / bekleniyor
+## Unreleased — V6.1 · Gate 2.3 pending / bekleniyor
+
+- [Exp04](docs/en/v6-1-statistical-controls.md) followed [H6.1](hypotheses/H6.1-null-controls.md) at d949ae4. Three controls × 500 draws with BH and Bonferroni adjustments. All profiles exceeded the slot shuffle. None passed the random alphabet test or the full criterion. With 1/2/7 off, the 3+ rate fell from 29.53% to 5.32% in Development and from 32.34% to 6.45% in Validation.
+- Replay counts failed calls. Exp03 checks existing ledgers and manifests before writing the lexicon. Exp04 and legacy regression inputs exclude closed bodies before decoding.
+- [Exp04](docs/tr/v6-1-statistical-controls.md) ön kaydı [H6.1](hypotheses/H6.1-null-controls.md) ile d949ae4'te sabitlendi. Üç kontrolün her birinde 500 çekim yapıldı, BH ve Bonferroni uygulandı. Tüm profiller konum karıştırmasını geçti. Hiçbiri rastgele alfabe sınamasını veya birleşik başarı koşulunu geçmedi. 1/2/7 kapalıyken 3+ oranı geliştirmede %29,53'ten %5,32'ye, doğrulamada %32,34'ten %6,45'e düştü.
+- Yeniden oynatma başarısız çağrıları sayar. Exp03 eski defter ve manifestleri sözlük yazımından önce denetler. Exp04 ve eski regresyon koşuları kapalı kayıt gövdelerini metne çevirmeden dışlar.
+
+## v6.0.0 — 3845081 · Gate 2.2
 
 - Gate 2.1 P1: fail-closed ledger (`"x"`), context managers with `aborted` status and `error`/`abort` entries; neutral `semantic_env` in the BECDA adapter and an honest `neural_allowed` manifest field. P2: `ReplayEngine.learn(date)`, rule routes counted as abstentions, wider hygiene test, ADR-002 figure 1,519, AGENTS.md status, no local workspace paths.
 - Clean A–Z Old Turkic lexicon from Clauson, Dirim and Starling (7,638 keys). The A/E share falls from 79.38 % to 16.95 %. The ATA words stay in a separate layer. Lexicon profile in `results/v6_0_lossless/`.

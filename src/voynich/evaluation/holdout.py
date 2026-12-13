@@ -7,6 +7,7 @@ is logged. A hash mismatch of split_locked.csv stops the run.
 import csv
 import hashlib
 import io
+import re
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
@@ -68,3 +69,25 @@ class HoldoutGuard:
         records = list(records)
         self.check(r.page for r in records)
         return records
+
+    def permitted_lines(self, raw, pages=None):
+        """Route on page bytes only. Never decode a closed record body.
+
+        Return a blank line for each excluded row to preserve physical keys
+        even in historical scanners that number lines themselves.
+        """
+        if self.override is not None:
+            raise HoldoutAccessError("No override in a restricted run")
+        selected = set(self.check(pages)) if pages is not None else None
+        for line in raw.splitlines(keepends=True):
+            match = re.match(rb"<([^<>.\s]+)\.", line)
+            if not match:
+                raise HoldoutAccessError("Invalid page header")
+            page = match[1].decode("utf8")
+            if self.status.get(page) == HOLDOUT:
+                yield b"\n"
+                continue
+            self.check([page])
+            if self.status[page] not in ("Development", "Validation"):
+                raise HoldoutAccessError("Unexpected split")
+            yield line if selected is None or page in selected else b"\n"

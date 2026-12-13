@@ -262,12 +262,22 @@ def metrics(entries):
     Abstentions (ABSTAIN routes, including rule_human_review and rule_reject)
     are counted explicitly. They are never scored as right or wrong."""
     out = {}
+    call_errors = Counter()
     for e in entries:
-        if e["op"] != "predict":
+        if e["op"] not in ("predict", "error"):
             continue
-        gold = {x["record_id"]: x.get("code") for x in e["request"]["examples"]}
+        if e["op"] == "error":
+            call_errors[e["request"]["op"]] += 1
+            if e["tenant"] is None:  # e.g. health, outside tenant accounting
+                continue
         m = out.setdefault(e["tenant"], Counter(dict.fromkeys(
             ("records", "errors", "auto_approved", "audit", "abstained", "scored", "correct"), 0)))
+        if e["op"] == "error":
+            # A failed call is one error. Its batch size is unknown.
+            m["errors"] += 1
+            m["call_errors"] += 1
+            continue
+        gold = {x["record_id"]: x.get("code") for x in e["request"]["examples"]}
         for d in e["response"]:
             m["records"] += 1
             if d["error"] is not None:
@@ -287,9 +297,12 @@ def metrics(entries):
         r["abstention_rate"] = round(m["abstained"] / m["records"], 8) if m["records"] else 0.0
         r["accuracy_on_scored"] = round(m["correct"] / m["scored"], 8) if m["scored"] else None
         result[tenant] = r
+    if call_errors:
+        payload = dict(tenants=result, call_errors=dict(sorted(call_errors.items())))
+        return dict(payload, sha256=sha(dumps(payload)))
     return dict(tenants=result, sha256=sha(dumps(result)))
 
 
-def replay_metrics(path):
-    _, entries = verify(path)
+def replay_metrics(path, allow_partial=False):
+    _, entries = verify(path, allow_partial=allow_partial)
     return metrics(entries)

@@ -32,7 +32,8 @@ def observe(scan, dictionary, words):
             approximate.add(word)
         return ok, info
 
-    with TemporaryDirectory() as tmp, patch.object(scan, "OUTPUT_FILE", str(Path(tmp)/"v5.txt")), \
+    with base.development_input() as source, patch.object(scan, "INPUT_FILE", str(source)), \
+            TemporaryDirectory() as tmp, patch.object(scan, "OUTPUT_FILE", str(Path(tmp)/"v5.txt")), \
             patch.object(scan, "ATADictionaryV5", return_value=dictionary), \
             patch.object(dictionary, "lookup", lookup), \
             patch.object(scan, "construct_sentence_hypothesis", side_effect=lambda line: rows.extend(line) or ""), \

@@ -16,6 +16,9 @@ from tempfile import TemporaryDirectory
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "src"))
+from voynich.evaluation.holdout import HoldoutGuard
+
 ARCHIVE = ROOT.parent / "archive/legacy-v1-v5"
 OUT = ROOT / "results/v5_1_baseline"
 SEED = 20261213
@@ -54,6 +57,19 @@ def inputs():
     return {name: hashes[name] for name in INPUTS}
 
 
+@contextlib.contextmanager
+def development_input():
+    """Restrict legacy readlines() to the three Development pages after ADR-001."""
+    guard = HoldoutGuard()
+    pages = guard.check(["22v", "75v", "108r"])
+    require(all(guard.status[p] == "Development" for p in pages), "Legacy scope")
+    raw = (ARCHIVE / RAW).read_bytes()
+    with TemporaryDirectory() as tmp:
+        source = Path(tmp) / "development.txt"
+        source.write_bytes(b"".join(guard.permitted_lines(raw, pages)))
+        yield source
+
+
 def scan():
     sys.path[:0] = [str(ARCHIVE), str(ARCHIVE / "src")]
     import scan_v5 as v
@@ -69,9 +85,10 @@ def scan():
         return original(items)
 
     # Only change I/O destinations and observe the unchanged sentence formatter.
-    v.INPUT_FILE = str(ARCHIVE / RAW)
     v.construct_sentence_hypothesis = observe
-    with TemporaryDirectory(dir=OUT) as tmp:
+    with TemporaryDirectory(dir=OUT) as tmp, development_input() as source:
+        v.INPUT_FILE = str(source)
+        lines = source.read_text("utf8").splitlines()
         v.OUTPUT_FILE = str(Path(tmp) / "scan.txt")
         with contextlib.redirect_stdout(io.StringIO()):
             v.scan_v5()
@@ -79,7 +96,7 @@ def scan():
     require(actual == read(SPEC + "_v5.txt"), "Archived V5 text differs")
     selected = []
     positions = []
-    for line_no, line in enumerate(read(RAW).splitlines(), 1):
+    for line_no, line in enumerate(lines, 1):
         match = re.match(r"<(22v|75v|108r)\.([^>]+)>", line)
         if match:
             selected.append(match[0][1:-1])

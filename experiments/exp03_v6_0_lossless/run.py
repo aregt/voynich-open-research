@@ -234,6 +234,14 @@ def parse_args(argv=None):
 
 def main(argv=None):
     args = parse_args(argv)
+    targets = []
+    for pid in PROFILES:
+        path = OUT / f"ledger_{args.engine}_{pid}.jsonl"
+        targets.extend((path, manifest_path(path)))
+    if not args.replace:
+        for target in targets:
+            if os.path.lexists(target):
+                raise FileExistsError(f"Existing ledger or manifest: {target.name}")
     hashes = inputs()
     OUT.mkdir(parents=True, exist_ok=True)
     d = ata_words()
@@ -252,10 +260,8 @@ def main(argv=None):
     analysed = analyse(kept, matcher)
 
     if args.replace:
-        for pid in PROFILES:
-            p = OUT / f"ledger_{args.engine}_{pid}.jsonl"
-            for f in (p, manifest_path(p)):
-                f.unlink(missing_ok=True)
+        for f in targets:
+            f.unlink(missing_ok=True)
     ledgers = record(args, analysed, HoldoutGuard, OUT)
     if args.engine == "null":  # byte-identical rerun in a scratch folder
         with tempfile.TemporaryDirectory() as tmp:
