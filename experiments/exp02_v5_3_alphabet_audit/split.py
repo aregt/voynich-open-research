@@ -4,7 +4,7 @@ import hashlib
 from collections import Counter, defaultdict
 
 D, V, H, X = "Development", "Validation", "Prospective Hold-out", "External Validation"
-DRAFT = "ef83274c452278b2bfce80f5a1fedabe9ea1f4f3595db4e715eda95251522daf"
+DRAFT = "1f2bec7bcda1b3ddc4a3bf081d45f4da8ddf5b18e669a1eabbb64ce90164085a"
 
 
 def sheets():
@@ -25,7 +25,8 @@ def sheets():
 
 
 def build(path):
-    if hashlib.sha256(path.read_bytes()).hexdigest() != DRAFT:
+    canonical = path.read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(canonical).hexdigest() != DRAFT:
         raise ValueError("Unexpected split draft")
     with path.open(encoding="utf8") as f:
         draft = {r["group"]: r for r in csv.DictReader(f)}
