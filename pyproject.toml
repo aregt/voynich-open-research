@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voynich-open-research"
+version = "5.1.0.dev0"
+description = "Reproducible computational investigation of the Turkic language hypothesis"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

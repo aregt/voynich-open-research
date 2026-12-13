@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the specific revision and relevant source datasets."
+title: "Voynich Open Research"
+type: software
+authors:
+  - family-names: "Şimşekoğlu"
+    given-names: "Bayram"
+version: "5.1.0-dev"
+license: MIT

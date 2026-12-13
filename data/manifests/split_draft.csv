@@ -1,0 +1,102 @@
+group,pages,physical_records,status,reason,physical_verification
+1,1r|1v,34,Development,analyze_voynich.py; claudeLLM_raporu/llada21-voynich-integration-report.md; claudeLLM_raporu/llada_voynich_validator.py; clean_voynich.py; htm/viyo/index.html; htm/viyo/v5Rapor.htm; tokenize_voynich.py,pending
+2,2r|2v,21,Development,analyze_voynich.py,pending
+3,3r|3v,34,Development,Deterministic SHA-256 group order,pending
+4,4r|4v,27,Development,Deterministic SHA-256 group order,pending
+5,5r|5v,13,Prospective Hold-out,Deterministic SHA-256 group order,pending
+6,6r|6v,35,Validation,Deterministic SHA-256 group order,pending
+7,7r|7v,19,Validation,Deterministic SHA-256 group order,pending
+8,8r|8v,35,Development,data/AhmetArdic.pdf,pending
+9,9r|9v,22,Development,Deterministic SHA-256 group order,pending
+10,10r|10v,19,Development,Deterministic SHA-256 group order,pending
+11,11r|11v,13,Development,Deterministic SHA-256 group order,pending
+13,13r|13v,20,Development,Deterministic SHA-256 group order,pending
+14,14r|14v,22,Development,data/AhmetArdic.pdf,pending
+15,15r|15v,27,Development,Deterministic SHA-256 group order,pending
+16,16r|16v,26,Development,Deterministic SHA-256 group order,pending
+17,17r|17v,35,Validation,Deterministic SHA-256 group order,pending
+18,18r|18v,24,Prospective Hold-out,Deterministic SHA-256 group order,pending
+19,19r|19v,27,Prospective Hold-out,Deterministic SHA-256 group order,pending
+20,20r|20v,24,Development,Deterministic SHA-256 group order,pending
+21,21r|21v,20,Prospective Hold-out,Deterministic SHA-256 group order,pending
+22,22r|22v,29,Development,V4/V5 or ATA explicit target; Voynich_Faz1_Raporu.html; claudeLLM_raporu/llada21-voynich-integration-report.md; claudeLLM_raporu/llada_voynich_validator.py; debug_v5_sources.py; generate_html_report_v4.py; htm/viyo/v5Rapor.htm; outputs/raporlar/31_01_2026/01.html; outputs/raporlar/31_01_2026/Voynich Deşifre Projesi_ Faz 1 Kapsamlı Teknik Rapor.pdf; outputs/raporlar/31_01_2026/Voynich V4 Sentaks Analiz Raporu.pdf; src/scan_specific_folios.py; src/scan_v5.py; voynich_raporu_v4.html,pending
+23,23r|23v,23,Validation,Deterministic SHA-256 group order,pending
+24,24r|24v,36,Development,Deterministic SHA-256 group order,pending
+25,25r|25v,13,Validation,Deterministic SHA-256 group order,pending
+26,26r|26v,19,Validation,Deterministic SHA-256 group order,pending
+27,27r|27v,21,Development,Deterministic SHA-256 group order,pending
+28,28r|28v,18,Development,Deterministic SHA-256 group order,pending
+29,29r|29v,21,Prospective Hold-out,Deterministic SHA-256 group order,pending
+30,30r|30v,24,Development,Deterministic SHA-256 group order,pending
+31,31r|31v,27,Development,Deterministic SHA-256 group order,pending
+32,32r|32v,30,Development,Deterministic SHA-256 group order,pending
+33,33r|33v,18,Development,V4/V5 or ATA explicit target; claudeLLM_raporu/llada_voynich_validator.py; data/AhmetArdic.pdf; decipher_voynich.py; decipher_voynich_v2.py,pending
+34,34r|34v,26,Development,data/AhmetArdic.pdf,pending
+35,35r|35v,36,Validation,Deterministic SHA-256 group order,pending
+36,36r|36v,23,Validation,Deterministic SHA-256 group order,pending
+37,37r|37v,34,Development,Deterministic SHA-256 group order,pending
+38,38r|38v,14,Development,Deterministic SHA-256 group order,pending
+39,39r|39v,30,Prospective Hold-out,Deterministic SHA-256 group order,pending
+40,40r|40v,30,Validation,Deterministic SHA-256 group order,pending
+41,41r|41v,19,Development,Deterministic SHA-256 group order,pending
+42,42r|42v,38,Development,claudeLLM_raporu/llada21-voynich-integration-report.md; claudeLLM_raporu/llada_voynich_validator.py,pending
+43,43r|43v,30,Prospective Hold-out,Deterministic SHA-256 group order,pending
+44,44r|44v,24,Development,Deterministic SHA-256 group order,pending
+45,45r|45v,22,Development,Deterministic SHA-256 group order,pending
+46,46r|46v,27,Validation,Deterministic SHA-256 group order,pending
+47,47r|47v,25,Prospective Hold-out,Deterministic SHA-256 group order,pending
+48,48r|48v,20,Development,Deterministic SHA-256 group order,pending
+49,49r|49v,47,Prospective Hold-out,Deterministic SHA-256 group order,pending
+50,50r|50v,21,Development,Deterministic SHA-256 group order,pending
+51,51r|51v,28,Prospective Hold-out,Deterministic SHA-256 group order,pending
+52,52r|52v,22,Prospective Hold-out,Deterministic SHA-256 group order,pending
+53,53r|53v,22,Development,Deterministic SHA-256 group order,pending
+54,54r|54v,28,Development,Deterministic SHA-256 group order,pending
+55,55r|55v,25,Development,data/AhmetArdic.pdf,pending
+56,56r|56v,35,Development,Deterministic SHA-256 group order,pending
+57,57r|57v,18,Prospective Hold-out,Deterministic SHA-256 group order,pending
+58,58r|58v,80,Prospective Hold-out,Deterministic SHA-256 group order,pending
+65,65r|65v,7,Validation,Deterministic SHA-256 group order,pending
+66,66r|66v,48,Development,htm/viyo/index.html,pending
+67,67r1|67r2|67v1|67v2,65,Development,htm/viyo/index.html,pending
+68,68r1|68r2|68r3|68v1|68v2|68v3,88,Development,data/AhmetArdic.pdf,pending
+69,69r|69v,60,Development,Deterministic SHA-256 group order,pending
+70,70r1|70r2|70v1|70v2,35,Prospective Hold-out,Deterministic SHA-256 group order,pending
+71,71r|71v,10,Validation,Deterministic SHA-256 group order,pending
+72,72r1|72r2|72r3|72v1|72v2|72v3,33,Validation,Deterministic SHA-256 group order,pending
+73,73r|73v,12,Development,data/AhmetArdic.pdf; htm/viyo/index.html,pending
+75,75r|75v,92,Development,V4/V5 or ATA explicit target; Voynich_Faz1_Raporu.html; claudeLLM_raporu/llada21-voynich-integration-report.md; claudeLLM_raporu/llada_voynich_validator.py; claudeLLM_raporu/voynich-llada-quick-summary.md; debug_v5_sources.py; generate_html_report_v4.py; htm/viyo/01.htm; htm/viyo/index.html; htm/viyo/v5Rapor.htm; outputs/raporlar/31_01_2026/01.html; outputs/raporlar/31_01_2026/Voynich Deşifre Projesi_ Faz 1 Kapsamlı Teknik Rapor.pdf; outputs/raporlar/31_01_2026/Voynich V4 Sentaks Analiz Raporu.pdf; src/extract_v4_results.py; src/present_v4_results.py; src/scan_specific_folios.py; src/scan_v5.py; src/summarize_folios.py; voynich_raporu_v4.html,pending
+76,76r|76v,89,Development,Deterministic SHA-256 group order,pending
+77,77r|77v,85,Development,data/AhmetArdic.pdf,pending
+78,78r|78v,78,Development,claudeLLM_raporu/guide.md,pending
+79,79r|79v,86,Prospective Hold-out,Deterministic SHA-256 group order,pending
+80,80r|80v,88,Validation,Deterministic SHA-256 group order,pending
+81,81r|81v,59,Development,Deterministic SHA-256 group order,pending
+82,82r|82v,74,Development,Deterministic SHA-256 group order,pending
+83,83r|83v,88,Development,claudeLLM_raporu/llada21-voynich-integration-report.md,pending
+84,84r|84v,80,Development,htm/viyo/index.html,pending
+85-86-rose,85r1|85r2|86v3|86v4|86v5|86v6|rose,255,Development,analyze_map_directions.py; data/AhmetArdic.pdf; debug_map_text.py; htm/viyo/01.htm; htm/viyo/index.html; rose historical discussion / related panels,pending
+87,87r|87v,32,Development,debug_map_text.py,pending
+88,88r|88v,40,Prospective Hold-out,Deterministic SHA-256 group order,pending
+89,89r1|89r2|89v1|89v2,69,Validation,Deterministic SHA-256 group order,pending
+90,90r1|90r2|90v1|90v2,34,Validation,Deterministic SHA-256 group order,pending
+93,93r|93v,42,Prospective Hold-out,Deterministic SHA-256 group order,pending
+94,94r|94v,21,Development,Deterministic SHA-256 group order,pending
+95,95r1|95r2|95v1|95v2,40,Development,Deterministic SHA-256 group order,pending
+96,96r|96v,26,Validation,Deterministic SHA-256 group order,pending
+99,99r|99v,48,Validation,Deterministic SHA-256 group order,pending
+100,100r|100v,26,Development,data/AhmetArdic.pdf,pending
+101,101r1-r2|101v2-v1,22,Development,Deterministic SHA-256 group order,pending
+102,102r1|102r2|102v1|102v2,70,Validation,Deterministic SHA-256 group order,pending
+103,103r|103v,100,Development,htm/viyo/index.html,pending
+104,104r|104v,89,Development,Deterministic SHA-256 group order,pending
+105,105r|105v,75,Prospective Hold-out,Deterministic SHA-256 group order,pending
+106,106r|106v,94,Validation,Deterministic SHA-256 group order,pending
+107,107r|107v,100,Development,htm/viyo/01.htm; htm/viyo/index.html,pending
+108,108r|108v,103,Development,V4/V5 or ATA explicit target; Voynich_Faz1_Raporu.html; claudeLLM_raporu/llada21-voynich-integration-report.md; claudeLLM_raporu/llada_voynich_validator.py; claudeLLM_raporu/voynich-llada-quick-summary.md; debug_v5_sources.py; generate_html_report_v4.py; htm/viyo/index.html; htm/viyo/v5Rapor.htm; outputs/raporlar/31_01_2026/01.html; outputs/raporlar/31_01_2026/Voynich Deşifre Projesi_ Faz 1 Kapsamlı Teknik Rapor.pdf; outputs/raporlar/31_01_2026/Voynich V4 Sentaks Analiz Raporu.pdf; src/extract_v4_results.py; src/present_v4_results.py; src/scan_specific_folios.py; src/scan_v5.py; src/summarize_folios.py; voynich_raporu_v4.html,pending
+111,111r|111v,105,Development,Deterministic SHA-256 group order,pending
+112,112r|112v,92,Prospective Hold-out,Deterministic SHA-256 group order,pending
+113,113r|113v,100,Development,htm/viyo/index.html,pending
+114,114r|114v,86,Development,Deterministic SHA-256 group order,pending
+115,115r|115v,90,Prospective Hold-out,Deterministic SHA-256 group order,pending
+116,116r,50,Development,htm/viyo/index.html,pending
