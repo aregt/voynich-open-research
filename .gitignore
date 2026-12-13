@@ -35,3 +35,8 @@ dist/
 
 # Evidence ledgers derived from YELLOW sources stay local (ADR-002); manifests are public
 /results/v6_0_lossless/*.jsonl
+
+# GREEN CLDF release cache (forms.csv > 5 MB); pinned in data/manifests/green_lexicons.json
+/data/lexicons/cache/
+# Exp05 evidence ledgers derive from the YELLOW transcription and stay local
+/results/v6_2_cross_language/ledgers/*.jsonl

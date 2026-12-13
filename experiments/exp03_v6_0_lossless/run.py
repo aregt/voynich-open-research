@@ -9,7 +9,7 @@ Each live BECDA run gets its own tenants (a random run id, or --run-id), so a
 later run never learns on top of an earlier run's memory.
 
 Only Development and Validation records are analysed. Prospective Hold-out
-records are filtered out by split status before tokenisation, and every
+records are routed out by HoldoutGuard.permitted_lines before decoding, and every
 engine call passes the HoldoutGuard again. Ledgers (.jsonl) stay local; their
 manifests and aggregate metrics are written to results/v6_0_lossless/.
 """
@@ -37,12 +37,12 @@ sys.path[:0] = [str(ROOT), str(ROOT / "src")]
 
 from voynich.alphabets.lossless import PROFILES
 from voynich.evaluation.engine import Example, NullReferenceEngine, tenant_id
-from voynich.evaluation.holdout import HOLDOUT, HoldoutGuard
+from voynich.evaluation.holdout import HoldoutGuard
 from voynich.evaluation.ledger import (RecordingEngine, ReplayEngine, manifest_path,
                                        replay_metrics, sha, verify)
 from voynich.lexicon import clean_az
 from voynich.lexicon.match import BUDGET, Matcher, root_bin, tally
-from voynich.transcription.schema import parse
+from voynich.transcription.schema import Record, parse
 
 RAW = "data/voynich_raw.txt"
 CLAUSON = "data/EtymologicalDictionary/clauson_edt.csv"
@@ -128,17 +128,26 @@ def lexicon(d):
     return entries, ledger
 
 
-def records(guard):
-    raw = (ARCHIVE / RAW).read_bytes()
+def records(guard, raw=None):
+    """Development and Validation records, read only through permitted_lines.
+
+    Closed records are routed on their page bytes and never decoded (V6.1 P1-3).
+    Physical line numbers are kept: permitted_lines yields a blank line for each
+    excluded row.
+    """
+    raw = (ARCHIVE / RAW).read_bytes() if raw is None else raw
+    source = hashlib.sha256(raw).hexdigest()
     kept, excluded = [], 0
-    for r in parse(raw):
+    for n, line in enumerate(guard.permitted_lines(raw), 1):
+        if line == b"\n":
+            excluded += 1
+            continue
+        r, = parse(line)
+        r = Record(source, n, r.label, r.body, r.ending)
         status = guard.status[r.page]
-        if status == HOLDOUT:
-            excluded += 1       # dropped by status before any token is read
-        elif status in SPLITS:
-            kept.append((status, r))
-        else:
+        if status not in SPLITS:
             raise ValueError(f"Unexpected status {status}")
+        kept.append((status, r))
     guard.check(r.page for _, r in kept)
     return kept, excluded
 

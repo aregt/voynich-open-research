@@ -1,6 +1,13 @@
 # Changelog / Değişiklik günlüğü
 
-## Unreleased — V6.1 · Gate 2.3 pending / bekleniyor
+## Unreleased — V6.2 · Gate 2.4 pending / bekleniyor
+
+- [Exp05](docs/en/v6-2-cross-language.md) followed [H6.2](hypotheses/H6.2-cross-language.md) at e062abf. GREEN CC-BY-4.0 CLDF lexicons (NorthEuraLex v4.1, savelyevturkic v2.1) pinned by SHA-256, one IPA table, equal concepts, K and key-length histogram. Panel A: 11 lexicons, K = 71; Panel B: 9, K = 482; V6.0 Old Turkic subsampled and labelled apart. 10,000 random alphabets, paired specificity tests, BH and Bonferroni. No language was preferred under any profile; H0 retained. Smallest primary p: Hungarian under v5-legacy (k = 15 and 14, Bonferroni 0.106 and 0.099).
+- Exp03 reads through `HoldoutGuard.permitted_lines` (V6.1 P1-3), with a permanent invalid-byte hold-out test. One tenant and ledger per Panel A lexicon; ledgers local, manifests public.
+- [Exp05](docs/tr/v6-2-cross-language.md) ön kaydı [H6.2](hypotheses/H6.2-cross-language.md) ile e062abf'te sabitlendi. GREEN CC-BY-4.0 CLDF sözlükleri (NorthEuraLex v4.1, savelyevturkic v2.1) SHA-256 ile sabit, tek IPA tablosu, eşit kavram, K ve anahtar uzunluğu dağılımı. Panel A: 11 sözlük, K = 71; Panel B: 9, K = 482; V6.0 Eski Türkçe alt-örneklendi ve ayrı etiketlendi. 10.000 rastgele alfabe, eşleşik özgüllük testleri, BH ve Bonferroni. Hiçbir profilde hiçbir dil öne çıkmadı; H0 korunur. En küçük birincil p: v5-legacy altında Macarca (k = 15 ve 14, Bonferroni 0,106 ve 0,099).
+- Exp03 `HoldoutGuard.permitted_lines` üzerinden okur (V6.1 P1-3); bozuk baytlı kalıcı kapalı test sınaması eklendi. Panel A'nın her sözlüğü için ayrı kiracı ve defter; defterler yerel, manifestler depoda.
+
+## v6.1.0 — 7fbbc65 · Gate 2.3 closed / kapandı
 
 - [Exp04](docs/en/v6-1-statistical-controls.md) followed [H6.1](hypotheses/H6.1-null-controls.md) at d949ae4. Three controls × 500 draws with BH and Bonferroni adjustments. All profiles exceeded the slot shuffle. None passed the random alphabet test or the full criterion. With 1/2/7 off, the 3+ rate fell from 29.53% to 5.32% in Development and from 32.34% to 6.45% in Validation.
 - Replay counts failed calls. Exp03 checks existing ledgers and manifests before writing the lexicon. Exp04 and legacy regression inputs exclude closed bodies before decoding.

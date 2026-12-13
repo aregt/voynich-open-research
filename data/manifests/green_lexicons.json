@@ -1,0 +1,92 @@
+{
+ "datasets": [
+  {
+   "accessed": "2026-12-14",
+   "citation": "Dellert, J., Daneyko, T., Münch, A. et al. (2020). NorthEuraLex (Version 0.9). Language Resources and Evaluation 54, 273-301. https://doi.org/10.1007/s10579-019-09480-6",
+   "class_": "GREEN",
+   "files": [
+    {
+     "bytes": 10336,
+     "path": "cldf/cldf-metadata.json",
+     "sha256": "3b9991a52fc29fda5341f47b7f6ebb7e0580562a3067e90d60d6b31f9d464c20",
+     "url": "https://raw.githubusercontent.com/lexibank/northeuralex/v4.1/cldf/cldf-metadata.json"
+    },
+    {
+     "bytes": 13373712,
+     "path": "cldf/forms.csv",
+     "sha256": "30601828761662c5bf8a3f1e4d8f07aa7de485a48ce2e165dd5e8f4017f21565",
+     "url": "https://raw.githubusercontent.com/lexibank/northeuralex/v4.1/cldf/forms.csv"
+    },
+    {
+     "bytes": 8523,
+     "path": "cldf/languages.csv",
+     "sha256": "47f2b7190b3ebe5d978805474a65c7b63707190eb1a2ac400234a64cb7c20df0",
+     "url": "https://raw.githubusercontent.com/lexibank/northeuralex/v4.1/cldf/languages.csv"
+    },
+    {
+     "bytes": 39643,
+     "path": "cldf/parameters.csv",
+     "sha256": "b32bacf932a08b511e762d0fb14093314cb43d791626737a53a90f8a7213206b",
+     "url": "https://raw.githubusercontent.com/lexibank/northeuralex/v4.1/cldf/parameters.csv"
+    },
+    {
+     "bytes": 18652,
+     "path": "LICENSE",
+     "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9",
+     "url": "https://raw.githubusercontent.com/lexibank/northeuralex/v4.1/LICENSE"
+    }
+   ],
+   "id": "northeuralex",
+   "license": "CC-BY-4.0",
+   "repository": "lexibank/northeuralex",
+   "tag": "v4.1"
+  },
+  {
+   "accessed": "2026-12-14",
+   "citation": "Savelyev, A. and Robbeets, M. (2020). Bayesian phylolinguistics infers the internal structure and the time-depth of the Turkic language family. Journal of Language Evolution 5(1), 39-53.",
+   "class_": "GREEN",
+   "files": [
+    {
+     "bytes": 13338,
+     "path": "cldf/cldf-metadata.json",
+     "sha256": "13974fc271f382dc26e10a9194180b26a8e8e5db4122415f62b844ef9e8af3b5",
+     "url": "https://raw.githubusercontent.com/lexibank/savelyevturkic/v2.1/cldf/cldf-metadata.json"
+    },
+    {
+     "bytes": 804696,
+     "path": "cldf/forms.csv",
+     "sha256": "eb86f50123fa0e0062c294434638c209f2ad15df6af0ddeccd7bb4d90b789fea",
+     "url": "https://raw.githubusercontent.com/lexibank/savelyevturkic/v2.1/cldf/forms.csv"
+    },
+    {
+     "bytes": 2966,
+     "path": "cldf/languages.csv",
+     "sha256": "9224c045c86b335a6a87d402ca5b1edd47cfa6f984d6f733a09840c99151883e",
+     "url": "https://raw.githubusercontent.com/lexibank/savelyevturkic/v2.1/cldf/languages.csv"
+    },
+    {
+     "bytes": 7946,
+     "path": "cldf/parameters.csv",
+     "sha256": "19408ab6ecda42f68cca156cbfdf979bf3d2740d451010893c2a5aae39ad464d",
+     "url": "https://raw.githubusercontent.com/lexibank/savelyevturkic/v2.1/cldf/parameters.csv"
+    },
+    {
+     "bytes": 18652,
+     "path": "LICENSE",
+     "sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9",
+     "url": "https://raw.githubusercontent.com/lexibank/savelyevturkic/v2.1/LICENSE"
+    }
+   ],
+   "id": "savelyevturkic",
+   "license": "CC-BY-4.0",
+   "repository": "lexibank/savelyevturkic",
+   "tag": "v2.1"
+  }
+ ],
+ "derived": {
+  "canonical_sha256": "f62cf06ec5a65856010cc3d1d4d0983cf78ab8771b6d64ea90146f04d6715e1d",
+  "license": "CC-BY-4.0 (derived from the datasets above)",
+  "path": "data/lexicons/green_v6_2.json"
+ },
+ "schema": "voynich-green-lexicons/1"
+}
