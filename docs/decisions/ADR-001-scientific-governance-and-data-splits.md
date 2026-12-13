@@ -1,7 +1,27 @@
 # ADR-001 — Scientific governance and data splits / Bilimsel yönetişim ve veri ayrımı
 
 Date / Tarih: 2026-12-13  
-Status / Durum: proposed split, governance adopted for WP-0.2; PM gate pending / ayrım taslak, yönetişim WP-0.2 kapsamında benimsenmiştir; PM kapısı bekleniyor.
+Status / Durum — V5.3 technical lock, Gate 1.2 and independent approval pending / V5.3 teknik kilidi, Gate 1.2 ve bağımsız onay bekleniyor.
+
+## V5.3 · [split_locked.csv](../../data/manifests/split_locked.csv)
+
+SHA-256 (UTF-8, LF) `fe165b54e2d78581cb1ded2d8fdc8b8a687480995d8b995daff0e719a4da86b2`
+
+Source / Kaynak SHA-256 `0a96fbcf38e298689589dd8d4d4ba97d4856c2370a94602b83bb1cfd88dbaaae`
+
+[Layfield & Davis, 2026, Table 5](https://journals.openedition.org/digitalmedievalist/2331) · [Q9](https://www.voynich.nu/q09/index.html) · [Q14](https://www.voynich.nu/q14/index.html) · [Q15](https://www.voynich.nu/q15/) · [Q17](https://www.voynich.nu/q17/) · [algorithm / algoritma](../../experiments/exp02_v5_3_alphabet_audit/split.py) · [access / erişim](../../data/manifests/split_access.csv)
+
+**EN.** This lock supersedes the historical draft below. Use extant conjugate leaves, including all recto/verso extensions. Keep f13 and f73 as singletons. Q9 combines 67–68, Q14 retains 85–86–rose. Omit missing leaves. Each alternate transcription inherits the physical group. The lock follows published collation. Exact image-to-locus and IVTFF alignment and hand balance remain unverified.
+
+Use broad section strata by quire, with the herbal sheets 87–90 (pair) and 93–96, 94–95 assigned by illustration. Q9–12 include zodiac and related diagrams. Q14 alone represents Cosmological/Rosettes. Preserve every non-random draft reason as forced Development across the entire sheet. Within each stratum order remaining group keys by the original salted SHA-256 below, using the new hyphenated IDs. Alternate Validation and Prospective Hold-out for seven pairs of groups in Herbal and one pair per other eligible section. Reserve the sole eligible Biological sheet for Hold-out. Remainder Development. This approximates fifths by group, without outcome or line-count tuning.
+
+Development 31/2,838, Validation 10/686, Prospective Hold-out 11/962 (groups/records). External Validation 0, independent source pending. Protect the candidate lock immediately. Exp02 is a pre-activation aggregate audit, never a tuning input. After activation only the independent evaluator may repeat whole-corpus work under logged authorization. Record further access separately. Hash mismatch stops the run. Changes require a new ADR revision and approval.
+
+**TR.** Bu kilit aşağıdaki tarihsel taslağın yerini alır. Mevcut eş yaprakların tüm yüz ve uzantıları birliktedir. f13 ve f73 tek kalır. Q9'da 67–68 birleşir, Q14'te 85–86–rose korunur. Kayıp yapraklara atama yoktur. Alternatif transkripsiyon aynı fiziksel grubu devralır. Kilit yayımlanmış forma düzenine dayanır. Görüntü, konum ve IVTFF'nin birebir eşlenmesi ile yazıcı dengesi doğrulanmadı.
+
+Bölüm tabakaları forma düzeyindedir. Çizimlere göre 87–90 çifti ile 93–96 ve 94–95 çiftleri Herbal kapsamındadır. Q9–12 burçları ve ilişkili diyagramları içerir. Cosmological/Rosettes yalnız Q14'tür. Taslaktaki rastgele olmayan her gerekçe bütün çifti geliştirmeye bağlar. Her bölümde kalan yeni tireli grup adları aşağıdaki eski önekle SHA-256 sırasına girer. Herbal için yedi kez, diğer uygun bölümlerde bir kez sırasıyla doğrulama ve kapalı teste birer grup ayrılır. Biyolojide uygun tek çift kapalı teste gider. Kalanlar geliştirmedir. Hedef yaklaşık beşte birlik grup paylarıdır. Satır sayısı veya sonuçla ayar yapılmaz.
+
+Geliştirme 31/2.838, doğrulama 10/686, ileriye dönük kapalı test 11/962 (grup/kayıt). Dış doğrulama 0, bağımsız kaynak bekleniyor. Aday kilit hemen korunur. Exp02 etkinleşme öncesi toplu denetimdir, ayarda kullanılmaz. Etkinleşmeden sonra tüm metin koşusunu yalnız bağımsız değerlendirici kayıtlı yetkiyle tekrarlayabilir. Sonraki erişimler ayrıca kaydedilir. Özet uyuşmazsa koşu durur. Değişiklik için yeni ADR revizyonu ve onay gerekir.
 
 ## EN
 

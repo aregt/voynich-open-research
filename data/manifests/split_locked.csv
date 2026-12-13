@@ -1,0 +1,53 @@
+group,quire,section,pages,physical_records,status,forced_by,draft_status
+1-8,1,Herbal,1r|1v|8r|8v,69,Development,1|8,Development|Development
+2-7,1,Herbal,2r|2v|7r|7v,40,Development,2,Development|Validation
+3-6,1,Herbal,3r|3v|6r|6v,69,Development,,Development|Validation
+4-5,1,Herbal,4r|4v|5r|5v,40,Development,,Development|Prospective Hold-out
+9-16,2,Herbal,9r|9v|16r|16v,48,Validation,,Development|Development
+10-15,2,Herbal,10r|10v|15r|15v,46,Validation,,Development|Development
+11-14,2,Herbal,11r|11v|14r|14v,35,Development,14,Development|Development
+13,2,Herbal,13r|13v,20,Development,,Development
+17-24,3,Herbal,17r|17v|24r|24v,71,Prospective Hold-out,,Validation|Development
+18-23,3,Herbal,18r|18v|23r|23v,47,Development,,Prospective Hold-out|Validation
+19-22,3,Herbal,19r|19v|22r|22v,56,Development,22,Prospective Hold-out|Development
+20-21,3,Herbal,20r|20v|21r|21v,44,Validation,,Development|Prospective Hold-out
+25-32,4,Herbal,25r|25v|32r|32v,43,Development,,Validation|Development
+26-31,4,Herbal,26r|26v|31r|31v,46,Validation,,Validation|Development
+27-30,4,Herbal,27r|27v|30r|30v,45,Validation,,Development|Development
+28-29,4,Herbal,28r|28v|29r|29v,39,Development,,Development|Prospective Hold-out
+33-40,5,Herbal,33r|33v|40r|40v,48,Development,33,Development|Validation
+34-39,5,Herbal,34r|34v|39r|39v,56,Development,34,Development|Prospective Hold-out
+35-38,5,Herbal,35r|35v|38r|38v,50,Development,,Validation|Development
+36-37,5,Herbal,36r|36v|37r|37v,57,Validation,,Validation|Development
+41-48,6,Herbal,41r|41v|48r|48v,39,Prospective Hold-out,,Development|Development
+42-47,6,Herbal,42r|42v|47r|47v,63,Development,42,Development|Prospective Hold-out
+43-46,6,Herbal,43r|43v|46r|46v,57,Prospective Hold-out,,Prospective Hold-out|Validation
+44-45,6,Herbal,44r|44v|45r|45v,46,Development,,Development|Development
+49-56,7,Herbal,49r|49v|56r|56v,82,Development,,Prospective Hold-out|Development
+50-55,7,Herbal,50r|50v|55r|55v,46,Development,55,Development|Development
+51-54,7,Herbal,51r|51v|54r|54v,56,Prospective Hold-out,,Prospective Hold-out|Development
+52-53,7,Herbal,52r|52v|53r|53v,44,Prospective Hold-out,,Prospective Hold-out|Development
+57-66,8,Herbal,57r|57v|66r|66v,66,Development,66,Prospective Hold-out|Development
+58-65,8,Herbal,58r|58v|65r|65v,87,Validation,,Prospective Hold-out|Validation
+67-68,9,Astronomical,67r1|67r2|67v1|67v2|68r1|68r2|68r3|68v1|68v2|68v3,153,Development,67|68,Development|Development
+69-70,10,Astronomical,69r|69v|70r1|70r2|70v1|70v2,95,Prospective Hold-out,,Development|Prospective Hold-out
+71-72,11,Astronomical,71r|71v|72r1|72r2|72r3|72v1|72v2|72v3,43,Validation,,Validation|Validation
+73,12,Astronomical,73r|73v,12,Development,73,Development
+75-84,13,Biological,75r|75v|84r|84v,172,Development,75|84,Development|Development
+76-83,13,Biological,76r|76v|83r|83v,177,Development,83,Development|Development
+77-82,13,Biological,77r|77v|82r|82v,159,Development,77,Development|Development
+78-81,13,Biological,78r|78v|81r|81v,137,Development,78,Development|Development
+79-80,13,Biological,79r|79v|80r|80v,174,Prospective Hold-out,,Prospective Hold-out|Validation
+85-86-rose,14,Cosmological/Rosettes,85r1|85r2|86v3|86v4|86v5|86v6|rose,255,Development,85-86-rose,Development
+87-90,15,Herbal,87r|87v|90r1|90r2|90v1|90v2,66,Development,87,Development|Validation
+88-89,15,Pharmaceutical,88r|88v|89r1|89r2|89v1|89v2,109,Validation,,Prospective Hold-out|Validation
+93-96,17,Herbal,93r|93v|96r|96v,68,Prospective Hold-out,,Prospective Hold-out|Validation
+94-95,17,Herbal,94r|94v|95r1|95r2|95v1|95v2,61,Prospective Hold-out,,Development|Development
+99-102,19,Pharmaceutical,99r|99v|102r1|102r2|102v1|102v2,118,Prospective Hold-out,,Validation|Validation
+100-101,19,Pharmaceutical,100r|100v|101r1-r2|101v2-v1,48,Development,100,Development|Development
+103-116,20,Recipes,103r|103v|116r,150,Development,103|116,Development|Development
+104-115,20,Recipes,104r|104v|115r|115v,179,Prospective Hold-out,,Development|Prospective Hold-out
+105-114,20,Recipes,105r|105v|114r|114v,161,Validation,,Prospective Hold-out|Development
+106-113,20,Recipes,106r|106v|113r|113v,194,Development,113,Validation|Development
+107-112,20,Recipes,107r|107v|112r|112v,192,Development,107,Development|Prospective Hold-out
+108-111,20,Recipes,108r|108v|111r|111v,208,Development,108,Development|Development

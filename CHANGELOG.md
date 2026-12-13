@@ -1,9 +1,14 @@
 # Changelog / Değişiklik günlüğü
 
-## Unreleased — V5.2 · Gate 1.1
+## Unreleased — V5.3 · Gate 1.2 pending / bekleniyor
 
-- Traced legacy extraction, isolated ATA and replayed S0–S3 with paired controls. PM and independent review pending.
-- Miras ayrıştırma izlendi, ATA ayrıldı. S0–S3 ve eşli kontroller çalıştırıldı. PM ve bağımsız inceleme bekleniyor.
+- Reversible transcription records, rule provenance, loss and branching audit, bifolio lock and English DR-001 summary. Independent review pending.
+- Kayıpsız kayıt şeması, kural kökeni, kayıp ve dallanma denetimi, bifolio kilidi ve İngilizce DR-001 özeti. Bağımsız inceleme bekleniyor.
+
+## v5.2.0 — abdcf73 · Gate 1.1
+
+- Traced legacy extraction, isolated ATA and replayed S0–S3 with paired controls.
+- Miras ayrıştırma izlendi, ATA ayrıldı. S0–S3 ve eşli kontroller çalıştırıldı.
 - BECDA roadmap / yol haritası — V5.2–V5.3 ADR-002 preparation / hazırlığı. V6.0+ deterministic evidence recording and scoring / deterministik kanıt kaydı ve puanlama. V10.0 citation in Methods and References / Yöntem ve Kaynaklar atfı.
 
 ## v5.1.0 — PM approved / PM onaylı · VO-Audit-V5.1-Sol PASS WITH NOTES

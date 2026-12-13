@@ -1,0 +1,219 @@
+{
+  "all": {
+    "affected": 30381,
+    "alpha_affected": 28539,
+    "alpha_chars_lost": 45090,
+    "char_loss": 0.32709683,
+    "chars_lost": 54267,
+    "distinct_nonempty_sounds": {
+      "max": 2048,
+      "median": 8.0,
+      "min": 0,
+      "p95": 32
+    },
+    "distinct_nonempty_stems": {
+      "max": 2048,
+      "median": 6.0,
+      "min": 0,
+      "p95": 32
+    },
+    "empty": 437,
+    "legacy_paths": {
+      "max": 2048,
+      "median": 8.0,
+      "min": 1,
+      "p95": 32
+    },
+    "lines": 4486,
+    "nonempty_paths": {
+      "max": 2048,
+      "median": 8.0,
+      "min": 0,
+      "p95": 32
+    },
+    "paths": 429321,
+    "projected_types": 3188,
+    "raw_types": 12464,
+    "token_chars": 165905,
+    "tokens": 38242,
+    "type_loss": 0.74422336,
+    "type_loss_without_markers": 0.7004041,
+    "types_without_markers": 10641
+  },
+  "dev3": {
+    "affected": 798,
+    "alpha_affected": 761,
+    "alpha_chars_lost": 1283,
+    "any_short": 347,
+    "char_loss": 0.3617072,
+    "chars_lost": 1517,
+    "distinct_nonempty_sounds": {
+      "max": 96,
+      "median": 8,
+      "min": 0,
+      "p95": 24
+    },
+    "distinct_nonempty_stems": {
+      "max": 96,
+      "median": 6,
+      "min": 0,
+      "p95": 24
+    },
+    "empty": 9,
+    "legacy_paths": {
+      "max": 96,
+      "median": 8,
+      "min": 1,
+      "p95": 24
+    },
+    "lines": 111,
+    "matched": 446,
+    "nonempty_paths": {
+      "max": 96,
+      "median": 8,
+      "min": 0,
+      "p95": 24
+    },
+    "paths": 8562,
+    "projected_types": 272,
+    "raw_types": 579,
+    "selected_one": 15,
+    "selected_short": 347,
+    "selected_two": 332,
+    "short_paths": 838,
+    "token_chars": 4194,
+    "tokens": 915,
+    "type_loss": 0.53022453,
+    "type_loss_without_markers": 0.5,
+    "types_without_markers": 544
+  },
+  "duplicates": {
+    "67v2.outer_ring_east_1": [
+      1587,
+      1591
+    ],
+    "67v2.outer_ring_east_2": [
+      1588,
+      1592
+    ]
+  },
+  "groups": {
+    "Development": 31,
+    "Prospective Hold-out": 11,
+    "Validation": 10
+  },
+  "inputs": {
+    "ata_morphology.py": "8c7ac26b1d778a8621f708a12d6f1aef37cc8afaa9698a889f348255bf17bb23",
+    "ata_turkic_engine.py": "30eb60c415b95e4369290ce690057f31ffd23955ca8e66e21f89106b984fefb1",
+    "data/330933 (1)_entries.json": "744eb8f31d3633112f618d906b6933d0f7125e87824b53f435098afe9404adbe",
+    "data/330933_entries.json": "f19a34015621db234b3ec79df487b8231315eb75a971ff8e4b30aa026bdeaace",
+    "data/AhmetArdic.pdf": "f64804b340f4dd9e5b6aeac53ceee58c671a8d459cbad9d9e129437f950f1b1a",
+    "data/old_turkic_merged.json": "3e7e29b24bf63f8b511da4647efa7a05c8c1f5a7799b01eff20012936cb2ba9e",
+    "data/voynich_raw.txt": "0a96fbcf38e298689589dd8d4d4ba97d4856c2370a94602b83bb1cfd88dbaaae",
+    "src/ata_dictionary_v5.py": "2df0dc4a4d7401c07d4c2d3993c70dffbd28b94729480fbd5a135dac02e81ecd"
+  },
+  "labels": 4484,
+  "layers": {
+    "L": 138,
+    "P": 3978,
+    "U": 370
+  },
+  "layouts": {
+    "folio/circular": 118,
+    "folio/label": 108,
+    "folio/other": 128,
+    "folio/radial": 79,
+    "folio/running": 3978,
+    "folio/spiral": 8,
+    "rose/circular": 11,
+    "rose/label": 30,
+    "rose/other": 26
+  },
+  "schema": 1,
+  "section_records": {
+    "All": {
+      "Development": 2838,
+      "External Validation": 0,
+      "Prospective Hold-out": 962,
+      "Validation": 686
+    },
+    "Astronomical": {
+      "Development": 165,
+      "External Validation": 0,
+      "Prospective Hold-out": 95,
+      "Validation": 43
+    },
+    "Biological": {
+      "Development": 645,
+      "External Validation": 0,
+      "Prospective Hold-out": 174,
+      "Validation": 0
+    },
+    "Cosmological/Rosettes": {
+      "Development": 255,
+      "External Validation": 0,
+      "Prospective Hold-out": 0,
+      "Validation": 0
+    },
+    "Herbal": {
+      "Development": 981,
+      "External Validation": 0,
+      "Prospective Hold-out": 396,
+      "Validation": 373
+    },
+    "Pharmaceutical": {
+      "Development": 48,
+      "External Validation": 0,
+      "Prospective Hold-out": 118,
+      "Validation": 109
+    },
+    "Recipes": {
+      "Development": 744,
+      "External Validation": 0,
+      "Prospective Hold-out": 179,
+      "Validation": 161
+    }
+  },
+  "split_sha256": "fe165b54e2d78581cb1ded2d8fdc8b8a687480995d8b995daff0e719a4da86b2",
+  "v101_check": {
+    "observed": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "8",
+      "9",
+      "C",
+      "a",
+      "c",
+      "e",
+      "h",
+      "k",
+      "m",
+      "n",
+      "o",
+      "s",
+      "y"
+    ],
+    "reference": [
+      "1",
+      "2",
+      "4",
+      "7",
+      "8",
+      "9",
+      "C",
+      "a",
+      "c",
+      "e",
+      "h",
+      "k",
+      "m",
+      "n",
+      "o",
+      "s",
+      "y"
+    ],
+    "symmetric_difference": []
+  }
+}

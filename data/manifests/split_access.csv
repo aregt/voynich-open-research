@@ -1,0 +1,3 @@
+date,actor,phase,scope,purpose,restriction
+2026-12-13,Astra,V5.3 pre-activation,all 4486 records including prospective groups,format and frequency inspection plus aggregate loss and candidate counts including reproducibility reruns,no full-corpus dictionary scoring or tuning
+2026-12-13,Astra,V5.3 pre-activation,22v 75v 108r,legacy exact short-root audit and regression replay,Development only
