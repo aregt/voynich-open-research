@@ -1,0 +1,21 @@
+{
+  "schema": "voynich-holdout-exceptions/1",
+  "exceptions": [
+    {
+      "id": "V6.2-P1-01",
+      "recorded": "2026-12-14",
+      "basis": "Project disclosure to Gate 3.1, recorded retrospectively under ADR-001",
+      "activity": "One old vs new Exp03 equivalence check during V6.2 development",
+      "source": "v101",
+      "groups": 11,
+      "records": 962,
+      "body_decode_passes_in_memory": 1,
+      "tokenized": false,
+      "scored": false,
+      "human_inspection": false,
+      "scientific_result_effect": "Zero. Closed bodies did not enter tokenization, scores or method selection. This was a procedural breach. No historical blindness is claimed.",
+      "remedy": "Route on page bytes before decoding. No authorization to reopen the hold-out.",
+      "tr": "V6.2 geliştirmesinde eski ve yeni Exp03 karşılaştırılırken kapalı gövdeler bellekte bir kez çözüldü. Tokenlara ayrılmadı, puanlanmadı ve insan incelemesine açılmadı. Bilimsel sonuçlara etkisi sıfırdır. Usul ihlali kayda alındı, kilit sürüyor."
+    }
+  ]
+}
