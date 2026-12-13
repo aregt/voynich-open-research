@@ -20,4 +20,4 @@ No phase transition without recorded gate approval. One version tag and paired E
 7. Independent reproduction of critical results, with expert review where needed. / Kritik sonuçlar bağımsız yeniden üretilir, gerektiğinde uzman incelemesi yapılır.
 8. Retain negative outcomes and uncertainty; publish failed hypotheses and limitations. / Negatif sonuçlar ve belirsizlikler korunur, başarısız hipotezler ve sınırlamalar yayımlanır.
 
-See ADR-001 for split and traceability implementation. Gate 0.2 review is pending; no WP-0.3 runs until approved.
+See ADR-001 for split and traceability implementation. Gate 0.2 approved at c27ec3e. Gate 0.3 and independent review are pending. Do not tag or start V5.2 before approval.

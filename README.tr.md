@@ -4,7 +4,7 @@ Voynich El Yazmasında Türk Dilleri Hipotezinin Hesaplamalı Yöntemlerle Araş
 
 [English](README.md) · [Araştırma ilkeleri ve veri ayrımı](docs/decisions/ADR-001-scientific-governance-and-data-splits.md)
 
-**Durum:** Faz 0, V5.1 geliştirme aşamasında. El yazmasının dili ve çözümü belirsizliğini koruyor. Önceki V5, seçilmiş üç folyodaki 111 satırın 915 kelime konumunda 446 sözlük eşleşmesi üretti. Bunlar aday eşleşmelerdir. Okumalar doğrulanmış değildir. Keşifsel kontrol deneyleri ve sözlük kirlenmesi bağımsız değerlendirme gerektiriyor. WP-0.3 tarihsel referansı yeniden üretecek ve önceki iddiaları denetleyecek.
+**Durum:** Faz 0, V5.1 geliştirme aşamasında. El yazmasının dili ve çözümü belirsizliğini koruyor. Önceki V5, seçilmiş üç folyodaki 111 satırın 915 kelime konumunda 446 sözlük eşleşmesi üretti. Bunlar aday eşleşmelerdir. Okumalar doğrulanmış değildir. Keşifsel kontrol deneyleri ve sözlük kirlenmesi bağımsız değerlendirme gerektiriyor. WP-0.3 denetim bekliyor.
 
 ## Araştırma hatları
 
@@ -22,7 +22,12 @@ Voynich El Yazmasında Türk Dilleri Hipotezinin Hesaplamalı Yöntemlerle Araş
 
 ## Yerel çalışma ve yeniden üretim
 
-İlk çalışma ortamı Python 3.12 olarak planlandı. Bu başlangıç deposunda V5 çalıştırma girişi henüz yok. Özgün kod ve veriler doğrulanmış özel arşivde korunuyor. Manifestlerde tarihsel göreli yollar ve özetler bulunuyor. Temiz klondan şu anda meta veri incelenebilir. WP-0.3 yeniden üretim komutunu ve referans sonuçlarını ekleyecek. Model, el yazması taraması ve paylaşım izni belirsiz sözlükler burada yoktur. Manifestler kaynakların otomatik indirileceği anlamına gelmez.
+Tam yeniden üretim için özel arşiv gerekir. Tutarlılık testi yalnız depo ile çalışır.
+
+    python -B experiments/exp00_v5_baseline/run.py
+    python -B tests/test_v5_baseline.py -v
+
+[WP-0.3](experiments/exp00_v5_baseline/README.md) · [V5.1](docs/tr/phase-0.md)
 
 ## Kanıt ve yayın
 

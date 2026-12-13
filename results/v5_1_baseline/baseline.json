@@ -1,0 +1,5087 @@
+{
+  "schema": 1,
+  "classification": "Keşifsel Bulgu / Exploratory finding",
+  "environment": {
+    "implementation": "CPython",
+    "python": "3.12.10",
+    "system": "Windows",
+    "machine": "AMD64",
+    "dependencies": "stdlib only"
+  },
+  "seed": 20261213,
+  "input_sha256": {
+    "src/scan_v5.py": "f376b85639c914bd81001d7d57afcb5d13ccc19e8367d5c08bd0264ed2a628d0",
+    "ata_turkic_engine.py": "30eb60c415b95e4369290ce690057f31ffd23955ca8e66e21f89106b984fefb1",
+    "ata_morphology.py": "8c7ac26b1d778a8621f708a12d6f1aef37cc8afaa9698a889f348255bf17bb23",
+    "src/ata_dictionary_v5.py": "2df0dc4a4d7401c07d4c2d3993c70dffbd28b94729480fbd5a135dac02e81ecd",
+    "data/voynich_raw.txt": "0a96fbcf38e298689589dd8d4d4ba97d4856c2370a94602b83bb1cfd88dbaaae",
+    "data/330933_entries.json": "f19a34015621db234b3ec79df487b8231315eb75a971ff8e4b30aa026bdeaace",
+    "data/330933 (1)_entries.json": "744eb8f31d3633112f618d906b6933d0f7125e87824b53f435098afe9404adbe",
+    "data/old_turkic_merged.json": "3e7e29b24bf63f8b511da4647efa7a05c8c1f5a7799b01eff20012936cb2ba9e",
+    "outputs/voynich_specific_translation.txt": "8531d90c5f0911031469ea231423becf23f8e92c558adc646436309bffcf19b3",
+    "outputs/voynich_specific_translation_v5.txt": "1e63f124b888bf1a36184536bb19ea34e03bfe01fcb2de5d06eb3ebcff9da8a4",
+    "data/EtymologicalDictionary/clauson_edt.csv": "4c8179802552298141137cbe7e51c2cc2082659f8f6aa3449087deec45d0c6f7",
+    "data/EtymologicalDictionary/old_turkic_clean.json": "6a45ab541a0d29d57a1f71848e4893102a17576a3f05c2ee4a8604fb9dd31161",
+    "data/EtymologicalDictionary/old_turkic_clean_v2.json": "6a45ab541a0d29d57a1f71848e4893102a17576a3f05c2ee4a8604fb9dd31161",
+    "data/330933.txt": "7ea79de9f1927186f7346616bbdaa8ca95cfe0d5135ffd8d193690a5c66784d2",
+    "generate_html_report_v4.py": "c39a9f721b87d634ff94291c02df9a1a7d967a39cbfa0d9b4a0cee573d69d058",
+    "scan_full_manuscript.py": "6048c80047814a855191fa7d7d35bfbbc44cf84f42f6b845a137982b74ba6ef7",
+    "Voynich_Faz1_Raporu.html": "04ec49b5c6d332b480f1777de9cfcc17b82c2fd9aa92a8832bd3d26088cb4781",
+    "voynich_raporu_v4.html": "ec58f1de62062bcc3450b609ead302c6f19f3c2294cce9aeba471711372711d3",
+    "voynich_v5_comparison.html": "a8f19ef43f8c074ecc445c5a50e12ffb891987d1b6c278c4154d3e0342d6a9da"
+  },
+  "baseline": {
+    "lines": 111,
+    "tokens": 915,
+    "matches": 446,
+    "dropped_alpha_matches": 358,
+    "do_matches": 63,
+    "v4_matches": 445,
+    "gains": [
+      {
+        "label": "108r.37",
+        "raw_line": 3897,
+        "ordinal": 10,
+        "stem": "AŞU"
+      }
+    ],
+    "archived_text_equal": true
+  },
+  "projected_types": 272,
+  "experiments": {
+    "A": {
+      "min": 128,
+      "median": 305.5,
+      "max": 553,
+      "at_least_observed": 35,
+      "n": 500,
+      "mean": 314.404,
+      "p_corrected": 0.0718562874251497,
+      "reference": {
+        "min": 128,
+        "median": 305.5,
+        "max": 553,
+        "at_least_observed": 35
+      },
+      "reference_equal": true
+    },
+    "B": {
+      "min": 224,
+      "median": 300.0,
+      "max": 400,
+      "at_least_observed": 0,
+      "n": 500,
+      "mean": 300.412,
+      "p_corrected": 0.001996007984031936,
+      "reference": {
+        "min": 224,
+        "median": 300,
+        "max": 400,
+        "at_least_observed": 0
+      },
+      "reference_equal": true
+    }
+  },
+  "runs": [
+    {
+      "experiment": "A",
+      "run": 1,
+      "score": 290
+    },
+    {
+      "experiment": "A",
+      "run": 2,
+      "score": 218
+    },
+    {
+      "experiment": "A",
+      "run": 3,
+      "score": 378
+    },
+    {
+      "experiment": "A",
+      "run": 4,
+      "score": 424
+    },
+    {
+      "experiment": "A",
+      "run": 5,
+      "score": 213
+    },
+    {
+      "experiment": "A",
+      "run": 6,
+      "score": 432
+    },
+    {
+      "experiment": "A",
+      "run": 7,
+      "score": 315
+    },
+    {
+      "experiment": "A",
+      "run": 8,
+      "score": 206
+    },
+    {
+      "experiment": "A",
+      "run": 9,
+      "score": 390
+    },
+    {
+      "experiment": "A",
+      "run": 10,
+      "score": 412
+    },
+    {
+      "experiment": "A",
+      "run": 11,
+      "score": 315
+    },
+    {
+      "experiment": "A",
+      "run": 12,
+      "score": 290
+    },
+    {
+      "experiment": "A",
+      "run": 13,
+      "score": 336
+    },
+    {
+      "experiment": "A",
+      "run": 14,
+      "score": 241
+    },
+    {
+      "experiment": "A",
+      "run": 15,
+      "score": 267
+    },
+    {
+      "experiment": "A",
+      "run": 16,
+      "score": 350
+    },
+    {
+      "experiment": "A",
+      "run": 17,
+      "score": 250
+    },
+    {
+      "experiment": "A",
+      "run": 18,
+      "score": 166
+    },
+    {
+      "experiment": "A",
+      "run": 19,
+      "score": 247
+    },
+    {
+      "experiment": "A",
+      "run": 20,
+      "score": 342
+    },
+    {
+      "experiment": "A",
+      "run": 21,
+      "score": 215
+    },
+    {
+      "experiment": "A",
+      "run": 22,
+      "score": 271
+    },
+    {
+      "experiment": "A",
+      "run": 23,
+      "score": 250
+    },
+    {
+      "experiment": "A",
+      "run": 24,
+      "score": 258
+    },
+    {
+      "experiment": "A",
+      "run": 25,
+      "score": 259
+    },
+    {
+      "experiment": "A",
+      "run": 26,
+      "score": 283
+    },
+    {
+      "experiment": "A",
+      "run": 27,
+      "score": 362
+    },
+    {
+      "experiment": "A",
+      "run": 28,
+      "score": 509
+    },
+    {
+      "experiment": "A",
+      "run": 29,
+      "score": 271
+    },
+    {
+      "experiment": "A",
+      "run": 30,
+      "score": 242
+    },
+    {
+      "experiment": "A",
+      "run": 31,
+      "score": 284
+    },
+    {
+      "experiment": "A",
+      "run": 32,
+      "score": 379
+    },
+    {
+      "experiment": "A",
+      "run": 33,
+      "score": 418
+    },
+    {
+      "experiment": "A",
+      "run": 34,
+      "score": 383
+    },
+    {
+      "experiment": "A",
+      "run": 35,
+      "score": 299
+    },
+    {
+      "experiment": "A",
+      "run": 36,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 37,
+      "score": 426
+    },
+    {
+      "experiment": "A",
+      "run": 38,
+      "score": 401
+    },
+    {
+      "experiment": "A",
+      "run": 39,
+      "score": 380
+    },
+    {
+      "experiment": "A",
+      "run": 40,
+      "score": 253
+    },
+    {
+      "experiment": "A",
+      "run": 41,
+      "score": 270
+    },
+    {
+      "experiment": "A",
+      "run": 42,
+      "score": 359
+    },
+    {
+      "experiment": "A",
+      "run": 43,
+      "score": 259
+    },
+    {
+      "experiment": "A",
+      "run": 44,
+      "score": 306
+    },
+    {
+      "experiment": "A",
+      "run": 45,
+      "score": 373
+    },
+    {
+      "experiment": "A",
+      "run": 46,
+      "score": 381
+    },
+    {
+      "experiment": "A",
+      "run": 47,
+      "score": 447
+    },
+    {
+      "experiment": "A",
+      "run": 48,
+      "score": 242
+    },
+    {
+      "experiment": "A",
+      "run": 49,
+      "score": 209
+    },
+    {
+      "experiment": "A",
+      "run": 50,
+      "score": 282
+    },
+    {
+      "experiment": "A",
+      "run": 51,
+      "score": 340
+    },
+    {
+      "experiment": "A",
+      "run": 52,
+      "score": 339
+    },
+    {
+      "experiment": "A",
+      "run": 53,
+      "score": 251
+    },
+    {
+      "experiment": "A",
+      "run": 54,
+      "score": 197
+    },
+    {
+      "experiment": "A",
+      "run": 55,
+      "score": 359
+    },
+    {
+      "experiment": "A",
+      "run": 56,
+      "score": 191
+    },
+    {
+      "experiment": "A",
+      "run": 57,
+      "score": 405
+    },
+    {
+      "experiment": "A",
+      "run": 58,
+      "score": 297
+    },
+    {
+      "experiment": "A",
+      "run": 59,
+      "score": 438
+    },
+    {
+      "experiment": "A",
+      "run": 60,
+      "score": 306
+    },
+    {
+      "experiment": "A",
+      "run": 61,
+      "score": 321
+    },
+    {
+      "experiment": "A",
+      "run": 62,
+      "score": 417
+    },
+    {
+      "experiment": "A",
+      "run": 63,
+      "score": 221
+    },
+    {
+      "experiment": "A",
+      "run": 64,
+      "score": 409
+    },
+    {
+      "experiment": "A",
+      "run": 65,
+      "score": 408
+    },
+    {
+      "experiment": "A",
+      "run": 66,
+      "score": 383
+    },
+    {
+      "experiment": "A",
+      "run": 67,
+      "score": 290
+    },
+    {
+      "experiment": "A",
+      "run": 68,
+      "score": 317
+    },
+    {
+      "experiment": "A",
+      "run": 69,
+      "score": 260
+    },
+    {
+      "experiment": "A",
+      "run": 70,
+      "score": 461
+    },
+    {
+      "experiment": "A",
+      "run": 71,
+      "score": 218
+    },
+    {
+      "experiment": "A",
+      "run": 72,
+      "score": 248
+    },
+    {
+      "experiment": "A",
+      "run": 73,
+      "score": 267
+    },
+    {
+      "experiment": "A",
+      "run": 74,
+      "score": 304
+    },
+    {
+      "experiment": "A",
+      "run": 75,
+      "score": 268
+    },
+    {
+      "experiment": "A",
+      "run": 76,
+      "score": 296
+    },
+    {
+      "experiment": "A",
+      "run": 77,
+      "score": 449
+    },
+    {
+      "experiment": "A",
+      "run": 78,
+      "score": 449
+    },
+    {
+      "experiment": "A",
+      "run": 79,
+      "score": 230
+    },
+    {
+      "experiment": "A",
+      "run": 80,
+      "score": 322
+    },
+    {
+      "experiment": "A",
+      "run": 81,
+      "score": 318
+    },
+    {
+      "experiment": "A",
+      "run": 82,
+      "score": 343
+    },
+    {
+      "experiment": "A",
+      "run": 83,
+      "score": 228
+    },
+    {
+      "experiment": "A",
+      "run": 84,
+      "score": 217
+    },
+    {
+      "experiment": "A",
+      "run": 85,
+      "score": 517
+    },
+    {
+      "experiment": "A",
+      "run": 86,
+      "score": 308
+    },
+    {
+      "experiment": "A",
+      "run": 87,
+      "score": 277
+    },
+    {
+      "experiment": "A",
+      "run": 88,
+      "score": 219
+    },
+    {
+      "experiment": "A",
+      "run": 89,
+      "score": 213
+    },
+    {
+      "experiment": "A",
+      "run": 90,
+      "score": 278
+    },
+    {
+      "experiment": "A",
+      "run": 91,
+      "score": 290
+    },
+    {
+      "experiment": "A",
+      "run": 92,
+      "score": 357
+    },
+    {
+      "experiment": "A",
+      "run": 93,
+      "score": 350
+    },
+    {
+      "experiment": "A",
+      "run": 94,
+      "score": 253
+    },
+    {
+      "experiment": "A",
+      "run": 95,
+      "score": 514
+    },
+    {
+      "experiment": "A",
+      "run": 96,
+      "score": 235
+    },
+    {
+      "experiment": "A",
+      "run": 97,
+      "score": 341
+    },
+    {
+      "experiment": "A",
+      "run": 98,
+      "score": 363
+    },
+    {
+      "experiment": "A",
+      "run": 99,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 100,
+      "score": 336
+    },
+    {
+      "experiment": "A",
+      "run": 101,
+      "score": 378
+    },
+    {
+      "experiment": "A",
+      "run": 102,
+      "score": 277
+    },
+    {
+      "experiment": "A",
+      "run": 103,
+      "score": 255
+    },
+    {
+      "experiment": "A",
+      "run": 104,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 105,
+      "score": 394
+    },
+    {
+      "experiment": "A",
+      "run": 106,
+      "score": 371
+    },
+    {
+      "experiment": "A",
+      "run": 107,
+      "score": 449
+    },
+    {
+      "experiment": "A",
+      "run": 108,
+      "score": 420
+    },
+    {
+      "experiment": "A",
+      "run": 109,
+      "score": 325
+    },
+    {
+      "experiment": "A",
+      "run": 110,
+      "score": 380
+    },
+    {
+      "experiment": "A",
+      "run": 111,
+      "score": 202
+    },
+    {
+      "experiment": "A",
+      "run": 112,
+      "score": 180
+    },
+    {
+      "experiment": "A",
+      "run": 113,
+      "score": 358
+    },
+    {
+      "experiment": "A",
+      "run": 114,
+      "score": 326
+    },
+    {
+      "experiment": "A",
+      "run": 115,
+      "score": 312
+    },
+    {
+      "experiment": "A",
+      "run": 116,
+      "score": 256
+    },
+    {
+      "experiment": "A",
+      "run": 117,
+      "score": 159
+    },
+    {
+      "experiment": "A",
+      "run": 118,
+      "score": 266
+    },
+    {
+      "experiment": "A",
+      "run": 119,
+      "score": 296
+    },
+    {
+      "experiment": "A",
+      "run": 120,
+      "score": 225
+    },
+    {
+      "experiment": "A",
+      "run": 121,
+      "score": 321
+    },
+    {
+      "experiment": "A",
+      "run": 122,
+      "score": 428
+    },
+    {
+      "experiment": "A",
+      "run": 123,
+      "score": 295
+    },
+    {
+      "experiment": "A",
+      "run": 124,
+      "score": 261
+    },
+    {
+      "experiment": "A",
+      "run": 125,
+      "score": 297
+    },
+    {
+      "experiment": "A",
+      "run": 126,
+      "score": 253
+    },
+    {
+      "experiment": "A",
+      "run": 127,
+      "score": 248
+    },
+    {
+      "experiment": "A",
+      "run": 128,
+      "score": 399
+    },
+    {
+      "experiment": "A",
+      "run": 129,
+      "score": 239
+    },
+    {
+      "experiment": "A",
+      "run": 130,
+      "score": 285
+    },
+    {
+      "experiment": "A",
+      "run": 131,
+      "score": 229
+    },
+    {
+      "experiment": "A",
+      "run": 132,
+      "score": 253
+    },
+    {
+      "experiment": "A",
+      "run": 133,
+      "score": 226
+    },
+    {
+      "experiment": "A",
+      "run": 134,
+      "score": 553
+    },
+    {
+      "experiment": "A",
+      "run": 135,
+      "score": 211
+    },
+    {
+      "experiment": "A",
+      "run": 136,
+      "score": 336
+    },
+    {
+      "experiment": "A",
+      "run": 137,
+      "score": 503
+    },
+    {
+      "experiment": "A",
+      "run": 138,
+      "score": 287
+    },
+    {
+      "experiment": "A",
+      "run": 139,
+      "score": 266
+    },
+    {
+      "experiment": "A",
+      "run": 140,
+      "score": 337
+    },
+    {
+      "experiment": "A",
+      "run": 141,
+      "score": 315
+    },
+    {
+      "experiment": "A",
+      "run": 142,
+      "score": 341
+    },
+    {
+      "experiment": "A",
+      "run": 143,
+      "score": 300
+    },
+    {
+      "experiment": "A",
+      "run": 144,
+      "score": 236
+    },
+    {
+      "experiment": "A",
+      "run": 145,
+      "score": 435
+    },
+    {
+      "experiment": "A",
+      "run": 146,
+      "score": 405
+    },
+    {
+      "experiment": "A",
+      "run": 147,
+      "score": 238
+    },
+    {
+      "experiment": "A",
+      "run": 148,
+      "score": 324
+    },
+    {
+      "experiment": "A",
+      "run": 149,
+      "score": 216
+    },
+    {
+      "experiment": "A",
+      "run": 150,
+      "score": 355
+    },
+    {
+      "experiment": "A",
+      "run": 151,
+      "score": 454
+    },
+    {
+      "experiment": "A",
+      "run": 152,
+      "score": 318
+    },
+    {
+      "experiment": "A",
+      "run": 153,
+      "score": 418
+    },
+    {
+      "experiment": "A",
+      "run": 154,
+      "score": 271
+    },
+    {
+      "experiment": "A",
+      "run": 155,
+      "score": 319
+    },
+    {
+      "experiment": "A",
+      "run": 156,
+      "score": 356
+    },
+    {
+      "experiment": "A",
+      "run": 157,
+      "score": 317
+    },
+    {
+      "experiment": "A",
+      "run": 158,
+      "score": 177
+    },
+    {
+      "experiment": "A",
+      "run": 159,
+      "score": 374
+    },
+    {
+      "experiment": "A",
+      "run": 160,
+      "score": 276
+    },
+    {
+      "experiment": "A",
+      "run": 161,
+      "score": 225
+    },
+    {
+      "experiment": "A",
+      "run": 162,
+      "score": 257
+    },
+    {
+      "experiment": "A",
+      "run": 163,
+      "score": 417
+    },
+    {
+      "experiment": "A",
+      "run": 164,
+      "score": 266
+    },
+    {
+      "experiment": "A",
+      "run": 165,
+      "score": 307
+    },
+    {
+      "experiment": "A",
+      "run": 166,
+      "score": 207
+    },
+    {
+      "experiment": "A",
+      "run": 167,
+      "score": 251
+    },
+    {
+      "experiment": "A",
+      "run": 168,
+      "score": 247
+    },
+    {
+      "experiment": "A",
+      "run": 169,
+      "score": 404
+    },
+    {
+      "experiment": "A",
+      "run": 170,
+      "score": 220
+    },
+    {
+      "experiment": "A",
+      "run": 171,
+      "score": 302
+    },
+    {
+      "experiment": "A",
+      "run": 172,
+      "score": 292
+    },
+    {
+      "experiment": "A",
+      "run": 173,
+      "score": 267
+    },
+    {
+      "experiment": "A",
+      "run": 174,
+      "score": 471
+    },
+    {
+      "experiment": "A",
+      "run": 175,
+      "score": 323
+    },
+    {
+      "experiment": "A",
+      "run": 176,
+      "score": 298
+    },
+    {
+      "experiment": "A",
+      "run": 177,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 178,
+      "score": 428
+    },
+    {
+      "experiment": "A",
+      "run": 179,
+      "score": 256
+    },
+    {
+      "experiment": "A",
+      "run": 180,
+      "score": 331
+    },
+    {
+      "experiment": "A",
+      "run": 181,
+      "score": 264
+    },
+    {
+      "experiment": "A",
+      "run": 182,
+      "score": 307
+    },
+    {
+      "experiment": "A",
+      "run": 183,
+      "score": 475
+    },
+    {
+      "experiment": "A",
+      "run": 184,
+      "score": 378
+    },
+    {
+      "experiment": "A",
+      "run": 185,
+      "score": 354
+    },
+    {
+      "experiment": "A",
+      "run": 186,
+      "score": 344
+    },
+    {
+      "experiment": "A",
+      "run": 187,
+      "score": 290
+    },
+    {
+      "experiment": "A",
+      "run": 188,
+      "score": 269
+    },
+    {
+      "experiment": "A",
+      "run": 189,
+      "score": 284
+    },
+    {
+      "experiment": "A",
+      "run": 190,
+      "score": 242
+    },
+    {
+      "experiment": "A",
+      "run": 191,
+      "score": 416
+    },
+    {
+      "experiment": "A",
+      "run": 192,
+      "score": 387
+    },
+    {
+      "experiment": "A",
+      "run": 193,
+      "score": 361
+    },
+    {
+      "experiment": "A",
+      "run": 194,
+      "score": 272
+    },
+    {
+      "experiment": "A",
+      "run": 195,
+      "score": 325
+    },
+    {
+      "experiment": "A",
+      "run": 196,
+      "score": 465
+    },
+    {
+      "experiment": "A",
+      "run": 197,
+      "score": 281
+    },
+    {
+      "experiment": "A",
+      "run": 198,
+      "score": 239
+    },
+    {
+      "experiment": "A",
+      "run": 199,
+      "score": 212
+    },
+    {
+      "experiment": "A",
+      "run": 200,
+      "score": 365
+    },
+    {
+      "experiment": "A",
+      "run": 201,
+      "score": 403
+    },
+    {
+      "experiment": "A",
+      "run": 202,
+      "score": 290
+    },
+    {
+      "experiment": "A",
+      "run": 203,
+      "score": 310
+    },
+    {
+      "experiment": "A",
+      "run": 204,
+      "score": 371
+    },
+    {
+      "experiment": "A",
+      "run": 205,
+      "score": 349
+    },
+    {
+      "experiment": "A",
+      "run": 206,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 207,
+      "score": 368
+    },
+    {
+      "experiment": "A",
+      "run": 208,
+      "score": 301
+    },
+    {
+      "experiment": "A",
+      "run": 209,
+      "score": 376
+    },
+    {
+      "experiment": "A",
+      "run": 210,
+      "score": 305
+    },
+    {
+      "experiment": "A",
+      "run": 211,
+      "score": 306
+    },
+    {
+      "experiment": "A",
+      "run": 212,
+      "score": 474
+    },
+    {
+      "experiment": "A",
+      "run": 213,
+      "score": 281
+    },
+    {
+      "experiment": "A",
+      "run": 214,
+      "score": 278
+    },
+    {
+      "experiment": "A",
+      "run": 215,
+      "score": 276
+    },
+    {
+      "experiment": "A",
+      "run": 216,
+      "score": 262
+    },
+    {
+      "experiment": "A",
+      "run": 217,
+      "score": 334
+    },
+    {
+      "experiment": "A",
+      "run": 218,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 219,
+      "score": 281
+    },
+    {
+      "experiment": "A",
+      "run": 220,
+      "score": 351
+    },
+    {
+      "experiment": "A",
+      "run": 221,
+      "score": 302
+    },
+    {
+      "experiment": "A",
+      "run": 222,
+      "score": 370
+    },
+    {
+      "experiment": "A",
+      "run": 223,
+      "score": 219
+    },
+    {
+      "experiment": "A",
+      "run": 224,
+      "score": 330
+    },
+    {
+      "experiment": "A",
+      "run": 225,
+      "score": 302
+    },
+    {
+      "experiment": "A",
+      "run": 226,
+      "score": 226
+    },
+    {
+      "experiment": "A",
+      "run": 227,
+      "score": 254
+    },
+    {
+      "experiment": "A",
+      "run": 228,
+      "score": 297
+    },
+    {
+      "experiment": "A",
+      "run": 229,
+      "score": 254
+    },
+    {
+      "experiment": "A",
+      "run": 230,
+      "score": 369
+    },
+    {
+      "experiment": "A",
+      "run": 231,
+      "score": 359
+    },
+    {
+      "experiment": "A",
+      "run": 232,
+      "score": 280
+    },
+    {
+      "experiment": "A",
+      "run": 233,
+      "score": 236
+    },
+    {
+      "experiment": "A",
+      "run": 234,
+      "score": 318
+    },
+    {
+      "experiment": "A",
+      "run": 235,
+      "score": 427
+    },
+    {
+      "experiment": "A",
+      "run": 236,
+      "score": 380
+    },
+    {
+      "experiment": "A",
+      "run": 237,
+      "score": 260
+    },
+    {
+      "experiment": "A",
+      "run": 238,
+      "score": 276
+    },
+    {
+      "experiment": "A",
+      "run": 239,
+      "score": 324
+    },
+    {
+      "experiment": "A",
+      "run": 240,
+      "score": 269
+    },
+    {
+      "experiment": "A",
+      "run": 241,
+      "score": 249
+    },
+    {
+      "experiment": "A",
+      "run": 242,
+      "score": 441
+    },
+    {
+      "experiment": "A",
+      "run": 243,
+      "score": 287
+    },
+    {
+      "experiment": "A",
+      "run": 244,
+      "score": 128
+    },
+    {
+      "experiment": "A",
+      "run": 245,
+      "score": 227
+    },
+    {
+      "experiment": "A",
+      "run": 246,
+      "score": 265
+    },
+    {
+      "experiment": "A",
+      "run": 247,
+      "score": 246
+    },
+    {
+      "experiment": "A",
+      "run": 248,
+      "score": 239
+    },
+    {
+      "experiment": "A",
+      "run": 249,
+      "score": 235
+    },
+    {
+      "experiment": "A",
+      "run": 250,
+      "score": 207
+    },
+    {
+      "experiment": "A",
+      "run": 251,
+      "score": 266
+    },
+    {
+      "experiment": "A",
+      "run": 252,
+      "score": 523
+    },
+    {
+      "experiment": "A",
+      "run": 253,
+      "score": 436
+    },
+    {
+      "experiment": "A",
+      "run": 254,
+      "score": 239
+    },
+    {
+      "experiment": "A",
+      "run": 255,
+      "score": 305
+    },
+    {
+      "experiment": "A",
+      "run": 256,
+      "score": 255
+    },
+    {
+      "experiment": "A",
+      "run": 257,
+      "score": 271
+    },
+    {
+      "experiment": "A",
+      "run": 258,
+      "score": 330
+    },
+    {
+      "experiment": "A",
+      "run": 259,
+      "score": 311
+    },
+    {
+      "experiment": "A",
+      "run": 260,
+      "score": 222
+    },
+    {
+      "experiment": "A",
+      "run": 261,
+      "score": 289
+    },
+    {
+      "experiment": "A",
+      "run": 262,
+      "score": 347
+    },
+    {
+      "experiment": "A",
+      "run": 263,
+      "score": 346
+    },
+    {
+      "experiment": "A",
+      "run": 264,
+      "score": 220
+    },
+    {
+      "experiment": "A",
+      "run": 265,
+      "score": 405
+    },
+    {
+      "experiment": "A",
+      "run": 266,
+      "score": 274
+    },
+    {
+      "experiment": "A",
+      "run": 267,
+      "score": 318
+    },
+    {
+      "experiment": "A",
+      "run": 268,
+      "score": 469
+    },
+    {
+      "experiment": "A",
+      "run": 269,
+      "score": 189
+    },
+    {
+      "experiment": "A",
+      "run": 270,
+      "score": 313
+    },
+    {
+      "experiment": "A",
+      "run": 271,
+      "score": 283
+    },
+    {
+      "experiment": "A",
+      "run": 272,
+      "score": 397
+    },
+    {
+      "experiment": "A",
+      "run": 273,
+      "score": 282
+    },
+    {
+      "experiment": "A",
+      "run": 274,
+      "score": 264
+    },
+    {
+      "experiment": "A",
+      "run": 275,
+      "score": 253
+    },
+    {
+      "experiment": "A",
+      "run": 276,
+      "score": 369
+    },
+    {
+      "experiment": "A",
+      "run": 277,
+      "score": 343
+    },
+    {
+      "experiment": "A",
+      "run": 278,
+      "score": 281
+    },
+    {
+      "experiment": "A",
+      "run": 279,
+      "score": 311
+    },
+    {
+      "experiment": "A",
+      "run": 280,
+      "score": 310
+    },
+    {
+      "experiment": "A",
+      "run": 281,
+      "score": 279
+    },
+    {
+      "experiment": "A",
+      "run": 282,
+      "score": 237
+    },
+    {
+      "experiment": "A",
+      "run": 283,
+      "score": 373
+    },
+    {
+      "experiment": "A",
+      "run": 284,
+      "score": 254
+    },
+    {
+      "experiment": "A",
+      "run": 285,
+      "score": 314
+    },
+    {
+      "experiment": "A",
+      "run": 286,
+      "score": 234
+    },
+    {
+      "experiment": "A",
+      "run": 287,
+      "score": 211
+    },
+    {
+      "experiment": "A",
+      "run": 288,
+      "score": 345
+    },
+    {
+      "experiment": "A",
+      "run": 289,
+      "score": 299
+    },
+    {
+      "experiment": "A",
+      "run": 290,
+      "score": 309
+    },
+    {
+      "experiment": "A",
+      "run": 291,
+      "score": 303
+    },
+    {
+      "experiment": "A",
+      "run": 292,
+      "score": 392
+    },
+    {
+      "experiment": "A",
+      "run": 293,
+      "score": 432
+    },
+    {
+      "experiment": "A",
+      "run": 294,
+      "score": 201
+    },
+    {
+      "experiment": "A",
+      "run": 295,
+      "score": 350
+    },
+    {
+      "experiment": "A",
+      "run": 296,
+      "score": 184
+    },
+    {
+      "experiment": "A",
+      "run": 297,
+      "score": 362
+    },
+    {
+      "experiment": "A",
+      "run": 298,
+      "score": 333
+    },
+    {
+      "experiment": "A",
+      "run": 299,
+      "score": 253
+    },
+    {
+      "experiment": "A",
+      "run": 300,
+      "score": 335
+    },
+    {
+      "experiment": "A",
+      "run": 301,
+      "score": 142
+    },
+    {
+      "experiment": "A",
+      "run": 302,
+      "score": 391
+    },
+    {
+      "experiment": "A",
+      "run": 303,
+      "score": 280
+    },
+    {
+      "experiment": "A",
+      "run": 304,
+      "score": 433
+    },
+    {
+      "experiment": "A",
+      "run": 305,
+      "score": 305
+    },
+    {
+      "experiment": "A",
+      "run": 306,
+      "score": 242
+    },
+    {
+      "experiment": "A",
+      "run": 307,
+      "score": 285
+    },
+    {
+      "experiment": "A",
+      "run": 308,
+      "score": 191
+    },
+    {
+      "experiment": "A",
+      "run": 309,
+      "score": 466
+    },
+    {
+      "experiment": "A",
+      "run": 310,
+      "score": 283
+    },
+    {
+      "experiment": "A",
+      "run": 311,
+      "score": 459
+    },
+    {
+      "experiment": "A",
+      "run": 312,
+      "score": 251
+    },
+    {
+      "experiment": "A",
+      "run": 313,
+      "score": 284
+    },
+    {
+      "experiment": "A",
+      "run": 314,
+      "score": 255
+    },
+    {
+      "experiment": "A",
+      "run": 315,
+      "score": 363
+    },
+    {
+      "experiment": "A",
+      "run": 316,
+      "score": 399
+    },
+    {
+      "experiment": "A",
+      "run": 317,
+      "score": 193
+    },
+    {
+      "experiment": "A",
+      "run": 318,
+      "score": 403
+    },
+    {
+      "experiment": "A",
+      "run": 319,
+      "score": 525
+    },
+    {
+      "experiment": "A",
+      "run": 320,
+      "score": 410
+    },
+    {
+      "experiment": "A",
+      "run": 321,
+      "score": 255
+    },
+    {
+      "experiment": "A",
+      "run": 322,
+      "score": 245
+    },
+    {
+      "experiment": "A",
+      "run": 323,
+      "score": 307
+    },
+    {
+      "experiment": "A",
+      "run": 324,
+      "score": 236
+    },
+    {
+      "experiment": "A",
+      "run": 325,
+      "score": 451
+    },
+    {
+      "experiment": "A",
+      "run": 326,
+      "score": 209
+    },
+    {
+      "experiment": "A",
+      "run": 327,
+      "score": 280
+    },
+    {
+      "experiment": "A",
+      "run": 328,
+      "score": 308
+    },
+    {
+      "experiment": "A",
+      "run": 329,
+      "score": 387
+    },
+    {
+      "experiment": "A",
+      "run": 330,
+      "score": 226
+    },
+    {
+      "experiment": "A",
+      "run": 331,
+      "score": 327
+    },
+    {
+      "experiment": "A",
+      "run": 332,
+      "score": 392
+    },
+    {
+      "experiment": "A",
+      "run": 333,
+      "score": 261
+    },
+    {
+      "experiment": "A",
+      "run": 334,
+      "score": 552
+    },
+    {
+      "experiment": "A",
+      "run": 335,
+      "score": 245
+    },
+    {
+      "experiment": "A",
+      "run": 336,
+      "score": 200
+    },
+    {
+      "experiment": "A",
+      "run": 337,
+      "score": 221
+    },
+    {
+      "experiment": "A",
+      "run": 338,
+      "score": 370
+    },
+    {
+      "experiment": "A",
+      "run": 339,
+      "score": 528
+    },
+    {
+      "experiment": "A",
+      "run": 340,
+      "score": 387
+    },
+    {
+      "experiment": "A",
+      "run": 341,
+      "score": 198
+    },
+    {
+      "experiment": "A",
+      "run": 342,
+      "score": 252
+    },
+    {
+      "experiment": "A",
+      "run": 343,
+      "score": 353
+    },
+    {
+      "experiment": "A",
+      "run": 344,
+      "score": 232
+    },
+    {
+      "experiment": "A",
+      "run": 345,
+      "score": 525
+    },
+    {
+      "experiment": "A",
+      "run": 346,
+      "score": 407
+    },
+    {
+      "experiment": "A",
+      "run": 347,
+      "score": 386
+    },
+    {
+      "experiment": "A",
+      "run": 348,
+      "score": 232
+    },
+    {
+      "experiment": "A",
+      "run": 349,
+      "score": 368
+    },
+    {
+      "experiment": "A",
+      "run": 350,
+      "score": 352
+    },
+    {
+      "experiment": "A",
+      "run": 351,
+      "score": 338
+    },
+    {
+      "experiment": "A",
+      "run": 352,
+      "score": 280
+    },
+    {
+      "experiment": "A",
+      "run": 353,
+      "score": 211
+    },
+    {
+      "experiment": "A",
+      "run": 354,
+      "score": 251
+    },
+    {
+      "experiment": "A",
+      "run": 355,
+      "score": 370
+    },
+    {
+      "experiment": "A",
+      "run": 356,
+      "score": 303
+    },
+    {
+      "experiment": "A",
+      "run": 357,
+      "score": 336
+    },
+    {
+      "experiment": "A",
+      "run": 358,
+      "score": 329
+    },
+    {
+      "experiment": "A",
+      "run": 359,
+      "score": 219
+    },
+    {
+      "experiment": "A",
+      "run": 360,
+      "score": 283
+    },
+    {
+      "experiment": "A",
+      "run": 361,
+      "score": 414
+    },
+    {
+      "experiment": "A",
+      "run": 362,
+      "score": 220
+    },
+    {
+      "experiment": "A",
+      "run": 363,
+      "score": 317
+    },
+    {
+      "experiment": "A",
+      "run": 364,
+      "score": 408
+    },
+    {
+      "experiment": "A",
+      "run": 365,
+      "score": 396
+    },
+    {
+      "experiment": "A",
+      "run": 366,
+      "score": 216
+    },
+    {
+      "experiment": "A",
+      "run": 367,
+      "score": 194
+    },
+    {
+      "experiment": "A",
+      "run": 368,
+      "score": 350
+    },
+    {
+      "experiment": "A",
+      "run": 369,
+      "score": 295
+    },
+    {
+      "experiment": "A",
+      "run": 370,
+      "score": 423
+    },
+    {
+      "experiment": "A",
+      "run": 371,
+      "score": 213
+    },
+    {
+      "experiment": "A",
+      "run": 372,
+      "score": 347
+    },
+    {
+      "experiment": "A",
+      "run": 373,
+      "score": 241
+    },
+    {
+      "experiment": "A",
+      "run": 374,
+      "score": 260
+    },
+    {
+      "experiment": "A",
+      "run": 375,
+      "score": 159
+    },
+    {
+      "experiment": "A",
+      "run": 376,
+      "score": 196
+    },
+    {
+      "experiment": "A",
+      "run": 377,
+      "score": 208
+    },
+    {
+      "experiment": "A",
+      "run": 378,
+      "score": 369
+    },
+    {
+      "experiment": "A",
+      "run": 379,
+      "score": 272
+    },
+    {
+      "experiment": "A",
+      "run": 380,
+      "score": 259
+    },
+    {
+      "experiment": "A",
+      "run": 381,
+      "score": 329
+    },
+    {
+      "experiment": "A",
+      "run": 382,
+      "score": 378
+    },
+    {
+      "experiment": "A",
+      "run": 383,
+      "score": 267
+    },
+    {
+      "experiment": "A",
+      "run": 384,
+      "score": 276
+    },
+    {
+      "experiment": "A",
+      "run": 385,
+      "score": 250
+    },
+    {
+      "experiment": "A",
+      "run": 386,
+      "score": 399
+    },
+    {
+      "experiment": "A",
+      "run": 387,
+      "score": 399
+    },
+    {
+      "experiment": "A",
+      "run": 388,
+      "score": 463
+    },
+    {
+      "experiment": "A",
+      "run": 389,
+      "score": 230
+    },
+    {
+      "experiment": "A",
+      "run": 390,
+      "score": 314
+    },
+    {
+      "experiment": "A",
+      "run": 391,
+      "score": 319
+    },
+    {
+      "experiment": "A",
+      "run": 392,
+      "score": 306
+    },
+    {
+      "experiment": "A",
+      "run": 393,
+      "score": 266
+    },
+    {
+      "experiment": "A",
+      "run": 394,
+      "score": 444
+    },
+    {
+      "experiment": "A",
+      "run": 395,
+      "score": 220
+    },
+    {
+      "experiment": "A",
+      "run": 396,
+      "score": 430
+    },
+    {
+      "experiment": "A",
+      "run": 397,
+      "score": 370
+    },
+    {
+      "experiment": "A",
+      "run": 398,
+      "score": 369
+    },
+    {
+      "experiment": "A",
+      "run": 399,
+      "score": 390
+    },
+    {
+      "experiment": "A",
+      "run": 400,
+      "score": 277
+    },
+    {
+      "experiment": "A",
+      "run": 401,
+      "score": 331
+    },
+    {
+      "experiment": "A",
+      "run": 402,
+      "score": 331
+    },
+    {
+      "experiment": "A",
+      "run": 403,
+      "score": 298
+    },
+    {
+      "experiment": "A",
+      "run": 404,
+      "score": 212
+    },
+    {
+      "experiment": "A",
+      "run": 405,
+      "score": 360
+    },
+    {
+      "experiment": "A",
+      "run": 406,
+      "score": 295
+    },
+    {
+      "experiment": "A",
+      "run": 407,
+      "score": 204
+    },
+    {
+      "experiment": "A",
+      "run": 408,
+      "score": 294
+    },
+    {
+      "experiment": "A",
+      "run": 409,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 410,
+      "score": 280
+    },
+    {
+      "experiment": "A",
+      "run": 411,
+      "score": 225
+    },
+    {
+      "experiment": "A",
+      "run": 412,
+      "score": 336
+    },
+    {
+      "experiment": "A",
+      "run": 413,
+      "score": 390
+    },
+    {
+      "experiment": "A",
+      "run": 414,
+      "score": 509
+    },
+    {
+      "experiment": "A",
+      "run": 415,
+      "score": 289
+    },
+    {
+      "experiment": "A",
+      "run": 416,
+      "score": 310
+    },
+    {
+      "experiment": "A",
+      "run": 417,
+      "score": 382
+    },
+    {
+      "experiment": "A",
+      "run": 418,
+      "score": 377
+    },
+    {
+      "experiment": "A",
+      "run": 419,
+      "score": 291
+    },
+    {
+      "experiment": "A",
+      "run": 420,
+      "score": 204
+    },
+    {
+      "experiment": "A",
+      "run": 421,
+      "score": 243
+    },
+    {
+      "experiment": "A",
+      "run": 422,
+      "score": 193
+    },
+    {
+      "experiment": "A",
+      "run": 423,
+      "score": 246
+    },
+    {
+      "experiment": "A",
+      "run": 424,
+      "score": 214
+    },
+    {
+      "experiment": "A",
+      "run": 425,
+      "score": 279
+    },
+    {
+      "experiment": "A",
+      "run": 426,
+      "score": 314
+    },
+    {
+      "experiment": "A",
+      "run": 427,
+      "score": 295
+    },
+    {
+      "experiment": "A",
+      "run": 428,
+      "score": 218
+    },
+    {
+      "experiment": "A",
+      "run": 429,
+      "score": 395
+    },
+    {
+      "experiment": "A",
+      "run": 430,
+      "score": 364
+    },
+    {
+      "experiment": "A",
+      "run": 431,
+      "score": 540
+    },
+    {
+      "experiment": "A",
+      "run": 432,
+      "score": 203
+    },
+    {
+      "experiment": "A",
+      "run": 433,
+      "score": 357
+    },
+    {
+      "experiment": "A",
+      "run": 434,
+      "score": 439
+    },
+    {
+      "experiment": "A",
+      "run": 435,
+      "score": 212
+    },
+    {
+      "experiment": "A",
+      "run": 436,
+      "score": 419
+    },
+    {
+      "experiment": "A",
+      "run": 437,
+      "score": 359
+    },
+    {
+      "experiment": "A",
+      "run": 438,
+      "score": 496
+    },
+    {
+      "experiment": "A",
+      "run": 439,
+      "score": 330
+    },
+    {
+      "experiment": "A",
+      "run": 440,
+      "score": 287
+    },
+    {
+      "experiment": "A",
+      "run": 441,
+      "score": 420
+    },
+    {
+      "experiment": "A",
+      "run": 442,
+      "score": 360
+    },
+    {
+      "experiment": "A",
+      "run": 443,
+      "score": 307
+    },
+    {
+      "experiment": "A",
+      "run": 444,
+      "score": 388
+    },
+    {
+      "experiment": "A",
+      "run": 445,
+      "score": 317
+    },
+    {
+      "experiment": "A",
+      "run": 446,
+      "score": 338
+    },
+    {
+      "experiment": "A",
+      "run": 447,
+      "score": 298
+    },
+    {
+      "experiment": "A",
+      "run": 448,
+      "score": 265
+    },
+    {
+      "experiment": "A",
+      "run": 449,
+      "score": 338
+    },
+    {
+      "experiment": "A",
+      "run": 450,
+      "score": 248
+    },
+    {
+      "experiment": "A",
+      "run": 451,
+      "score": 241
+    },
+    {
+      "experiment": "A",
+      "run": 452,
+      "score": 313
+    },
+    {
+      "experiment": "A",
+      "run": 453,
+      "score": 416
+    },
+    {
+      "experiment": "A",
+      "run": 454,
+      "score": 340
+    },
+    {
+      "experiment": "A",
+      "run": 455,
+      "score": 263
+    },
+    {
+      "experiment": "A",
+      "run": 456,
+      "score": 289
+    },
+    {
+      "experiment": "A",
+      "run": 457,
+      "score": 379
+    },
+    {
+      "experiment": "A",
+      "run": 458,
+      "score": 352
+    },
+    {
+      "experiment": "A",
+      "run": 459,
+      "score": 345
+    },
+    {
+      "experiment": "A",
+      "run": 460,
+      "score": 308
+    },
+    {
+      "experiment": "A",
+      "run": 461,
+      "score": 263
+    },
+    {
+      "experiment": "A",
+      "run": 462,
+      "score": 184
+    },
+    {
+      "experiment": "A",
+      "run": 463,
+      "score": 314
+    },
+    {
+      "experiment": "A",
+      "run": 464,
+      "score": 470
+    },
+    {
+      "experiment": "A",
+      "run": 465,
+      "score": 399
+    },
+    {
+      "experiment": "A",
+      "run": 466,
+      "score": 450
+    },
+    {
+      "experiment": "A",
+      "run": 467,
+      "score": 252
+    },
+    {
+      "experiment": "A",
+      "run": 468,
+      "score": 282
+    },
+    {
+      "experiment": "A",
+      "run": 469,
+      "score": 291
+    },
+    {
+      "experiment": "A",
+      "run": 470,
+      "score": 388
+    },
+    {
+      "experiment": "A",
+      "run": 471,
+      "score": 263
+    },
+    {
+      "experiment": "A",
+      "run": 472,
+      "score": 270
+    },
+    {
+      "experiment": "A",
+      "run": 473,
+      "score": 185
+    },
+    {
+      "experiment": "A",
+      "run": 474,
+      "score": 173
+    },
+    {
+      "experiment": "A",
+      "run": 475,
+      "score": 441
+    },
+    {
+      "experiment": "A",
+      "run": 476,
+      "score": 200
+    },
+    {
+      "experiment": "A",
+      "run": 477,
+      "score": 225
+    },
+    {
+      "experiment": "A",
+      "run": 478,
+      "score": 490
+    },
+    {
+      "experiment": "A",
+      "run": 479,
+      "score": 490
+    },
+    {
+      "experiment": "A",
+      "run": 480,
+      "score": 246
+    },
+    {
+      "experiment": "A",
+      "run": 481,
+      "score": 346
+    },
+    {
+      "experiment": "A",
+      "run": 482,
+      "score": 306
+    },
+    {
+      "experiment": "A",
+      "run": 483,
+      "score": 330
+    },
+    {
+      "experiment": "A",
+      "run": 484,
+      "score": 306
+    },
+    {
+      "experiment": "A",
+      "run": 485,
+      "score": 453
+    },
+    {
+      "experiment": "A",
+      "run": 486,
+      "score": 427
+    },
+    {
+      "experiment": "A",
+      "run": 487,
+      "score": 364
+    },
+    {
+      "experiment": "A",
+      "run": 488,
+      "score": 455
+    },
+    {
+      "experiment": "A",
+      "run": 489,
+      "score": 194
+    },
+    {
+      "experiment": "A",
+      "run": 490,
+      "score": 322
+    },
+    {
+      "experiment": "A",
+      "run": 491,
+      "score": 395
+    },
+    {
+      "experiment": "A",
+      "run": 492,
+      "score": 323
+    },
+    {
+      "experiment": "A",
+      "run": 493,
+      "score": 400
+    },
+    {
+      "experiment": "A",
+      "run": 494,
+      "score": 321
+    },
+    {
+      "experiment": "A",
+      "run": 495,
+      "score": 358
+    },
+    {
+      "experiment": "A",
+      "run": 496,
+      "score": 373
+    },
+    {
+      "experiment": "A",
+      "run": 497,
+      "score": 346
+    },
+    {
+      "experiment": "A",
+      "run": 498,
+      "score": 413
+    },
+    {
+      "experiment": "A",
+      "run": 499,
+      "score": 481
+    },
+    {
+      "experiment": "A",
+      "run": 500,
+      "score": 157
+    },
+    {
+      "experiment": "B",
+      "run": 1,
+      "score": 344
+    },
+    {
+      "experiment": "B",
+      "run": 2,
+      "score": 247
+    },
+    {
+      "experiment": "B",
+      "run": 3,
+      "score": 297
+    },
+    {
+      "experiment": "B",
+      "run": 4,
+      "score": 336
+    },
+    {
+      "experiment": "B",
+      "run": 5,
+      "score": 263
+    },
+    {
+      "experiment": "B",
+      "run": 6,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 7,
+      "score": 325
+    },
+    {
+      "experiment": "B",
+      "run": 8,
+      "score": 325
+    },
+    {
+      "experiment": "B",
+      "run": 9,
+      "score": 297
+    },
+    {
+      "experiment": "B",
+      "run": 10,
+      "score": 299
+    },
+    {
+      "experiment": "B",
+      "run": 11,
+      "score": 330
+    },
+    {
+      "experiment": "B",
+      "run": 12,
+      "score": 367
+    },
+    {
+      "experiment": "B",
+      "run": 13,
+      "score": 309
+    },
+    {
+      "experiment": "B",
+      "run": 14,
+      "score": 307
+    },
+    {
+      "experiment": "B",
+      "run": 15,
+      "score": 264
+    },
+    {
+      "experiment": "B",
+      "run": 16,
+      "score": 302
+    },
+    {
+      "experiment": "B",
+      "run": 17,
+      "score": 329
+    },
+    {
+      "experiment": "B",
+      "run": 18,
+      "score": 327
+    },
+    {
+      "experiment": "B",
+      "run": 19,
+      "score": 335
+    },
+    {
+      "experiment": "B",
+      "run": 20,
+      "score": 368
+    },
+    {
+      "experiment": "B",
+      "run": 21,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 22,
+      "score": 285
+    },
+    {
+      "experiment": "B",
+      "run": 23,
+      "score": 285
+    },
+    {
+      "experiment": "B",
+      "run": 24,
+      "score": 313
+    },
+    {
+      "experiment": "B",
+      "run": 25,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 26,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 27,
+      "score": 329
+    },
+    {
+      "experiment": "B",
+      "run": 28,
+      "score": 303
+    },
+    {
+      "experiment": "B",
+      "run": 29,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 30,
+      "score": 298
+    },
+    {
+      "experiment": "B",
+      "run": 31,
+      "score": 304
+    },
+    {
+      "experiment": "B",
+      "run": 32,
+      "score": 252
+    },
+    {
+      "experiment": "B",
+      "run": 33,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 34,
+      "score": 297
+    },
+    {
+      "experiment": "B",
+      "run": 35,
+      "score": 224
+    },
+    {
+      "experiment": "B",
+      "run": 36,
+      "score": 338
+    },
+    {
+      "experiment": "B",
+      "run": 37,
+      "score": 366
+    },
+    {
+      "experiment": "B",
+      "run": 38,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 39,
+      "score": 354
+    },
+    {
+      "experiment": "B",
+      "run": 40,
+      "score": 263
+    },
+    {
+      "experiment": "B",
+      "run": 41,
+      "score": 316
+    },
+    {
+      "experiment": "B",
+      "run": 42,
+      "score": 289
+    },
+    {
+      "experiment": "B",
+      "run": 43,
+      "score": 352
+    },
+    {
+      "experiment": "B",
+      "run": 44,
+      "score": 233
+    },
+    {
+      "experiment": "B",
+      "run": 45,
+      "score": 279
+    },
+    {
+      "experiment": "B",
+      "run": 46,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 47,
+      "score": 344
+    },
+    {
+      "experiment": "B",
+      "run": 48,
+      "score": 284
+    },
+    {
+      "experiment": "B",
+      "run": 49,
+      "score": 321
+    },
+    {
+      "experiment": "B",
+      "run": 50,
+      "score": 301
+    },
+    {
+      "experiment": "B",
+      "run": 51,
+      "score": 353
+    },
+    {
+      "experiment": "B",
+      "run": 52,
+      "score": 351
+    },
+    {
+      "experiment": "B",
+      "run": 53,
+      "score": 317
+    },
+    {
+      "experiment": "B",
+      "run": 54,
+      "score": 236
+    },
+    {
+      "experiment": "B",
+      "run": 55,
+      "score": 315
+    },
+    {
+      "experiment": "B",
+      "run": 56,
+      "score": 342
+    },
+    {
+      "experiment": "B",
+      "run": 57,
+      "score": 369
+    },
+    {
+      "experiment": "B",
+      "run": 58,
+      "score": 310
+    },
+    {
+      "experiment": "B",
+      "run": 59,
+      "score": 318
+    },
+    {
+      "experiment": "B",
+      "run": 60,
+      "score": 264
+    },
+    {
+      "experiment": "B",
+      "run": 61,
+      "score": 318
+    },
+    {
+      "experiment": "B",
+      "run": 62,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 63,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 64,
+      "score": 321
+    },
+    {
+      "experiment": "B",
+      "run": 65,
+      "score": 292
+    },
+    {
+      "experiment": "B",
+      "run": 66,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 67,
+      "score": 345
+    },
+    {
+      "experiment": "B",
+      "run": 68,
+      "score": 271
+    },
+    {
+      "experiment": "B",
+      "run": 69,
+      "score": 334
+    },
+    {
+      "experiment": "B",
+      "run": 70,
+      "score": 284
+    },
+    {
+      "experiment": "B",
+      "run": 71,
+      "score": 309
+    },
+    {
+      "experiment": "B",
+      "run": 72,
+      "score": 318
+    },
+    {
+      "experiment": "B",
+      "run": 73,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 74,
+      "score": 260
+    },
+    {
+      "experiment": "B",
+      "run": 75,
+      "score": 371
+    },
+    {
+      "experiment": "B",
+      "run": 76,
+      "score": 310
+    },
+    {
+      "experiment": "B",
+      "run": 77,
+      "score": 239
+    },
+    {
+      "experiment": "B",
+      "run": 78,
+      "score": 310
+    },
+    {
+      "experiment": "B",
+      "run": 79,
+      "score": 298
+    },
+    {
+      "experiment": "B",
+      "run": 80,
+      "score": 338
+    },
+    {
+      "experiment": "B",
+      "run": 81,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 82,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 83,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 84,
+      "score": 299
+    },
+    {
+      "experiment": "B",
+      "run": 85,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 86,
+      "score": 313
+    },
+    {
+      "experiment": "B",
+      "run": 87,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 88,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 89,
+      "score": 263
+    },
+    {
+      "experiment": "B",
+      "run": 90,
+      "score": 276
+    },
+    {
+      "experiment": "B",
+      "run": 91,
+      "score": 254
+    },
+    {
+      "experiment": "B",
+      "run": 92,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 93,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 94,
+      "score": 254
+    },
+    {
+      "experiment": "B",
+      "run": 95,
+      "score": 305
+    },
+    {
+      "experiment": "B",
+      "run": 96,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 97,
+      "score": 234
+    },
+    {
+      "experiment": "B",
+      "run": 98,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 99,
+      "score": 289
+    },
+    {
+      "experiment": "B",
+      "run": 100,
+      "score": 241
+    },
+    {
+      "experiment": "B",
+      "run": 101,
+      "score": 261
+    },
+    {
+      "experiment": "B",
+      "run": 102,
+      "score": 364
+    },
+    {
+      "experiment": "B",
+      "run": 103,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 104,
+      "score": 301
+    },
+    {
+      "experiment": "B",
+      "run": 105,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 106,
+      "score": 343
+    },
+    {
+      "experiment": "B",
+      "run": 107,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 108,
+      "score": 362
+    },
+    {
+      "experiment": "B",
+      "run": 109,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 110,
+      "score": 330
+    },
+    {
+      "experiment": "B",
+      "run": 111,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 112,
+      "score": 268
+    },
+    {
+      "experiment": "B",
+      "run": 113,
+      "score": 316
+    },
+    {
+      "experiment": "B",
+      "run": 114,
+      "score": 254
+    },
+    {
+      "experiment": "B",
+      "run": 115,
+      "score": 340
+    },
+    {
+      "experiment": "B",
+      "run": 116,
+      "score": 294
+    },
+    {
+      "experiment": "B",
+      "run": 117,
+      "score": 288
+    },
+    {
+      "experiment": "B",
+      "run": 118,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 119,
+      "score": 313
+    },
+    {
+      "experiment": "B",
+      "run": 120,
+      "score": 343
+    },
+    {
+      "experiment": "B",
+      "run": 121,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 122,
+      "score": 303
+    },
+    {
+      "experiment": "B",
+      "run": 123,
+      "score": 304
+    },
+    {
+      "experiment": "B",
+      "run": 124,
+      "score": 330
+    },
+    {
+      "experiment": "B",
+      "run": 125,
+      "score": 299
+    },
+    {
+      "experiment": "B",
+      "run": 126,
+      "score": 251
+    },
+    {
+      "experiment": "B",
+      "run": 127,
+      "score": 263
+    },
+    {
+      "experiment": "B",
+      "run": 128,
+      "score": 262
+    },
+    {
+      "experiment": "B",
+      "run": 129,
+      "score": 309
+    },
+    {
+      "experiment": "B",
+      "run": 130,
+      "score": 311
+    },
+    {
+      "experiment": "B",
+      "run": 131,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 132,
+      "score": 275
+    },
+    {
+      "experiment": "B",
+      "run": 133,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 134,
+      "score": 302
+    },
+    {
+      "experiment": "B",
+      "run": 135,
+      "score": 318
+    },
+    {
+      "experiment": "B",
+      "run": 136,
+      "score": 307
+    },
+    {
+      "experiment": "B",
+      "run": 137,
+      "score": 312
+    },
+    {
+      "experiment": "B",
+      "run": 138,
+      "score": 260
+    },
+    {
+      "experiment": "B",
+      "run": 139,
+      "score": 324
+    },
+    {
+      "experiment": "B",
+      "run": 140,
+      "score": 258
+    },
+    {
+      "experiment": "B",
+      "run": 141,
+      "score": 336
+    },
+    {
+      "experiment": "B",
+      "run": 142,
+      "score": 272
+    },
+    {
+      "experiment": "B",
+      "run": 143,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 144,
+      "score": 255
+    },
+    {
+      "experiment": "B",
+      "run": 145,
+      "score": 266
+    },
+    {
+      "experiment": "B",
+      "run": 146,
+      "score": 284
+    },
+    {
+      "experiment": "B",
+      "run": 147,
+      "score": 317
+    },
+    {
+      "experiment": "B",
+      "run": 148,
+      "score": 268
+    },
+    {
+      "experiment": "B",
+      "run": 149,
+      "score": 320
+    },
+    {
+      "experiment": "B",
+      "run": 150,
+      "score": 364
+    },
+    {
+      "experiment": "B",
+      "run": 151,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 152,
+      "score": 321
+    },
+    {
+      "experiment": "B",
+      "run": 153,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 154,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 155,
+      "score": 283
+    },
+    {
+      "experiment": "B",
+      "run": 156,
+      "score": 267
+    },
+    {
+      "experiment": "B",
+      "run": 157,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 158,
+      "score": 252
+    },
+    {
+      "experiment": "B",
+      "run": 159,
+      "score": 332
+    },
+    {
+      "experiment": "B",
+      "run": 160,
+      "score": 303
+    },
+    {
+      "experiment": "B",
+      "run": 161,
+      "score": 347
+    },
+    {
+      "experiment": "B",
+      "run": 162,
+      "score": 289
+    },
+    {
+      "experiment": "B",
+      "run": 163,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 164,
+      "score": 266
+    },
+    {
+      "experiment": "B",
+      "run": 165,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 166,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 167,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 168,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 169,
+      "score": 292
+    },
+    {
+      "experiment": "B",
+      "run": 170,
+      "score": 324
+    },
+    {
+      "experiment": "B",
+      "run": 171,
+      "score": 259
+    },
+    {
+      "experiment": "B",
+      "run": 172,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 173,
+      "score": 336
+    },
+    {
+      "experiment": "B",
+      "run": 174,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 175,
+      "score": 325
+    },
+    {
+      "experiment": "B",
+      "run": 176,
+      "score": 333
+    },
+    {
+      "experiment": "B",
+      "run": 177,
+      "score": 327
+    },
+    {
+      "experiment": "B",
+      "run": 178,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 179,
+      "score": 322
+    },
+    {
+      "experiment": "B",
+      "run": 180,
+      "score": 303
+    },
+    {
+      "experiment": "B",
+      "run": 181,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 182,
+      "score": 252
+    },
+    {
+      "experiment": "B",
+      "run": 183,
+      "score": 335
+    },
+    {
+      "experiment": "B",
+      "run": 184,
+      "score": 302
+    },
+    {
+      "experiment": "B",
+      "run": 185,
+      "score": 272
+    },
+    {
+      "experiment": "B",
+      "run": 186,
+      "score": 304
+    },
+    {
+      "experiment": "B",
+      "run": 187,
+      "score": 271
+    },
+    {
+      "experiment": "B",
+      "run": 188,
+      "score": 343
+    },
+    {
+      "experiment": "B",
+      "run": 189,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 190,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 191,
+      "score": 294
+    },
+    {
+      "experiment": "B",
+      "run": 192,
+      "score": 253
+    },
+    {
+      "experiment": "B",
+      "run": 193,
+      "score": 289
+    },
+    {
+      "experiment": "B",
+      "run": 194,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 195,
+      "score": 317
+    },
+    {
+      "experiment": "B",
+      "run": 196,
+      "score": 320
+    },
+    {
+      "experiment": "B",
+      "run": 197,
+      "score": 279
+    },
+    {
+      "experiment": "B",
+      "run": 198,
+      "score": 270
+    },
+    {
+      "experiment": "B",
+      "run": 199,
+      "score": 323
+    },
+    {
+      "experiment": "B",
+      "run": 200,
+      "score": 320
+    },
+    {
+      "experiment": "B",
+      "run": 201,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 202,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 203,
+      "score": 363
+    },
+    {
+      "experiment": "B",
+      "run": 204,
+      "score": 249
+    },
+    {
+      "experiment": "B",
+      "run": 205,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 206,
+      "score": 340
+    },
+    {
+      "experiment": "B",
+      "run": 207,
+      "score": 344
+    },
+    {
+      "experiment": "B",
+      "run": 208,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 209,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 210,
+      "score": 299
+    },
+    {
+      "experiment": "B",
+      "run": 211,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 212,
+      "score": 332
+    },
+    {
+      "experiment": "B",
+      "run": 213,
+      "score": 339
+    },
+    {
+      "experiment": "B",
+      "run": 214,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 215,
+      "score": 361
+    },
+    {
+      "experiment": "B",
+      "run": 216,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 217,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 218,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 219,
+      "score": 320
+    },
+    {
+      "experiment": "B",
+      "run": 220,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 221,
+      "score": 315
+    },
+    {
+      "experiment": "B",
+      "run": 222,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 223,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 224,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 225,
+      "score": 303
+    },
+    {
+      "experiment": "B",
+      "run": 226,
+      "score": 288
+    },
+    {
+      "experiment": "B",
+      "run": 227,
+      "score": 342
+    },
+    {
+      "experiment": "B",
+      "run": 228,
+      "score": 288
+    },
+    {
+      "experiment": "B",
+      "run": 229,
+      "score": 252
+    },
+    {
+      "experiment": "B",
+      "run": 230,
+      "score": 309
+    },
+    {
+      "experiment": "B",
+      "run": 231,
+      "score": 371
+    },
+    {
+      "experiment": "B",
+      "run": 232,
+      "score": 363
+    },
+    {
+      "experiment": "B",
+      "run": 233,
+      "score": 400
+    },
+    {
+      "experiment": "B",
+      "run": 234,
+      "score": 326
+    },
+    {
+      "experiment": "B",
+      "run": 235,
+      "score": 329
+    },
+    {
+      "experiment": "B",
+      "run": 236,
+      "score": 292
+    },
+    {
+      "experiment": "B",
+      "run": 237,
+      "score": 292
+    },
+    {
+      "experiment": "B",
+      "run": 238,
+      "score": 358
+    },
+    {
+      "experiment": "B",
+      "run": 239,
+      "score": 275
+    },
+    {
+      "experiment": "B",
+      "run": 240,
+      "score": 268
+    },
+    {
+      "experiment": "B",
+      "run": 241,
+      "score": 257
+    },
+    {
+      "experiment": "B",
+      "run": 242,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 243,
+      "score": 248
+    },
+    {
+      "experiment": "B",
+      "run": 244,
+      "score": 297
+    },
+    {
+      "experiment": "B",
+      "run": 245,
+      "score": 349
+    },
+    {
+      "experiment": "B",
+      "run": 246,
+      "score": 327
+    },
+    {
+      "experiment": "B",
+      "run": 247,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 248,
+      "score": 305
+    },
+    {
+      "experiment": "B",
+      "run": 249,
+      "score": 344
+    },
+    {
+      "experiment": "B",
+      "run": 250,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 251,
+      "score": 346
+    },
+    {
+      "experiment": "B",
+      "run": 252,
+      "score": 298
+    },
+    {
+      "experiment": "B",
+      "run": 253,
+      "score": 325
+    },
+    {
+      "experiment": "B",
+      "run": 254,
+      "score": 276
+    },
+    {
+      "experiment": "B",
+      "run": 255,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 256,
+      "score": 289
+    },
+    {
+      "experiment": "B",
+      "run": 257,
+      "score": 326
+    },
+    {
+      "experiment": "B",
+      "run": 258,
+      "score": 298
+    },
+    {
+      "experiment": "B",
+      "run": 259,
+      "score": 284
+    },
+    {
+      "experiment": "B",
+      "run": 260,
+      "score": 288
+    },
+    {
+      "experiment": "B",
+      "run": 261,
+      "score": 273
+    },
+    {
+      "experiment": "B",
+      "run": 262,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 263,
+      "score": 331
+    },
+    {
+      "experiment": "B",
+      "run": 264,
+      "score": 284
+    },
+    {
+      "experiment": "B",
+      "run": 265,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 266,
+      "score": 311
+    },
+    {
+      "experiment": "B",
+      "run": 267,
+      "score": 347
+    },
+    {
+      "experiment": "B",
+      "run": 268,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 269,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 270,
+      "score": 312
+    },
+    {
+      "experiment": "B",
+      "run": 271,
+      "score": 259
+    },
+    {
+      "experiment": "B",
+      "run": 272,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 273,
+      "score": 267
+    },
+    {
+      "experiment": "B",
+      "run": 274,
+      "score": 296
+    },
+    {
+      "experiment": "B",
+      "run": 275,
+      "score": 234
+    },
+    {
+      "experiment": "B",
+      "run": 276,
+      "score": 255
+    },
+    {
+      "experiment": "B",
+      "run": 277,
+      "score": 296
+    },
+    {
+      "experiment": "B",
+      "run": 278,
+      "score": 283
+    },
+    {
+      "experiment": "B",
+      "run": 279,
+      "score": 325
+    },
+    {
+      "experiment": "B",
+      "run": 280,
+      "score": 303
+    },
+    {
+      "experiment": "B",
+      "run": 281,
+      "score": 325
+    },
+    {
+      "experiment": "B",
+      "run": 282,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 283,
+      "score": 320
+    },
+    {
+      "experiment": "B",
+      "run": 284,
+      "score": 330
+    },
+    {
+      "experiment": "B",
+      "run": 285,
+      "score": 246
+    },
+    {
+      "experiment": "B",
+      "run": 286,
+      "score": 308
+    },
+    {
+      "experiment": "B",
+      "run": 287,
+      "score": 318
+    },
+    {
+      "experiment": "B",
+      "run": 288,
+      "score": 316
+    },
+    {
+      "experiment": "B",
+      "run": 289,
+      "score": 285
+    },
+    {
+      "experiment": "B",
+      "run": 290,
+      "score": 320
+    },
+    {
+      "experiment": "B",
+      "run": 291,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 292,
+      "score": 339
+    },
+    {
+      "experiment": "B",
+      "run": 293,
+      "score": 332
+    },
+    {
+      "experiment": "B",
+      "run": 294,
+      "score": 326
+    },
+    {
+      "experiment": "B",
+      "run": 295,
+      "score": 317
+    },
+    {
+      "experiment": "B",
+      "run": 296,
+      "score": 315
+    },
+    {
+      "experiment": "B",
+      "run": 297,
+      "score": 305
+    },
+    {
+      "experiment": "B",
+      "run": 298,
+      "score": 358
+    },
+    {
+      "experiment": "B",
+      "run": 299,
+      "score": 316
+    },
+    {
+      "experiment": "B",
+      "run": 300,
+      "score": 283
+    },
+    {
+      "experiment": "B",
+      "run": 301,
+      "score": 338
+    },
+    {
+      "experiment": "B",
+      "run": 302,
+      "score": 247
+    },
+    {
+      "experiment": "B",
+      "run": 303,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 304,
+      "score": 271
+    },
+    {
+      "experiment": "B",
+      "run": 305,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 306,
+      "score": 272
+    },
+    {
+      "experiment": "B",
+      "run": 307,
+      "score": 263
+    },
+    {
+      "experiment": "B",
+      "run": 308,
+      "score": 245
+    },
+    {
+      "experiment": "B",
+      "run": 309,
+      "score": 332
+    },
+    {
+      "experiment": "B",
+      "run": 310,
+      "score": 282
+    },
+    {
+      "experiment": "B",
+      "run": 311,
+      "score": 310
+    },
+    {
+      "experiment": "B",
+      "run": 312,
+      "score": 327
+    },
+    {
+      "experiment": "B",
+      "run": 313,
+      "score": 301
+    },
+    {
+      "experiment": "B",
+      "run": 314,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 315,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 316,
+      "score": 366
+    },
+    {
+      "experiment": "B",
+      "run": 317,
+      "score": 327
+    },
+    {
+      "experiment": "B",
+      "run": 318,
+      "score": 267
+    },
+    {
+      "experiment": "B",
+      "run": 319,
+      "score": 283
+    },
+    {
+      "experiment": "B",
+      "run": 320,
+      "score": 324
+    },
+    {
+      "experiment": "B",
+      "run": 321,
+      "score": 312
+    },
+    {
+      "experiment": "B",
+      "run": 322,
+      "score": 258
+    },
+    {
+      "experiment": "B",
+      "run": 323,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 324,
+      "score": 315
+    },
+    {
+      "experiment": "B",
+      "run": 325,
+      "score": 307
+    },
+    {
+      "experiment": "B",
+      "run": 326,
+      "score": 229
+    },
+    {
+      "experiment": "B",
+      "run": 327,
+      "score": 294
+    },
+    {
+      "experiment": "B",
+      "run": 328,
+      "score": 342
+    },
+    {
+      "experiment": "B",
+      "run": 329,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 330,
+      "score": 268
+    },
+    {
+      "experiment": "B",
+      "run": 331,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 332,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 333,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 334,
+      "score": 298
+    },
+    {
+      "experiment": "B",
+      "run": 335,
+      "score": 250
+    },
+    {
+      "experiment": "B",
+      "run": 336,
+      "score": 330
+    },
+    {
+      "experiment": "B",
+      "run": 337,
+      "score": 311
+    },
+    {
+      "experiment": "B",
+      "run": 338,
+      "score": 288
+    },
+    {
+      "experiment": "B",
+      "run": 339,
+      "score": 311
+    },
+    {
+      "experiment": "B",
+      "run": 340,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 341,
+      "score": 244
+    },
+    {
+      "experiment": "B",
+      "run": 342,
+      "score": 311
+    },
+    {
+      "experiment": "B",
+      "run": 343,
+      "score": 304
+    },
+    {
+      "experiment": "B",
+      "run": 344,
+      "score": 315
+    },
+    {
+      "experiment": "B",
+      "run": 345,
+      "score": 345
+    },
+    {
+      "experiment": "B",
+      "run": 346,
+      "score": 249
+    },
+    {
+      "experiment": "B",
+      "run": 347,
+      "score": 329
+    },
+    {
+      "experiment": "B",
+      "run": 348,
+      "score": 325
+    },
+    {
+      "experiment": "B",
+      "run": 349,
+      "score": 272
+    },
+    {
+      "experiment": "B",
+      "run": 350,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 351,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 352,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 353,
+      "score": 268
+    },
+    {
+      "experiment": "B",
+      "run": 354,
+      "score": 280
+    },
+    {
+      "experiment": "B",
+      "run": 355,
+      "score": 309
+    },
+    {
+      "experiment": "B",
+      "run": 356,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 357,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 358,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 359,
+      "score": 333
+    },
+    {
+      "experiment": "B",
+      "run": 360,
+      "score": 238
+    },
+    {
+      "experiment": "B",
+      "run": 361,
+      "score": 271
+    },
+    {
+      "experiment": "B",
+      "run": 362,
+      "score": 322
+    },
+    {
+      "experiment": "B",
+      "run": 363,
+      "score": 313
+    },
+    {
+      "experiment": "B",
+      "run": 364,
+      "score": 331
+    },
+    {
+      "experiment": "B",
+      "run": 365,
+      "score": 333
+    },
+    {
+      "experiment": "B",
+      "run": 366,
+      "score": 348
+    },
+    {
+      "experiment": "B",
+      "run": 367,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 368,
+      "score": 308
+    },
+    {
+      "experiment": "B",
+      "run": 369,
+      "score": 305
+    },
+    {
+      "experiment": "B",
+      "run": 370,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 371,
+      "score": 302
+    },
+    {
+      "experiment": "B",
+      "run": 372,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 373,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 374,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 375,
+      "score": 253
+    },
+    {
+      "experiment": "B",
+      "run": 376,
+      "score": 311
+    },
+    {
+      "experiment": "B",
+      "run": 377,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 378,
+      "score": 245
+    },
+    {
+      "experiment": "B",
+      "run": 379,
+      "score": 291
+    },
+    {
+      "experiment": "B",
+      "run": 380,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 381,
+      "score": 257
+    },
+    {
+      "experiment": "B",
+      "run": 382,
+      "score": 333
+    },
+    {
+      "experiment": "B",
+      "run": 383,
+      "score": 362
+    },
+    {
+      "experiment": "B",
+      "run": 384,
+      "score": 294
+    },
+    {
+      "experiment": "B",
+      "run": 385,
+      "score": 275
+    },
+    {
+      "experiment": "B",
+      "run": 386,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 387,
+      "score": 288
+    },
+    {
+      "experiment": "B",
+      "run": 388,
+      "score": 279
+    },
+    {
+      "experiment": "B",
+      "run": 389,
+      "score": 286
+    },
+    {
+      "experiment": "B",
+      "run": 390,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 391,
+      "score": 289
+    },
+    {
+      "experiment": "B",
+      "run": 392,
+      "score": 302
+    },
+    {
+      "experiment": "B",
+      "run": 393,
+      "score": 324
+    },
+    {
+      "experiment": "B",
+      "run": 394,
+      "score": 312
+    },
+    {
+      "experiment": "B",
+      "run": 395,
+      "score": 273
+    },
+    {
+      "experiment": "B",
+      "run": 396,
+      "score": 248
+    },
+    {
+      "experiment": "B",
+      "run": 397,
+      "score": 332
+    },
+    {
+      "experiment": "B",
+      "run": 398,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 399,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 400,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 401,
+      "score": 277
+    },
+    {
+      "experiment": "B",
+      "run": 402,
+      "score": 249
+    },
+    {
+      "experiment": "B",
+      "run": 403,
+      "score": 317
+    },
+    {
+      "experiment": "B",
+      "run": 404,
+      "score": 317
+    },
+    {
+      "experiment": "B",
+      "run": 405,
+      "score": 268
+    },
+    {
+      "experiment": "B",
+      "run": 406,
+      "score": 322
+    },
+    {
+      "experiment": "B",
+      "run": 407,
+      "score": 336
+    },
+    {
+      "experiment": "B",
+      "run": 408,
+      "score": 233
+    },
+    {
+      "experiment": "B",
+      "run": 409,
+      "score": 282
+    },
+    {
+      "experiment": "B",
+      "run": 410,
+      "score": 247
+    },
+    {
+      "experiment": "B",
+      "run": 411,
+      "score": 333
+    },
+    {
+      "experiment": "B",
+      "run": 412,
+      "score": 235
+    },
+    {
+      "experiment": "B",
+      "run": 413,
+      "score": 280
+    },
+    {
+      "experiment": "B",
+      "run": 414,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 415,
+      "score": 347
+    },
+    {
+      "experiment": "B",
+      "run": 416,
+      "score": 348
+    },
+    {
+      "experiment": "B",
+      "run": 417,
+      "score": 310
+    },
+    {
+      "experiment": "B",
+      "run": 418,
+      "score": 344
+    },
+    {
+      "experiment": "B",
+      "run": 419,
+      "score": 322
+    },
+    {
+      "experiment": "B",
+      "run": 420,
+      "score": 316
+    },
+    {
+      "experiment": "B",
+      "run": 421,
+      "score": 335
+    },
+    {
+      "experiment": "B",
+      "run": 422,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 423,
+      "score": 247
+    },
+    {
+      "experiment": "B",
+      "run": 424,
+      "score": 303
+    },
+    {
+      "experiment": "B",
+      "run": 425,
+      "score": 330
+    },
+    {
+      "experiment": "B",
+      "run": 426,
+      "score": 335
+    },
+    {
+      "experiment": "B",
+      "run": 427,
+      "score": 321
+    },
+    {
+      "experiment": "B",
+      "run": 428,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 429,
+      "score": 315
+    },
+    {
+      "experiment": "B",
+      "run": 430,
+      "score": 335
+    },
+    {
+      "experiment": "B",
+      "run": 431,
+      "score": 321
+    },
+    {
+      "experiment": "B",
+      "run": 432,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 433,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 434,
+      "score": 272
+    },
+    {
+      "experiment": "B",
+      "run": 435,
+      "score": 251
+    },
+    {
+      "experiment": "B",
+      "run": 436,
+      "score": 280
+    },
+    {
+      "experiment": "B",
+      "run": 437,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 438,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 439,
+      "score": 326
+    },
+    {
+      "experiment": "B",
+      "run": 440,
+      "score": 322
+    },
+    {
+      "experiment": "B",
+      "run": 441,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 442,
+      "score": 287
+    },
+    {
+      "experiment": "B",
+      "run": 443,
+      "score": 279
+    },
+    {
+      "experiment": "B",
+      "run": 444,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 445,
+      "score": 327
+    },
+    {
+      "experiment": "B",
+      "run": 446,
+      "score": 360
+    },
+    {
+      "experiment": "B",
+      "run": 447,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 448,
+      "score": 343
+    },
+    {
+      "experiment": "B",
+      "run": 449,
+      "score": 250
+    },
+    {
+      "experiment": "B",
+      "run": 450,
+      "score": 270
+    },
+    {
+      "experiment": "B",
+      "run": 451,
+      "score": 289
+    },
+    {
+      "experiment": "B",
+      "run": 452,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 453,
+      "score": 278
+    },
+    {
+      "experiment": "B",
+      "run": 454,
+      "score": 273
+    },
+    {
+      "experiment": "B",
+      "run": 455,
+      "score": 310
+    },
+    {
+      "experiment": "B",
+      "run": 456,
+      "score": 293
+    },
+    {
+      "experiment": "B",
+      "run": 457,
+      "score": 304
+    },
+    {
+      "experiment": "B",
+      "run": 458,
+      "score": 279
+    },
+    {
+      "experiment": "B",
+      "run": 459,
+      "score": 269
+    },
+    {
+      "experiment": "B",
+      "run": 460,
+      "score": 295
+    },
+    {
+      "experiment": "B",
+      "run": 461,
+      "score": 314
+    },
+    {
+      "experiment": "B",
+      "run": 462,
+      "score": 264
+    },
+    {
+      "experiment": "B",
+      "run": 463,
+      "score": 315
+    },
+    {
+      "experiment": "B",
+      "run": 464,
+      "score": 348
+    },
+    {
+      "experiment": "B",
+      "run": 465,
+      "score": 318
+    },
+    {
+      "experiment": "B",
+      "run": 466,
+      "score": 324
+    },
+    {
+      "experiment": "B",
+      "run": 467,
+      "score": 290
+    },
+    {
+      "experiment": "B",
+      "run": 468,
+      "score": 281
+    },
+    {
+      "experiment": "B",
+      "run": 469,
+      "score": 247
+    },
+    {
+      "experiment": "B",
+      "run": 470,
+      "score": 306
+    },
+    {
+      "experiment": "B",
+      "run": 471,
+      "score": 302
+    },
+    {
+      "experiment": "B",
+      "run": 472,
+      "score": 329
+    },
+    {
+      "experiment": "B",
+      "run": 473,
+      "score": 270
+    },
+    {
+      "experiment": "B",
+      "run": 474,
+      "score": 275
+    },
+    {
+      "experiment": "B",
+      "run": 475,
+      "score": 334
+    },
+    {
+      "experiment": "B",
+      "run": 476,
+      "score": 370
+    },
+    {
+      "experiment": "B",
+      "run": 477,
+      "score": 307
+    },
+    {
+      "experiment": "B",
+      "run": 478,
+      "score": 285
+    },
+    {
+      "experiment": "B",
+      "run": 479,
+      "score": 337
+    },
+    {
+      "experiment": "B",
+      "run": 480,
+      "score": 332
+    },
+    {
+      "experiment": "B",
+      "run": 481,
+      "score": 326
+    },
+    {
+      "experiment": "B",
+      "run": 482,
+      "score": 328
+    },
+    {
+      "experiment": "B",
+      "run": 483,
+      "score": 321
+    },
+    {
+      "experiment": "B",
+      "run": 484,
+      "score": 342
+    },
+    {
+      "experiment": "B",
+      "run": 485,
+      "score": 288
+    },
+    {
+      "experiment": "B",
+      "run": 486,
+      "score": 324
+    },
+    {
+      "experiment": "B",
+      "run": 487,
+      "score": 340
+    },
+    {
+      "experiment": "B",
+      "run": 488,
+      "score": 324
+    },
+    {
+      "experiment": "B",
+      "run": 489,
+      "score": 301
+    },
+    {
+      "experiment": "B",
+      "run": 490,
+      "score": 318
+    },
+    {
+      "experiment": "B",
+      "run": 491,
+      "score": 300
+    },
+    {
+      "experiment": "B",
+      "run": 492,
+      "score": 341
+    },
+    {
+      "experiment": "B",
+      "run": 493,
+      "score": 360
+    },
+    {
+      "experiment": "B",
+      "run": 494,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 495,
+      "score": 319
+    },
+    {
+      "experiment": "B",
+      "run": 496,
+      "score": 274
+    },
+    {
+      "experiment": "B",
+      "run": 497,
+      "score": 268
+    },
+    {
+      "experiment": "B",
+      "run": 498,
+      "score": 280
+    },
+    {
+      "experiment": "B",
+      "run": 499,
+      "score": 344
+    },
+    {
+      "experiment": "B",
+      "run": 500,
+      "score": 265
+    }
+  ]
+}

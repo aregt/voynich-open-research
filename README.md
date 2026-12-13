@@ -4,7 +4,7 @@ Computational Investigation of the Turkic Language Hypothesis in the Voynich Man
 
 [ Türkçe ](README.tr.md) · [Governance and data splits](docs/decisions/ADR-001-scientific-governance-and-data-splits.md)
 
-**Status:** Phase 0, V5.1 work in progress. The manuscript's language and decipherment remain unresolved. Historical V5 produced 446 dictionary matches in 915 token positions across 111 lines of three selected folios. These are candidate matches, not verified readings. Earlier exploratory controls and dictionary contamination require independent evaluation. WP-0.3 will reproduce the historical baseline and audit previous claims.
+**Status:** Phase 0, V5.1 work in progress. The manuscript's language and decipherment remain unresolved. Historical V5 produced 446 dictionary matches in 915 token positions across 111 lines of three selected folios. These are candidate matches, not verified readings. Earlier exploratory controls and dictionary contamination require independent evaluation. WP-0.3 is awaiting review.
 
 ## Research tracks
 
@@ -22,7 +22,12 @@ Computational Investigation of the Turkic Language Hypothesis in the Voynich Man
 
 ## Local workspace and reproducibility
 
-Python 3.12 is the intended initial runtime. There is no runnable V5 entry point in this initial repository. The original implementation and source files are preserved in the verified private archive; the historical paths and hashes are in the manifests. A clean checkout currently supports metadata review only. WP-0.3 will add the reproduction command and actual baseline outputs. No model, manuscript scan or unlicensed dictionary is bundled. No network acquisition is implied by the manifests.
+Full reproduction requires the private archive. The consistency test works from the repository alone.
+
+    python -B experiments/exp00_v5_baseline/run.py
+    python -B tests/test_v5_baseline.py -v
+
+[WP-0.3](experiments/exp00_v5_baseline/README.md) · [V5.1](docs/en/phase-0.md)
 
 ## Evidence and publication
 
