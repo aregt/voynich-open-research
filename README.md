@@ -4,7 +4,7 @@ Computational Investigation of the Turkic Language Hypothesis in the Voynich Man
 
 [ Türkçe ](README.tr.md) · [Governance and data splits](docs/decisions/ADR-001-scientific-governance-and-data-splits.md)
 
-**Status:** Phase 0, V5.1 work in progress. The manuscript's language and decipherment remain unresolved. Historical V5 produced 446 dictionary matches in 915 token positions across 111 lines of three selected folios. These are candidate matches, not verified readings. Earlier exploratory controls and dictionary contamination require independent evaluation. WP-0.3 is awaiting review.
+**Status** · V5.1.0 approved (VO-Audit-V5.1-Sol, PASS WITH NOTES). [V5.2 lexicon audit](docs/en/v5-2-lexicon-audit.md) awaits Gate 1.1 review. The historical 446/915 candidate matches on three folios establish neither language nor translation accuracy.
 
 ## Research tracks
 
@@ -14,9 +14,9 @@ Computational Investigation of the Turkic Language Hypothesis in the Voynich Man
 
 ## Layout
 
-- `src/voynich`: Python research package (initial skeleton).
+- `src/voynich`: Python research package.
 - `data/manifests`: sanitized provenance, historical exposure and provisional split; source data stay outside Git.
-- `experiments`, `results`, `tests`: future reproducible work.
+- `experiments`, `results`, `tests`: reproducible work.
 - `docs/en`, `docs/tr`, `docs/decisions`, `docs/references`: bilingual documentation and decisions.
 - `hypotheses`, `notebooks`, `publications`: research artifacts.
 
@@ -26,6 +26,15 @@ Full reproduction requires the private archive. The consistency test works from 
 
     python -B experiments/exp00_v5_baseline/run.py
     python -B tests/test_v5_baseline.py -v
+
+V5.2 also requires the private `../resources/dictionaries` mirror.
+
+    python -B experiments/exp01_v5_2_lexicon_audit/run.py
+    python -B -m unittest discover -s tests -v
+
+## BECDA roadmap
+
+Prepare ADR-002 during V5.2 and V5.3. Plan deterministic BECDA evidence recording and scoring from V6.0. Cite BECDA in Methods and References in the V10.0 paper. V5.2 scoring remains unchanged. The pre-V9 LLM freeze remains in effect.
 
 [WP-0.3](experiments/exp00_v5_baseline/README.md) · [V5.1](docs/en/phase-0.md)
 

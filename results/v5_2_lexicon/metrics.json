@@ -1,0 +1,107 @@
+{
+  "exploratory": true,
+  "lines": 111,
+  "scenarios": {
+    "S0": {
+      "do_matches": 63,
+      "dropped_alpha_matches": 358,
+      "fuzzy_winners": 0,
+      "keys": 7321,
+      "manual_winners": 90,
+      "matches": 446
+    },
+    "S1": {
+      "do_matches": 0,
+      "dropped_alpha_matches": 297,
+      "fuzzy_winners": 0,
+      "keys": 7320,
+      "manual_winners": 90,
+      "matches": 383,
+      "transition": {
+        "gained": 0,
+        "lost": 63,
+        "switched": 0
+      }
+    },
+    "S2": {
+      "controls": {
+        "A": {
+          "at_least_observed": 26,
+          "max": 264,
+          "mean": 85.466,
+          "median": 78.5,
+          "min": 8,
+          "n": 500,
+          "p_corrected": 0.05389221556886228
+        },
+        "B": {
+          "at_least_observed": 1,
+          "max": 179,
+          "mean": 108.274,
+          "median": 106.0,
+          "min": 55,
+          "n": 500,
+          "p_corrected": 0.003992015968063872
+        }
+      },
+      "do_matches": 0,
+      "dropped_alpha_matches": 116,
+      "fuzzy_winners": 0,
+      "keys": 1452,
+      "manual_winners": 90,
+      "matches": 178,
+      "transition": {
+        "gained": 0,
+        "lost": 205,
+        "switched": 14
+      },
+      "winner_origins": {
+        "ata_hypothesis_manual": 90,
+        "independent_clauson_family": 32,
+        "independent_clauson_family+independent_starling": 42,
+        "independent_starling": 14
+      }
+    },
+    "S3": {
+      "controls": {
+        "A": {
+          "at_least_observed": 163,
+          "max": 263,
+          "mean": 75.738,
+          "median": 66.0,
+          "min": 4,
+          "n": 500,
+          "p_corrected": 0.3273453093812375
+        },
+        "B": {
+          "at_least_observed": 129,
+          "max": 151,
+          "mean": 82.822,
+          "median": 81.0,
+          "min": 31,
+          "n": 500,
+          "p_corrected": 0.25948103792415167
+        }
+      },
+      "do_matches": 0,
+      "dropped_alpha_matches": 60,
+      "fuzzy_winners": 0,
+      "keys": 1426,
+      "manual_winners": 0,
+      "matches": 97,
+      "transition": {
+        "gained": 0,
+        "lost": 81,
+        "switched": 2
+      },
+      "winner_origins": {
+        "independent_clauson_family": 40,
+        "independent_clauson_family+independent_starling": 42,
+        "independent_starling": 15
+      }
+    }
+  },
+  "schema": 1,
+  "seed": 20261213,
+  "tokens": 915
+}
