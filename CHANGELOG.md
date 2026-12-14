@@ -1,5 +1,10 @@
 # Changelog / Değişiklik günlüğü
 
+## Unreleased - V8.0 | Gate 3.2 pending / bekleniyor
+
+- [Exp07](docs/en/v8-0-encoding-discovery.md) follows [H8.0](hypotheses/H8.0-encoding-discovery.md) at 463afa0. No joint match in 56 cells. Two isolated live BECDA runs agreed on all 24,000 predictions apart from tenant IDs. Coverage precluded a discrimination winner.
+- [Exp07](docs/tr/v8-0-encoding-discovery.md) 463afa0 ön kaydını izledi. 56 hücrede ortak uyum yok. İki canlı BECDA koşusunda kiracı kimliği dışında 24.000 tahmin eşleşti. Kapsam, ayırt edilmesi en zor adayı seçmeye yetmedi.
+
 ## Unreleased — V6.2 · Gate 2.4 pending / bekleniyor
 
 - [Exp05](docs/en/v6-2-cross-language.md) followed [H6.2](hypotheses/H6.2-cross-language.md) at e062abf. GREEN CC-BY-4.0 CLDF lexicons (NorthEuraLex v4.1, savelyevturkic v2.1) pinned by SHA-256, one IPA table, equal concepts, K and key-length histogram. Panel A: 11 lexicons, K = 71; Panel B: 9, K = 482; V6.0 Old Turkic subsampled and labelled apart. 10,000 random alphabets, paired specificity tests, BH and Bonferroni. No language was preferred under any profile; H0 retained. Smallest primary p: Hungarian under v5-legacy (k = 15 and 14, Bonferroni 0.106 and 0.099).

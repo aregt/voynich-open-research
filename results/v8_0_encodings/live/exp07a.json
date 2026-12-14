@@ -1,0 +1,911 @@
+{
+  "corpus_sha256": "73e482f484b2090b425907d025f1b4637936a63f7029d81663e1ac8d9d69de08",
+  "engine": "becda",
+  "excluded": 962,
+  "files": {
+    "decodability.csv": "0ed701c4f27d00dea5309ef0ff38ac420c7411185acfcbfe921ff5ecfe3af317",
+    "encoding_matrix.csv": "d073549f6be9020a183fdd45344489eded0731e2797b684c3a0ff2b8ad6bd39a",
+    "joint_criteria_ranking.csv": "f6076a99abe46352a43cc2bb4f1cbdffac42d8d95f98d2ca12cd42ff8d642888"
+  },
+  "groups": [
+    [
+      [
+        "h2_in",
+        0.25
+      ],
+      [
+        "h2_sp",
+        0.25
+      ]
+    ],
+    [
+      [
+        "MeanL",
+        0.5
+      ],
+      [
+        "SD_L",
+        0.5
+      ]
+    ],
+    [
+      [
+        "H_slot",
+        0.15
+      ]
+    ],
+    [
+      [
+        "OrdViol",
+        0.05
+      ]
+    ],
+    [
+      [
+        "Zipf",
+        0.15
+      ],
+      [
+        "top100",
+        0.05
+      ]
+    ],
+    [
+      [
+        "local_repeat_3line",
+        0.05
+      ]
+    ],
+    [
+      [
+        "MI_d2",
+        0.25
+      ],
+      [
+        "MI_d3",
+        0.25
+      ],
+      [
+        "MI_d4",
+        0.25
+      ]
+    ]
+  ],
+  "guard": {
+    "holdout_groups": 11,
+    "override": null,
+    "split_sha256": "fe165b54e2d78581cb1ded2d8fdc8b8a687480995d8b995daff0e719a4da86b2"
+  },
+  "hardest": null,
+  "holdout_access": [],
+  "joint": [],
+  "order": [
+    "M03",
+    "M12",
+    "M05",
+    "M01",
+    "M02",
+    "M11",
+    "M04",
+    "M08",
+    "M07B",
+    "M06B_hom",
+    "H-V8",
+    "M06B",
+    "M09",
+    "M06A"
+  ],
+  "profiles": {
+    "H-V8": {
+      "D": {
+        "high": 3.9111503242231036,
+        "low": 3.8645140127101563,
+        "mean": 3.8827307394185486
+      },
+      "V": {
+        "high": 4.216232401822724,
+        "low": 4.087970103111909,
+        "mean": 4.156091565196305
+      }
+    },
+    "M01": {
+      "D": {
+        "high": 2.345616799495511,
+        "low": 2.0970363629265596,
+        "mean": 2.2073708702503714
+      },
+      "V": {
+        "high": 2.5287880076590334,
+        "low": 2.0523978222562476,
+        "mean": 2.22738903827575
+      }
+    },
+    "M02": {
+      "D": {
+        "high": 2.345616799495511,
+        "low": 2.0970363629265596,
+        "mean": 2.2073708702503714
+      },
+      "V": {
+        "high": 2.5287880076590334,
+        "low": 2.0523978222562476,
+        "mean": 2.22738903827575
+      }
+    },
+    "M03": {
+      "D": {
+        "high": 2.526504172497485,
+        "low": 1.4928987821124133,
+        "mean": 1.8942699464523982
+      },
+      "V": {
+        "high": 2.690077879124115,
+        "low": 1.768614783731687,
+        "mean": 2.208810540884799
+      }
+    },
+    "M04": {
+      "D": {
+        "high": 2.7567818587034254,
+        "low": 2.380866927000156,
+        "mean": 2.5174079965589473
+      },
+      "V": {
+        "high": 3.0754228110197483,
+        "low": 2.535085509097791,
+        "mean": 2.7404354285700165
+      }
+    },
+    "M05": {
+      "D": {
+        "high": 2.3759688284585367,
+        "low": 1.9884883593339469,
+        "mean": 2.107579267376507
+      },
+      "V": {
+        "high": 2.635234394343056,
+        "low": 1.9439418154575543,
+        "mean": 2.1920988419358642
+      }
+    },
+    "M06A": {
+      "D": {
+        "high": 7.754544759472551,
+        "low": 5.74642800260256,
+        "mean": 6.885960207028201
+      },
+      "V": {
+        "high": 7.722927227820229,
+        "low": 5.964316135460526,
+        "mean": 6.865084091146915
+      }
+    },
+    "M06B": {
+      "D": {
+        "high": 4.423501217476673,
+        "low": 4.20795499820864,
+        "mean": 4.313450347143661
+      },
+      "V": {
+        "high": 4.823699350933685,
+        "low": 4.473796631747367,
+        "mean": 4.684850691276814
+      }
+    },
+    "M06B_hom": {
+      "D": {
+        "high": 3.4399386557850673,
+        "low": 3.3364116711239915,
+        "mean": 3.3961984912339185
+      },
+      "V": {
+        "high": 3.5873024679399568,
+        "low": 3.4995375583177983,
+        "mean": 3.5523792846772126
+      }
+    },
+    "M07B": {
+      "D": {
+        "high": 3.3891007466630905,
+        "low": 3.205160930475521,
+        "mean": 3.3092029560672347
+      },
+      "V": {
+        "high": 3.7117655255879387,
+        "low": 3.5937965740522695,
+        "mean": 3.65177439628827
+      }
+    },
+    "M08": {
+      "D": {
+        "high": 3.0947499919209682,
+        "low": 3.048242433158505,
+        "mean": 3.069715523134419
+      },
+      "V": {
+        "high": 3.2334937880740062,
+        "low": 3.147266647804161,
+        "mean": 3.1918816666299774
+      }
+    },
+    "M09": {
+      "D": {
+        "high": 5.986062588419678,
+        "low": 4.311269334482975,
+        "mean": 5.200458876480621
+      },
+      "V": {
+        "high": 6.192520674839213,
+        "low": 4.466918814863977,
+        "mean": 5.184452238045488
+      }
+    },
+    "M11": {
+      "D": {
+        "high": 2.3916212347380625,
+        "low": 2.146924423795454,
+        "mean": 2.2546185808359747
+      },
+      "V": {
+        "high": 2.5627732816103777,
+        "low": 2.082973939576076,
+        "mean": 2.261797558249453
+      }
+    },
+    "M12": {
+      "D": {
+        "high": 2.142329652208498,
+        "low": 1.790705526958975,
+        "mean": 2.011175519809233
+      },
+      "V": {
+        "high": 2.301687014654231,
+        "low": 1.7102622434172423,
+        "mean": 2.027578471354174
+      }
+    }
+  },
+  "protocol_sha256": "299a056acc639c6745d075934e56fb6c7502fb7a12d9ff23dde8784402a13772",
+  "seed": 20261217,
+  "source": "0a96fbcf38e298689589dd8d4d4ba97d4856c2370a94602b83bb1cfd88dbaaae",
+  "targets": [
+    {
+      "H_slot": 0.7983164705919389,
+      "MI_d2": 0.7134854577223527,
+      "MI_d3": 0.35293617551920714,
+      "MI_d4": 0.1882652352279224,
+      "MeanL": 4.301810029890402,
+      "OrdViol": 0.1584542965948463,
+      "SD_L": 1.647989237579959,
+      "Zipf": -0.7082371042103853,
+      "glyphs": 103622,
+      "h2_in": 2.7121064086129953,
+      "h2_sp": 2.6440089541821514,
+      "local_repeat_3line": 0.11326793582176407,
+      "pairs_d2": 56101,
+      "pairs_d3": 34994,
+      "pairs_d4": 18772,
+      "pairs_in": 79534,
+      "pairs_order": 197994,
+      "pairs_sp": 127708,
+      "repeat_trials": 24058,
+      "tokens": 24088,
+      "top100": 0.35386914646296913,
+      "types": 8390
+    },
+    {
+      "H_slot": 0.8259495121840074,
+      "MI_d2": 0.6447256188499204,
+      "MI_d3": 0.3363516130412494,
+      "MI_d4": 0.24743245488089538,
+      "MeanL": 4.4197288910664705,
+      "OrdViol": 0.1798592210229939,
+      "SD_L": 1.7239366750659078,
+      "Zipf": -0.5661594900599904,
+      "glyphs": 27062,
+      "h2_in": 2.8352115975160364,
+      "h2_sp": 2.719085496220343,
+      "local_repeat_3line": 0.08862629246676514,
+      "pairs_d2": 14938,
+      "pairs_d3": 9500,
+      "pairs_d4": 5333,
+      "pairs_in": 20939,
+      "pairs_order": 53275,
+      "pairs_sp": 33183,
+      "repeat_trials": 6093,
+      "tokens": 6123,
+      "top100": 0.30916217540421365,
+      "types": 3208
+    }
+  ],
+  "tasks": {
+    "v80-fi-M03": {
+      "classes": {
+        "S": {
+          "correct": 162,
+          "coverage": 0.163,
+          "records": 1000,
+          "scored": 163
+        },
+        "V": {
+          "correct": 19,
+          "coverage": 0.023,
+          "records": 1000,
+          "scored": 23
+        }
+      },
+      "decisions": {
+        "abstained": 1814,
+        "abstention_rate": 0.907,
+        "accuracy_on_scored": 0.97311828,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 181,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1814,
+        "route:known_pattern": 186,
+        "scored": 186
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "a2c67c9cce5a176acec93b74c4ace9b4a32a0f3ac701a83ce591bc19fb63168c",
+      "ledger_sha256": "1e8dd5a15df99801f80f290db60d70b24dfeb0c30b61d32e39b7a367e263d57a",
+      "replay_identical": true,
+      "tenant": "vy6-v80-fi-M03-exp07a",
+      "train": 8000
+    },
+    "v80-fi-M05": {
+      "classes": {
+        "S": {
+          "correct": 141,
+          "coverage": 0.141,
+          "records": 1000,
+          "scored": 141
+        },
+        "V": {
+          "correct": 1,
+          "coverage": 0.015,
+          "records": 1000,
+          "scored": 15
+        }
+      },
+      "decisions": {
+        "abstained": 1844,
+        "abstention_rate": 0.922,
+        "accuracy_on_scored": 0.91025641,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 142,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1844,
+        "route:known_pattern": 156,
+        "scored": 156
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "e44a076e61e40b9647507e797f94df6961142a4375539775e82e6658452f3ae2",
+      "ledger_sha256": "7be054015b8400fc487376837bc701481034edbcfa34208eb239d035e9255d4e",
+      "replay_identical": true,
+      "tenant": "vy6-v80-fi-M05-exp07a",
+      "train": 8000
+    },
+    "v80-fi-M12": {
+      "classes": {
+        "S": {
+          "correct": 151,
+          "coverage": 0.151,
+          "records": 1000,
+          "scored": 151
+        },
+        "V": {
+          "correct": 1,
+          "coverage": 0.019,
+          "records": 1000,
+          "scored": 19
+        }
+      },
+      "decisions": {
+        "abstained": 1830,
+        "abstention_rate": 0.915,
+        "accuracy_on_scored": 0.89411765,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 152,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1830,
+        "route:known_pattern": 170,
+        "scored": 170
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "28418b46016215fcaab04ee0affee0c8a8c950de8013a17d8f7385c787c9fb10",
+      "ledger_sha256": "9a6230679972ee2244c713f861459428133859a05bd1da04522ca9836c8a4aeb",
+      "replay_identical": true,
+      "tenant": "vy6-v80-fi-M12-exp07a",
+      "train": 8000
+    },
+    "v80-it-M03": {
+      "classes": {
+        "S": {
+          "correct": 86,
+          "coverage": 0.093,
+          "records": 1000,
+          "scored": 93
+        },
+        "V": {
+          "correct": 22,
+          "coverage": 0.026,
+          "records": 1000,
+          "scored": 26
+        }
+      },
+      "decisions": {
+        "abstained": 1881,
+        "abstention_rate": 0.9405,
+        "accuracy_on_scored": 0.90756303,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 108,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1881,
+        "route:known_pattern": 119,
+        "scored": 119
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "5d0d4f4d29a7303534a92308d256add9296a9deb373d62cf2e7bd3cb91e12c16",
+      "ledger_sha256": "fccc64321d2c717e13e55fabc8469502ea796c44d67c9972f7f57b8579afe511",
+      "replay_identical": true,
+      "tenant": "vy6-v80-it-M03-exp07a",
+      "train": 8000
+    },
+    "v80-it-M05": {
+      "classes": {
+        "S": {
+          "correct": 78,
+          "coverage": 0.08,
+          "records": 1000,
+          "scored": 80
+        },
+        "V": {
+          "correct": 1,
+          "coverage": 0.02,
+          "records": 1000,
+          "scored": 20
+        }
+      },
+      "decisions": {
+        "abstained": 1900,
+        "abstention_rate": 0.95,
+        "accuracy_on_scored": 0.79,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 79,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1900,
+        "route:known_pattern": 100,
+        "scored": 100
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "bc3cc0ab1de42a90c2dc95da7ba6e58df5f60fdc954cb22c43b46ef9d07c7731",
+      "ledger_sha256": "ceeae2fa34d0ef8fa262595da93e266929fb13f0b16bee1eb897574bd6701342",
+      "replay_identical": true,
+      "tenant": "vy6-v80-it-M05-exp07a",
+      "train": 8000
+    },
+    "v80-it-M12": {
+      "classes": {
+        "S": {
+          "correct": 97,
+          "coverage": 0.1,
+          "records": 1000,
+          "scored": 100
+        },
+        "V": {
+          "correct": 1,
+          "coverage": 0.022,
+          "records": 1000,
+          "scored": 22
+        }
+      },
+      "decisions": {
+        "abstained": 1878,
+        "abstention_rate": 0.939,
+        "accuracy_on_scored": 0.80327869,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 98,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1878,
+        "route:known_pattern": 122,
+        "scored": 122
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "1a9eb11c6cadea7135fefd70d8db380fe729afd9411f873a41e03e4a88eec99a",
+      "ledger_sha256": "8284ac5a50b5327c65e27a2833ffbf6bfd323ef6c5d19da413d75377002868b7",
+      "replay_identical": true,
+      "tenant": "vy6-v80-it-M12-exp07a",
+      "train": 8000
+    },
+    "v80-la-M03": {
+      "classes": {
+        "S": {
+          "correct": 89,
+          "coverage": 0.092,
+          "records": 1000,
+          "scored": 92
+        },
+        "V": {
+          "correct": 10,
+          "coverage": 0.015,
+          "records": 1000,
+          "scored": 15
+        }
+      },
+      "decisions": {
+        "abstained": 1893,
+        "abstention_rate": 0.9465,
+        "accuracy_on_scored": 0.92523364,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 99,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1893,
+        "route:known_pattern": 107,
+        "scored": 107
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "96bd1945cf2d3f4f39f3af68459baa318a393bb6d96ddb56fe92685a98324be1",
+      "ledger_sha256": "2f3b87d835db07791477df9df16f9a0696ea62a7ea3a3a27c349e5428eda631f",
+      "replay_identical": true,
+      "tenant": "vy6-v80-la-M03-exp07a",
+      "train": 8000
+    },
+    "v80-la-M05": {
+      "classes": {
+        "S": {
+          "correct": 129,
+          "coverage": 0.132,
+          "records": 1000,
+          "scored": 132
+        },
+        "V": {
+          "correct": 1,
+          "coverage": 0.017,
+          "records": 1000,
+          "scored": 17
+        }
+      },
+      "decisions": {
+        "abstained": 1851,
+        "abstention_rate": 0.9255,
+        "accuracy_on_scored": 0.87248322,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 130,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1851,
+        "route:known_pattern": 149,
+        "scored": 149
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "3d378f577ee645ad7680b3cd6881f6f2915cfa9cd2f59e82fce5fb1606ee98dd",
+      "ledger_sha256": "a4e10f5d53da5187d54d9a4008594115b54e6e1cbf6f59b89f78ac28c1daa3e5",
+      "replay_identical": true,
+      "tenant": "vy6-v80-la-M05-exp07a",
+      "train": 8000
+    },
+    "v80-la-M12": {
+      "classes": {
+        "S": {
+          "correct": 187,
+          "coverage": 0.188,
+          "records": 1000,
+          "scored": 188
+        },
+        "V": {
+          "correct": 0,
+          "coverage": 0.021,
+          "records": 1000,
+          "scored": 21
+        }
+      },
+      "decisions": {
+        "abstained": 1791,
+        "abstention_rate": 0.8955,
+        "accuracy_on_scored": 0.89473684,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 187,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1791,
+        "route:known_pattern": 209,
+        "scored": 209
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "74646f9859714de0b7505e7ca94397059eeab0e50cd8c0dc68903bf8b69e7d43",
+      "ledger_sha256": "b525b2ec898d86a7979aedc50fa5a7c58b3e8fd039e021893072045eda0aeca1",
+      "replay_identical": true,
+      "tenant": "vy6-v80-la-M12-exp07a",
+      "train": 8000
+    },
+    "v80-tr-M03": {
+      "classes": {
+        "S": {
+          "correct": 81,
+          "coverage": 0.085,
+          "records": 1000,
+          "scored": 85
+        },
+        "V": {
+          "correct": 10,
+          "coverage": 0.016,
+          "records": 1000,
+          "scored": 16
+        }
+      },
+      "decisions": {
+        "abstained": 1899,
+        "abstention_rate": 0.9495,
+        "accuracy_on_scored": 0.9009901,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 91,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1899,
+        "route:known_pattern": 101,
+        "scored": 101
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "2cf2dcdb103008b9515bb2e27f5eb17e75063e9d034d7edc5f1dfabf46ded98b",
+      "ledger_sha256": "ca09a7731254ae80681529093c800fe7012b554d36d24fddce165aabfe3f2b5a",
+      "replay_identical": true,
+      "tenant": "vy6-v80-tr-M03-exp07a",
+      "train": 8000
+    },
+    "v80-tr-M05": {
+      "classes": {
+        "S": {
+          "correct": 129,
+          "coverage": 0.13,
+          "records": 1000,
+          "scored": 130
+        },
+        "V": {
+          "correct": 3,
+          "coverage": 0.025,
+          "records": 1000,
+          "scored": 25
+        }
+      },
+      "decisions": {
+        "abstained": 1845,
+        "abstention_rate": 0.9225,
+        "accuracy_on_scored": 0.8516129,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 132,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1845,
+        "route:known_pattern": 155,
+        "scored": 155
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "6942d62e083f2df445a47d7920f51fe65d643d042b3430e93061bf44957b3ef8",
+      "ledger_sha256": "b9c324146bd42af033047889f8d2bbcaa63546af4afd1c3080d012ad57eaaaca",
+      "replay_identical": true,
+      "tenant": "vy6-v80-tr-M05-exp07a",
+      "train": 8000
+    },
+    "v80-tr-M12": {
+      "classes": {
+        "S": {
+          "correct": 206,
+          "coverage": 0.206,
+          "records": 1000,
+          "scored": 206
+        },
+        "V": {
+          "correct": 1,
+          "coverage": 0.022,
+          "records": 1000,
+          "scored": 22
+        }
+      },
+      "decisions": {
+        "abstained": 1772,
+        "abstention_rate": 0.886,
+        "accuracy_on_scored": 0.90789474,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 207,
+        "errors": 0,
+        "records": 2000,
+        "route:ask_human": 1772,
+        "route:known_pattern": 228,
+        "scored": 228
+      },
+      "eligible": false,
+      "engine": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/6.0",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "entries": 4,
+      "head": "2ce598a527359b9af700d7fca499751010cb2c5dcba25cd4fe835131d8699873",
+      "ledger_sha256": "e07ca24e73ec8160acb5c47a37bc00a488b156a5c7d6ecfaa9865be8aa34b474",
+      "replay_identical": true,
+      "tenant": "vy6-v80-tr-M12-exp07a",
+      "train": 8000
+    }
+  }
+}

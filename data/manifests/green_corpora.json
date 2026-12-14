@@ -1,0 +1,49 @@
+{
+  "normalization": "All: NFC, lowercase (tr pre-map I to ı and İ to i), NFC, maximal isalpha runs, accents retained, first 5000 consecutive words starting at anchor, one space, LF. PG opening matter discarded. TR strip tags, unescape entities, remove numbered note lines and parentheticals; retain article headings.",
+  "sources": {
+    "tr": {
+      "title": "Türkiye Cumhuriyeti Anayasası (Law 2709, 1982, consolidated), Constitutional Court",
+      "status": "GREEN",
+      "anchor": "Türkiye Devleti bir Cumhuriyettir.",
+      "tokens": 5000,
+      "raw_sha256": "329f5ec6e9feb491398bb76f7331a75702bea072a4b6a83f3137369e06bdd12d",
+      "sha256": "2dee1fd6cf24b932178a38333c14a18113f5d4ba5beeea186448bcab5e67073f",
+      "url": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "rights_url": "https://mevzuat.adalet.gov.tr/mevzuat/104458?query=Madde+31",
+      "rights": "Public-domain legislation (statutory free use): Law 5846 art. 31 expressly permits reproduction, distribution, adaptation and any use of officially published laws. Official legal text only, not website design or commentary."
+    },
+    "la": {
+      "title": "Julius Caesar, De Bello Gallico I–IV (d. 44 BCE)",
+      "status": "GREEN",
+      "anchor": "GALLIA est omnis divisa",
+      "tokens": 5000,
+      "raw_sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+      "sha256": "4c82d2f3f2fce860f525df76cd9a15f4760e0deb1e23d92855ebf7c3b1eab4a4",
+      "url": "https://www.gutenberg.org/cache/epub/218/pg218.txt",
+      "rights_url": "https://www.gutenberg.org/ebooks/218",
+      "rights": "Project Gutenberg catalog: Public domain in the USA. Original author deceased over 70 years; extract excludes PG notices, branding and introductions."
+    },
+    "it": {
+      "title": "Alessandro Manzoni, I promessi sposi (d. 1873)",
+      "status": "GREEN",
+      "anchor": "Quel ramo del lago di Como",
+      "tokens": 5000,
+      "raw_sha256": "4cdd962f1910a49091b945eff4233798b8c13f74b011cee75a8cccc7467d3612",
+      "sha256": "11c23e4e3eb1ac6f3d68950e824109b59c02cb126781f5fb5775ba5fe1f5e41d",
+      "url": "https://www.gutenberg.org/cache/epub/45334/pg45334.txt",
+      "rights_url": "https://www.gutenberg.org/ebooks/45334",
+      "rights": "Project Gutenberg catalog: Public domain in the USA. Original author deceased over 70 years; extract excludes PG notices, branding and introductions."
+    },
+    "fi": {
+      "title": "Aleksis Kivi, Seitsemän veljestä (d. 1872)",
+      "status": "GREEN",
+      "anchor": "Jukolan talo, eteläisessä Hämeessä",
+      "tokens": 5000,
+      "raw_sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7",
+      "sha256": "23ff7e395d076bbde5e1d44800067ca6686e91fe4c1b68dc681b8f93a344d391",
+      "url": "https://www.gutenberg.org/cache/epub/11940/pg11940.txt",
+      "rights_url": "https://www.gutenberg.org/ebooks/11940",
+      "rights": "Project Gutenberg catalog: Public domain in the USA. Original author deceased over 70 years; extract excludes PG notices, branding and introductions."
+    }
+  }
+}
