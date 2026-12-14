@@ -1,5 +1,10 @@
 # Changelog / Değişiklik günlüğü
 
+## V8.1 candidate - Gate 3.3 independent audit pending / bağımsız denetim bekleniyor
+
+- [Exp08](docs/en/v8-1-data-driven-mapping.md) follows [H8.1](hypotheses/H8.1-data-driven-mapping.md) at a2f81d2 (base 9cf80d1). Two guarded transcriptions, F1/F2, four prose-backed targets and a separate seven-language dictionary track, 50 independently optimized word-internal shuffled controls. Fixed 8 × 200 schedule, 2,244 fits and 3,608,352 evaluations per run. All D fits freeze before any V body decoding. No primary language met the combined criterion; H0 retained. ZL3b dictionary-model F2 Turkish root rates stand out descriptively (3.494% tokens, 2.541% source types), not a confirmatory winner. The two selected offline structural tasks had only no-match gold labels, so 100% scored accuracy equals the majority benchmark. Private trace and ledger hashes, mock HTTP and bilingual report. No live service or release.
+- [Exp08 Türkçe rapor](docs/tr/v8-1-data-driven-mapping.md). a2f81d2 ön kaydı: korumalı iki yazıçevrim, F1/F2, dört düzyazı hedefi ve ayrı yedi dilli sözlük yarışı, 50 bağımsız optimize kelime-içi karıştırma kontrolü. Sabit 8 × 200 çizelge, koşu başına 2.244 eşleme / 3.608.352 değerlendirme. Bütün D eşlemeleri V gövdeleri çözümlenmeden dondurulur. Birincil birleşik koşulu hiçbir dil geçmedi, H0 korunur. ZL3b sözlük-modeli F2 Türkçe kök oranları betimsel olarak önde (%3,494 token, %2,541 kaynak tipi); doğrulayıcı zafer değil. Seçilen iki çevrimdışı yapısal görevde yalnız eşleşmedi etiketi olduğundan %100 puanlanan doğruluk çoğunluk tabanıyla aynıdır. Özel iz/defter özetleri, HTTP mock ve çift dilli rapor; canlı hizmet veya sürüm yok.
+
 ## v8.0.0 — Gate 3.2 closed / kapandı
 
 - [Exp07](docs/en/v8-0-encoding-discovery.md) follows [H8.0](hypotheses/H8.0-encoding-discovery.md) at 463afa0. No joint match in 56 cells. Two isolated live BECDA runs agreed on all 24,000 predictions apart from tenant IDs. Coverage precluded a discrimination winner.
