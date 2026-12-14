@@ -1,6 +1,11 @@
 # Changelog / Değişiklik günlüğü
 
-## Unreleased — V7.0 · Gate 3.1 pending / bekleniyor
+## v8.0.0 — Gate 3.2 closed / kapandı
+
+- [Exp07](docs/en/v8-0-encoding-discovery.md) follows [H8.0](hypotheses/H8.0-encoding-discovery.md) at 463afa0. No joint match in 56 cells. Two isolated live BECDA runs agreed on all 24,000 predictions apart from tenant IDs. Coverage precluded a discrimination winner.
+- [Exp07](docs/tr/v8-0-encoding-discovery.md) 463afa0 ön kaydını izledi. 56 hücrede ortak uyum yok. İki canlı BECDA koşusunda kiracı kimliği dışında 24.000 tahmin eşleşti. Kapsam, ayırt edilmesi en zor adayı seçmeye yetmedi.
+
+## v7.0.0 — 30be198 · Gate 3.1 closed / kapandı
 
 - [Exp06](docs/en/v7-0-structural-morphology.md) follows [H7.0](hypotheses/H7.0-structural-morphology.md) at 30f06e8 with one formal preregistration deviation recorded in [H7.0-amendment-f116v.md](hypotheses/H7.0-amendment-f116v.md) (undecoded exclusion of lock-absent `f116v`). Recorded the [V6.2 P1-01 exception](data/manifests/holdout_access_log.json). Added guarded CC0 ZL3b intake, exact order optimization, slot, boundary and ending profiles, 20 type-list references and three isolated tasks per transcription. All four MI tests met the consistency rule. Labels failed the boundary criterion. Offline decisions cover 3.92–23.64% of eligible examples. No language identification or live BECDA estimate.
 - [Exp06 Türkçe rapor](docs/tr/v7-0-structural-morphology.md). H7.0 ve V6.2 P1-01 istisnası 30f06e8 ile kaydedildi; kilit dışı `f116v` dışlaması resmi ön kayıt sapma zeyli olarak [H7.0-amendment-f116v.md](hypotheses/H7.0-amendment-f116v.md) dosyasına işlendi. CC0 ZL3b ve v101 için korumalı okuma, en iyi sıra, yuva, sınır ve sonek profilleri, 20 tip listesi ve yazıçevrimi başına üç ayrı görev eklendi. Dört MI ölçütü ortak imza koşulunu geçti. Etiketlerde sınır ölçütü geçmedi. Çevrimdışı karar kapsamı %3,92–23,64. Dil tespiti yapılmadı, canlı BECDA başarısı ölçülmedi.
