@@ -1,0 +1,36 @@
+{
+  "entries": 4,
+  "head": "6495bdc6da6b93b92f1dcd918c2770501c9b8b88d93104d8aee4454bf735b917",
+  "ledger": "v7-suffix-paradigm-v101-offline.jsonl",
+  "run": {
+    "date": 20261216,
+    "engine": {
+      "confident_at": 0.9,
+      "engine": "null-reference",
+      "min_support": 3,
+      "neural": false,
+      "version": "1.0"
+    },
+    "family": "v7-suffix-paradigm",
+    "guard": {
+      "holdout_groups": 11,
+      "override": null,
+      "split_sha256": "fe165b54e2d78581cb1ded2d8fdc8b8a687480995d8b995daff0e719a4da86b2"
+    },
+    "holdout_access": [],
+    "inputs": {
+      "ZL3b": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "panels": "f62cf06ec5a65856010cc3d1d4d0983cf78ab8771b6d64ea90146f04d6715e1d",
+      "v101": "0a96fbcf38e298689589dd8d4d4ba97d4856c2370a94602b83bb1cfd88dbaaae"
+    },
+    "learn": "Development",
+    "order": "(folio_id, line_id, token_idx)",
+    "predict": "Validation",
+    "protocol_sha256": "016d67eca0b270676eb1498894d9253f1c48b295484b504022b05f362226b6d8",
+    "source": "v101",
+    "tenant": "v7-suffix-paradigm-v101-offline"
+  },
+  "schema": "voynich-evidence-ledger/1",
+  "sha256": "fc6935a424c110c3269884ea93055297e7f6198bea380e400fe61b8dd64dad65",
+  "status": "complete"
+}

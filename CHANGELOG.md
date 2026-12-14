@@ -1,6 +1,11 @@
 # Changelog / Değişiklik günlüğü
 
-## Unreleased — V6.2 · Gate 2.4 pending / bekleniyor
+## Unreleased — V7.0 · Gate 3.1 pending / bekleniyor
+
+- [Exp06](docs/en/v7-0-structural-morphology.md) follows [H7.0](hypotheses/H7.0-structural-morphology.md) at 30f06e8. Recorded the [V6.2 P1-01 exception](data/manifests/holdout_access_log.json). Added guarded CC0 ZL3b intake, exact order optimization, slot, boundary and ending profiles, 20 type-list references and three isolated tasks per transcription. All four MI tests met the consistency rule. Labels failed the boundary criterion. Offline decisions cover 3.92–23.64% of eligible examples. No language identification or live BECDA estimate.
+- [Exp06 Türkçe rapor](docs/tr/v7-0-structural-morphology.md). H7.0 ve V6.2 P1-01 istisnası 30f06e8 ile kaydedildi. CC0 ZL3b ve v101 için korumalı okuma, en iyi sıra, yuva, sınır ve sonek profilleri, 20 tip listesi ve yazıçevrimi başına üç ayrı görev eklendi. Dört MI ölçütü ortak imza koşulunu geçti. Etiketlerde sınır ölçütü geçmedi. Çevrimdışı karar kapsamı %3,92–23,64. Dil tespiti yapılmadı, canlı BECDA başarısı ölçülmedi.
+
+## v6.2.0 — 22647e2 · Gate 2.4 closed / kapandı
 
 - [Exp05](docs/en/v6-2-cross-language.md) followed [H6.2](hypotheses/H6.2-cross-language.md) at e062abf. GREEN CC-BY-4.0 CLDF lexicons (NorthEuraLex v4.1, savelyevturkic v2.1) pinned by SHA-256, one IPA table, equal concepts, K and key-length histogram. Panel A: 11 lexicons, K = 71; Panel B: 9, K = 482; V6.0 Old Turkic subsampled and labelled apart. 10,000 random alphabets, paired specificity tests, BH and Bonferroni. No language was preferred under any profile; H0 retained. Smallest primary p: Hungarian under v5-legacy (k = 15 and 14, Bonferroni 0.106 and 0.099).
 - Exp03 reads through `HoldoutGuard.permitted_lines` (V6.1 P1-3), with a permanent invalid-byte hold-out test. One tenant and ledger per Panel A lexicon; ledgers local, manifests public.

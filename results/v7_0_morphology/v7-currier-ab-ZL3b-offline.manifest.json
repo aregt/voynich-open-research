@@ -1,0 +1,36 @@
+{
+  "entries": 4,
+  "head": "3847b0e4b3b3bf1df47bb1743db97d20fef085e411e9e49dc445914f035f8b7a",
+  "ledger": "v7-currier-ab-ZL3b-offline.jsonl",
+  "run": {
+    "date": 20261216,
+    "engine": {
+      "confident_at": 0.9,
+      "engine": "null-reference",
+      "min_support": 3,
+      "neural": false,
+      "version": "1.0"
+    },
+    "family": "v7-currier-ab",
+    "guard": {
+      "holdout_groups": 11,
+      "override": null,
+      "split_sha256": "fe165b54e2d78581cb1ded2d8fdc8b8a687480995d8b995daff0e719a4da86b2"
+    },
+    "holdout_access": [],
+    "inputs": {
+      "ZL3b": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "panels": "f62cf06ec5a65856010cc3d1d4d0983cf78ab8771b6d64ea90146f04d6715e1d",
+      "v101": "0a96fbcf38e298689589dd8d4d4ba97d4856c2370a94602b83bb1cfd88dbaaae"
+    },
+    "learn": "Development",
+    "order": "(folio_id, line_id, token_idx)",
+    "predict": "Validation",
+    "protocol_sha256": "016d67eca0b270676eb1498894d9253f1c48b295484b504022b05f362226b6d8",
+    "source": "ZL3b",
+    "tenant": "v7-currier-ab-ZL3b-offline"
+  },
+  "schema": "voynich-evidence-ledger/1",
+  "sha256": "45efacc9d4d34a7b7c52224c7bbeb8458f26a67fabb4c86ba5399bfa75990092",
+  "status": "complete"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "voynich-green-transcriptions/1",
+  "id": "ZL3b",
+  "release": "2025-05-13",
+  "authors": [
+    "René Zandbergen",
+    "Gabriel Landini"
+  ],
+  "format": "IVTFF Eva- 2.0",
+  "file": "ZL3b-n.txt",
+  "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+  "bytes": 411671,
+  "url": "https://www.voynich.nu/data/ZL3b-n.txt",
+  "mirror": "https://raw.githubusercontent.com/matthewdgreen/cipher_benchmark/main/benchmark/unsolved/sources/voynich/transcriptions/ZL3b-n.txt",
+  "retrieved_from": "mirror",
+  "mirror_git_blob": "2a4533ab9bdfa85db9bad602d590978953055df1",
+  "digest_reference": "https://depot.quantumlynxresearch.com/releases/88e258d1-cccb-4ad1-ae2a-e91c3d31b9bf",
+  "accessed": "2026-12-14",
+  "license": "CC0-1.0",
+  "classification": "GREEN",
+  "rights": "https://voynich.nu/roadmap.html#cop",
+  "scope": "Transliterations listed by voynich.nu, not fonts or images",
+  "verification": "Publisher CC0 statement and exact native release digest checked"
+}

@@ -3,3 +3,5 @@ date,actor,phase,scope,purpose,restriction
 2026-12-13,Astra,V5.3 pre-activation,22v 75v 108r,legacy exact short-root audit and regression replay,Development only
 2026-12-14,Astra,V6.1 Exp04,Development 31 groups 2838 records and Validation 10 groups 686 records,H6.1 observed and 3 x 500 controls including reproducibility rerun,HoldoutGuard no override 962 excluded before body decoding
 2026-12-14,Astra,V6.1 regression,22v 75v 108r,V5.2 replay via filtered legacy scanner,Development only
+2026-12-14,Astra,V7.0 Exp06 v101,Development 31 groups 2838 records and Validation 10 groups 686 records,H7.0 structural measures and isolated tasks including reproduction and regression,HoldoutGuard no override 962 excluded before body decoding
+2026-12-14,Astra,V7.0 Exp06 ZL3b,Development 31 groups 3332 loci and Validation 10 groups 926 loci,H7.0 IVTFF routing and structural measures and isolated tasks including reproduction,Byte routing no override 1126 closed loci and one unlisted f116v locus excluded before body decoding
