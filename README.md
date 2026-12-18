@@ -1,45 +1,71 @@
 # Voynich Open Research
 
-Computational Investigation of the Turkic Language Hypothesis in the Voynich Manuscript
+**Preregistered, Deterministic, and Independently Audited Computational Investigation of the Voynich Manuscript (Beinecke MS 408)**
 
-[ Türkçe ](README.tr.md) · [Governance and data splits](docs/decisions/ADR-001-scientific-governance-and-data-splits.md)
+[Türkçe](README.tr.md) · [**Guide for AI Agents & Research Teams (`FOR_AI_AGENTS.md`)**](FOR_AI_AGENTS.md) · [Governance & Data Splits (ADR-001)](docs/decisions/ADR-001-scientific-governance-and-data-splits.md) · [BECDA Integration (ADR-002)](docs/decisions/ADR-002-becda-integration.md) · [Blind LLM & Arbiter Separation (ADR-003)](docs/adr/ADR-003-llada-and-becda-separation.md)
 
-**Status** · V5.1.0 approved (VO-Audit-V5.1-Sol, PASS WITH NOTES). [V5.2 lexicon audit](docs/en/v5-2-lexicon-audit.md) awaits Gate 1.1 review. The historical 446/915 candidate matches on three folios establish neither language nor translation accuracy.
+---
 
-## Research tracks
+## Project Status
 
-- A — trace and test the ATA alphabet and Turkic hypotheses.
-- B — language-neutral glyph, word, morphology and distribution analysis.
-- C — compare historical languages under matched search budgets and control corpora.
+- **Phase 0 (Legacy V1–V5):** Historical ML/phonetic and lexicon-matching trials (`446/915` candidate hits on 3 folios), forensically audited and reproduced in `V5.1–V5.3`.
+- **Phase 1 (`V5.1 – V9.0`):**
+  - **Sealed & independently audited releases (`v5.1.0` → `v8.1.0`):** 9 tagged releases on `main`, deterministic byte-identical reproduction, strict `Prospective Hold-out` isolation (`11` physical folio groups, `0` decoded accesses).
+  - **`V9.0` (`Exp09` — Blind `LLaDA2.1-mini` Syntax Coherence & BECDA Arbiter):** Merged to `main` (`H0` retained; final Gate 4.1 delta audit pending).
+- **Phase 2 (Active — Visual-Paleographic Workbench):** High-resolution Beinecke TIFF study (`Voynich Living Manuscript Studio`, maintained separately) mapping pixel-exact word occurrences, figure–label contexts, and living Markdown research wikis.
 
-## Layout
+> **Scientific Honesty Statement:** Across `V5.1–V9.0`, **no historical language or decipherment has been established (`H0` retained)**. We publish all negative results, methodological traps, and genuine language-neutral structural discoveries transparently so other researchers and AI agent teams do not repeat dead ends.
 
-- `src/voynich`: Python research package.
-- `data/manifests`: sanitized provenance, historical exposure and provisional split; source data stay outside Git.
-- `experiments`, `results`, `tests`: reproducible work.
-- `docs/en`, `docs/tr`, `docs/decisions`, `docs/references`: bilingual documentation and decisions.
-- `hypotheses`, `notebooks`, `publications`: research artifacts.
+---
 
-## Local workspace and reproducibility
+## Key Findings Across Versions (`V5.1 – V9.0`)
 
-Full reproduction requires the private archive. The consistency test works from the repository alone.
+| Release | Focus | Headline Finding | Report |
+|---|---|---|---|
+| **V5.1** | Legacy V5 baseline + 1,000 controls | `446/915` reproduced byte-identically; Control A `p = 0.0719` (ns), Control B `p = 0.0020` | [V5.1 Report](docs/en/v5-1-claim-audit.md) |
+| **V5.2** | Lexicon forensic audit | Removing 33 manual `ATA` entries dropped hits `446 → 97` (`10.60%`) and removed statistical significance (`p = 0.327 / 0.259`) | [V5.2 Report](docs/en/v5-2-lexicon-audit.md) |
+| **V5.3** | Transcription & alphabet audit | Legacy engine silently collapsed **74.42%** of unique manuscript word forms; `77.8%` of hits were 1–2 char roots; `52` physical folio groups locked | [V5.3 Report](docs/en/v5-3-transcription-alphabet-audit.md) |
+| **V6.0** | Lossless engine + A–Z lexicon + BECDA | `0` undeclared glyph loss; `7,638` balanced A–Z keys; deterministic `Record–Replay` evidence ledger | [V6.0 Report](docs/en/v6-0-lossless-engine.md) |
+| **V6.1** | 1,500 statistical controls (A/B/C) | `0/3` profiles passed Random Alphabet (A) & Markov-2 (C) controls | [V6.1 Report](docs/en/v6-1-statistical-controls.md) |
+| **V6.2** | 11-language matched comparison | `10,000` draws × `3` profiles on CC-BY-4.0 CLDF lexicons: `H0` retained (`0/66` primary tests passed); live BECDA verified `362,532` records | [V6.2 Report](docs/en/v6-2-cross-language.md) |
+| **V7.0** | Language-neutral morphology (`ZL3b` CC0) | Rigid slot grammar (`~16%` violations vs `48–49%` shuffled), `4/4` long-range MI passed (`p_bonf = 0.020`), spaces act as word boundaries in paragraphs (not labels); live BECDA `171,347` records | [V7.0 Report](docs/en/v7-0-structural-morphology.md) |
+| **V8.0** | 14 historical encoding mechanisms × 4 languages | Closest to Voynich: **M03 Consonant skeleton**, **M12 Siyâkat/Uyghur merge**, **M05 Old Turkic-style split** (`0/56` met all 7/7 bands); live BECDA `24,000/24,000` | [V8.0 Report](docs/en/v8-0-encoding-discovery.md) |
+| **V8.1** | Unsupervised F1/F2 mapping optimization | `H0` retained in prose track; exploratory `ZL3b` 7-language dictionary track showed `F2 Turkish` at `3.494%` token (`2.541%` type) vs `0.054%` null mean (max `0.648%`) | [V8.1 Report](docs/en/v8-1-data-driven-mapping.md) |
+| **V9.0** | Blind `LLaDA2.1-mini` PLL + BECDA arbiter | Natural-language sanity passed `3/3` (`tr/la/it`), but shuffled-Voynich null control (`F2_null_ctrl = +0.1290`, `31/40`) beat all 4 real mappings — proving LLM syntax tests require matched null mappings | [V9.0 Report](docs/en/v9-0-llada-blind-syntax.md) |
 
-    python -B experiments/exp00_v5_baseline/run.py
-    python -B tests/test_v5_baseline.py -v
+---
 
-V5.2 also requires the private `../resources/dictionaries` mirror.
+## Repository Layout
 
-    python -B experiments/exp01_v5_2_lexicon_audit/run.py
-    python -B -m unittest discover -s tests -v
+- `FOR_AI_AGENTS.md` — structured onboarding map for AI agents and collaborative teams.
+- `src/voynich/` — modular Python research package (lossless segmentation, IVTFF/v101 parsers, HoldoutGuard, encoding catalog, optimization, blind LLaDA scorer, BECDA `/v2` client & replay ledger).
+- `experiments/` — reproducible experiment runners (`exp00` through `exp09`).
+- `results/` — published aggregate JSON/CSV results and BECDA run manifests (zero private data, zero files > 5 MB).
+- `hypotheses/` — preregistered protocols (`H6.1`–`H9.0` + `H7.0-amendment-f116v.md`).
+- `docs/en/`, `docs/tr/`, `docs/decisions/`, `docs/adr/` — bilingual reports and architectural decisions.
+- `data/manifests/` — sanitized provenance, license manifests, and locked 52-group physical folio split (`split_locked.csv`).
+- `tests/` — unit, determinism, hold-out poisoning immunity, and public hygiene test suites.
 
-## BECDA roadmap
+---
 
-Prepare ADR-002 during V5.2 and V5.3. Plan deterministic BECDA evidence recording and scoring from V6.0. Cite BECDA in Methods and References in the V10.0 paper. V5.2 scoring remains unchanged. The pre-V9 LLM freeze remains in effect.
+## Quick Verification
 
-[WP-0.3](experiments/exp00_v5_baseline/README.md) · [V5.1](docs/en/phase-0.md)
+```bash
+# Core lossless engine, hold-out guard, BECDA protocol & public hygiene
+python -B -m unittest discover -s tests -p "test_v6_0_core.py" -v
 
-## Evidence and publication
+# V9.0 blind LLaDA syntax statistics replay (offline, byte-identical)
+python -B experiments/exp09_v9_0_llada_syntax/run.py --replay-scores results/v9_0_llada_syntax/line_scores.csv
+python -B -m unittest discover -s tests -p "test_v9_0_*.py" -v
+```
 
-Each experiment will record sources, parameters, code revision, metrics, all outcomes and limitations. Publish bilingual findings, including failed experiments. The candidate splits are prospective only because most records occurred in earlier outputs. No final hold-out access is authorized before V10 evaluation once the split is approved. See ADR-001.
+*(Note: Reproducing `V5.1`/`V5.2` from raw legacy archives requires private third-party dictionary mirrors kept outside Git; all `V6.2`–`V9.0` primary evaluations use open `GREEN` CC0 / CC-BY-4.0 resources and published score tables.)*
 
-Original software: MIT. Original documents and articles: CC BY 4.0, see LICENSE-DOCS. Third-party materials are excluded. Cite the project and exact revision using CITATION.cff, plus original data sources.
+---
+
+## License & Citation
+
+- **Original software:** MIT License (`LICENSE`).
+- **Original documentation & reports:** CC BY 4.0 (`LICENSE-DOCS`).
+- **Third-party materials:** Excluded from Git; cite original sources (Beinecke MS 408, `ZL3b` CC0 transcription, NorthEuraLex v4.1, Savelyev Turkic CLDF) and `CITATION.cff`.
+- **Deterministic Decision-Memory Engine:** **BECDA** (`https://becda.com`) is used via its public HTTP `/v2` contract as a deterministic, inspectable evidence-recording and abstention-capable arbiter layer (see `ADR-002` and `ADR-003`).

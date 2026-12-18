@@ -1,45 +1,46 @@
 # Voynich Open Research
 
-Voynich El Yazmasında Türk Dilleri Hipotezinin Hesaplamalı Yöntemlerle Araştırılması
+**Voynich Elyazması (Beinecke MS 408) Üzerine Ön-Kayıtlı, Deterministik ve Bağımsız Denetimli Hesaplamalı Araştırma**
 
-[English](README.md) · [Araştırma ilkeleri ve veri ayrımı](docs/decisions/ADR-001-scientific-governance-and-data-splits.md)
+[English](README.md) · [**Yapay Zekâ Ajanları ve Araştırma Ekipleri İçin Rehber (`FOR_AI_AGENTS.md`)**](FOR_AI_AGENTS.md) · [Yönetişim ve Veri Ayrımı (ADR-001)](docs/decisions/ADR-001-scientific-governance-and-data-splits.md) · [BECDA Entegrasyonu (ADR-002)](docs/decisions/ADR-002-becda-integration.md) · [Kör LLM ve Hakem Ayrımı (ADR-003)](docs/adr/ADR-003-llada-and-becda-separation.md)
 
-**Durum** · V5.1.0 onaylandı (VO-Audit-V5.1-Sol, PASS WITH NOTES). [V5.2 sözlük denetimi](docs/tr/v5-2-lexicon-audit.md) Gate 1.1 incelemesinde. Üç folyodaki tarihsel 446/915 aday eşleşmesi el yazmasının dilini veya çeviri doğruluğunu belirlemiyor.
+---
 
-## Araştırma hatları
+## Proje Durumu
 
-- A — ATA alfabesi ve Türk dilleri hipotezlerini kaynaklarına bağlayarak sınama.
-- B — Dilden bağımsız işaret, kelime, morfoloji ve dağılım analizi.
-- C — Tarihsel dilleri eşit arama bütçeleri ve kontrol metinleriyle karşılaştırma.
+- **Evre 0 (Miras V1–V5):** İlk makine öğrenmesi, fonetik eşleme ve sözlük denemeleri (3 folyoda `446/915` aday eşleşme); `V5.1–V5.3` sürümlerinde adli denetime tabi tutularak yeniden üretildi.
+- **Evre 1 (`V5.1 – V9.0`):**
+  - **Mühürlenmiş ve bağımsız denetimli sürümler (`v5.1.0` → `v8.1.0`):** `main` dalında 9 etiketli sürüm, bayt-düzeyinde deterministik yeniden üretim, `11` kapalı fiziksel **Prospective Hold-out** grubunda sıfır gövde erişimi.
+  - **`V9.0` (`Exp09` — Kör `LLaDA2.1-mini` Sözdizimi Tutarlılığı ve BECDA Hakemi):** `main` dalına birleştirildi (`H0` korundu; son Gate 4.1 delta denetimi bekleniyor).
+- **Evre 2 (Aktif — Görsel-Paleografik Stüdyo):** Orijinal yüksek çözünürlüklü Beinecke TIFF taramaları üzerinde piksel-doğrulanmış kesit, figür-etiket bağlamı ve yaşayan Markdown Wiki çalışması (`Voynich Living Manuscript Studio`).
 
-## Dizinler
+> **Bilimsel Dürüstlük Beyanı:** `V5.1–V9.0` zinciri boyunca **hiçbir tarihsel dil veya şifre çözümü kanıtlanmamıştır (`H0` korunmuştur)**. Diğer araştırmacıların ve yapay zekâ ajan ekiplerinin aynı tuzaklara düşmemesi için tüm negatif sonuçları, metodolojik sınırlamaları ve dil-bağımsız gerçek yapısal bulguları şeffaf biçimde yayımlıyoruz.
 
-- `src/voynich` Python araştırma paketi.
-- `data/manifests` temiz kaynak kayıtları, maruziyet denetimi ve veri ayrımı taslağı. Asıl veriler Git dışında.
-- `experiments`, `results`, `tests` yeniden üretilebilir çalışmalar.
-- `docs/en`, `docs/tr`, `docs/decisions`, `docs/references` çift dilli belgeler ve kararlar.
-- `hypotheses`, `notebooks`, `publications` araştırma ürünleri.
+---
 
-## Yerel çalışma ve yeniden üretim
+## Sürümlere Göre Temel Bulgular (`V5.1 – V9.0`)
 
-Tam yeniden üretim için özel arşiv gerekir. Tutarlılık testi yalnız depo ile çalışır.
+| Sürüm | Odak | Öne Çıkan Bulgu | Rapor |
+|---|---|---|---|
+| **V5.1** | Miras V5 baz çizgisi + 1.000 kontrol | `446/915` birebir yeniden üretildi; Kontrol A `p = 0,0719` (anlamsız), Kontrol B `p = 0,0020` | [V5.1 Raporu](docs/tr/v5-1-claim-audit.md) |
+| **V5.2** | Sözlük adli denetimi | 33 manuel `ATA` kaydı çıkarılınca eşleşme `446 → 97` (`%10,60`) düştü; anlamlılık kayboldu (`p = 0,327 / 0,259`) | [V5.2 Raporu](docs/tr/v5-2-lexicon-audit.md) |
+| **V5.3** | Transkripsiyon ve alfabe denetimi | Miras motor benzersiz kelime biçimlerinin **%74,42**'sini sessizce daraltıyor; eşleşmelerin `%77,8`'i 1–2 harfli kökler; `52` fiziksel folyo grubu kilitlendi | [V5.3 Raporu](docs/tr/v5-3-transcription-alphabet-audit.md) |
+| **V6.0** | Kayıpsız motor + A–Z sözlük + BECDA | `0` beyan edilmemiş karakter kaybı; `7.638` dengeli A–Z anahtar; deterministik `Record–Replay` kanıt defteri | [V6.0 Raporu](docs/tr/v6-0-lossless-engine.md) |
+| **V6.1** | 1.500 istatistiksel kontrol (A/B/C) | `0/3` profil Rastgele Alfabe (A) ve Markov-2 (C) kontrollerini geçemedi | [V6.1 Raporu](docs/tr/v6-1-statistical-controls.md) |
+| **V6.2** | 11 dilli bütçe-eşli karşılaştırma | CC-BY-4.0 CLDF sözlüklerde `10.000` çekim × `3` profil: `H0` korundu (`0/66` birincil test geçti); canlı BECDA `362.532` kayıt doğrulandı | [V6.2 Raporu](docs/tr/v6-2-cross-language.md) |
+| **V7.0** | Dil-bağımsız yapısal morfoloji (`ZL3b` CC0) | Güçlü yuva grameri (`~%16` ihlal vs `%48–49` karışık), `4/4` uzak bağımlılık MI geçti (`p_bonf = 0,020`), boşluklar paragraflarda kelime sınırı davranışı gösteriyor (etiketlerde değil); canlı BECDA `171.347` kayıt | [V7.0 Raporu](docs/tr/v7-0-structural-morphology.md) |
+| **V8.0** | 14 tarihsel gizleme/kodlama × 4 dil | Voynich'e en yakın 3 mekanizma: **M03 Ünsüz iskeleti**, **M12 Siyâkat/Uygur birleşmesi**, **M05 Göktürk tipi ayrım** (`0/56` tüm 7/7 banda giremedi); canlı BECDA `24.000/24.000` | [V8.0 Raporu](docs/tr/v8-0-encoding-discovery.md) |
+| **V8.1** | Veri güdümlü F1/F2 otomatik eşleme | Düzyazı kulvarında `H0` korundu; keşifsel 7-dilli `ZL3b` sözlük-modeli yarışında `F2 Türkçe` `%3,494` token (`%2,541` tip) ile 50 kontrol ortalamasını (`%0,054`, maks `%0,648`) belirgin biçimde aştı | [V8.1 Raporu](docs/tr/v8-1-data-driven-mapping.md) |
+| **V9.0** | Kör `LLaDA2.1-mini` PLL + BECDA hakemi | Doğal dil kalibrasyonu `3/3` geçti (`tr/la/it`), ancak karıştırılmış Voynich'ten öğrenilen null-kontrol (`F2_null_ctrl = +0,1290`, `31/40`) 4 gerçek dil eşlemesini de geçti — LLM sözdizimi testlerinde eşlenmiş null kontrolün zorunlu olduğunu kanıtladı | [V9.0 Raporu](docs/tr/v9-0-llada-blind-syntax.md) |
 
-    python -B experiments/exp00_v5_baseline/run.py
-    python -B tests/test_v5_baseline.py -v
+---
 
-V5.2 için ayrıca özel `../resources/dictionaries` kopyası gerekir.
+## Hızlı Doğrulama
 
-    python -B experiments/exp01_v5_2_lexicon_audit/run.py
-    python -B -m unittest discover -s tests -v
+```bash
+python -B -m unittest discover -s tests -p "test_v6_0_core.py" -v
+python -B experiments/exp09_v9_0_llada_syntax/run.py --replay-scores results/v9_0_llada_syntax/line_scores.csv
+python -B -m unittest discover -s tests -p "test_v9_0_*.py" -v
+```
 
-## BECDA yol haritası
-
-V5.2 ve V5.3 boyunca ADR-002 hazırlanacak. V6.0’dan itibaren deterministik BECDA kanıt kaydı ve puanlaması planlanıyor. V10.0 makalesinde Yöntem ve Kaynaklar bölümlerinde BECDA’ya atıf yapılacak. V5.2 puanlaması değişmedi. V9 öncesi dil modeli kısıtı sürüyor.
-
-[WP-0.3](experiments/exp00_v5_baseline/README.md) · [V5.1](docs/tr/phase-0.md)
-
-## Kanıt ve yayın
-
-Her deneyin kaynağını, ayarlarını, kod sürümünü, ölçütlerini, bütün sonuçlarını ve sınırlamalarını saklayacağız. Başarısız deneyler de iki dilde raporlanacak. Geçmiş çıktılar metnin büyük bölümünü kapsadığı için ayrım ileriye dönüktür. Ayrım onaylandıktan sonra V10 doğrulamasına kadar kapalı test verilerine erişilmeyecek. ADR-001'e bakın.
-
-Özgün kod MIT, özgün belgeler ve makaleler CC BY 4.0 lisanslıdır. Üçüncü taraf materyaller hariçtir. CITATION.cff ile proje ve kesin revizyona, ayrıca özgün kaynaklara atıf yapın.
+Özgün yazılım: MIT (`LICENSE`). Özgün belge ve raporlar: CC BY 4.0 (`LICENSE-DOCS`). Telifli üçüncü taraf kaynaklar Git dışında tutulur. Deterministik karar-belleği motoru **BECDA** (`https://becda.com`) kamusal HTTP `/v2` sözleşmesi üzerinden kullanılır.
