@@ -1,0 +1,255 @@
+{
+  "arbiter": {
+    "F1_tur_prose": {
+      "abstained": 39,
+      "accuracy": 1.0,
+      "correct": 1,
+      "coverage": 0.025,
+      "errors": 0,
+      "manifest": "vy6-F1-tur-prose-v90-null.manifest.json",
+      "replay_identical": true,
+      "scored": 1,
+      "tenant": "vy6-F1-tur-prose-v90-null",
+      "test_records": 40,
+      "train_records": 40
+    },
+    "F2_hun_dict": {
+      "abstained": 40,
+      "accuracy": null,
+      "correct": 0,
+      "coverage": 0.0,
+      "errors": 0,
+      "manifest": "vy6-F2-hun-dict-v90-null.manifest.json",
+      "replay_identical": true,
+      "scored": 0,
+      "tenant": "vy6-F2-hun-dict-v90-null",
+      "test_records": 40,
+      "train_records": 40
+    },
+    "F2_ita_dict": {
+      "abstained": 39,
+      "accuracy": 1.0,
+      "correct": 1,
+      "coverage": 0.025,
+      "errors": 0,
+      "manifest": "vy6-F2-ita-dict-v90-null.manifest.json",
+      "replay_identical": true,
+      "scored": 1,
+      "tenant": "vy6-F2-ita-dict-v90-null",
+      "test_records": 40,
+      "train_records": 40
+    },
+    "F2_tur_dict": {
+      "abstained": 40,
+      "accuracy": null,
+      "correct": 0,
+      "coverage": 0.0,
+      "errors": 0,
+      "manifest": "vy6-F2-tur-dict-v90-null.manifest.json",
+      "replay_identical": true,
+      "scored": 0,
+      "tenant": "vy6-F2-tur-dict-v90-null",
+      "test_records": 40,
+      "train_records": 40
+    }
+  },
+  "candidates": {
+    "F1_tur_prose": {
+      "desc": "Turkish F1 prose-model",
+      "mean_delta": 0.04363118175,
+      "mean_real": -6.532008353749999,
+      "mean_shuf": -6.5756395355,
+      "n": 40,
+      "positive_lines": 21
+    },
+    "F2_hun_dict": {
+      "desc": "Hungarian F2 dict-model (Uralic control)",
+      "mean_delta": -0.013606819000000001,
+      "mean_real": -6.69817153825,
+      "mean_shuf": -6.684564718,
+      "n": 40,
+      "positive_lines": 17
+    },
+    "F2_ita_dict": {
+      "desc": "Italian F2 dict-model (Romance control)",
+      "mean_delta": -0.006208224999999999,
+      "mean_real": -6.61615913375,
+      "mean_shuf": -6.609950908249999,
+      "n": 40,
+      "positive_lines": 22
+    },
+    "F2_null_ctrl": {
+      "desc": "Shuffled-Voynich null F2 control",
+      "mean_delta": 0.12901989225,
+      "mean_real": -6.133449457,
+      "mean_shuf": -6.2624693495,
+      "n": 40,
+      "positive_lines": 31
+    },
+    "F2_tur_dict": {
+      "desc": "Turkish F2 dict-model (V8.1 top lead)",
+      "mean_delta": 0.040552779,
+      "mean_real": -6.45331932025,
+      "mean_shuf": -6.49387209825,
+      "n": 40,
+      "positive_lines": 26
+    }
+  },
+  "engine": "null",
+  "excluded_zl3b": {
+    "closed_loci": 1126,
+    "closed_pages": 50,
+    "comments": 2898,
+    "outside_loci": 1,
+    "outside_pages": 1
+  },
+  "holdout_access": [],
+  "holdout_groups_locked": 11,
+  "n_sanity_lines": 30,
+  "n_validation_lines": 40,
+  "primary_tests": [
+    {
+      "bh_q": 0.7743225677432257,
+      "bonferroni_p": 0.7743225677432257,
+      "candidate": "F2_tur_dict",
+      "contrast": "order",
+      "k": 967,
+      "mean": 0.040552779,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.09679032096790322,
+      "passes_test": false,
+      "sd": 0.18727619869819856
+    },
+    {
+      "bh_q": 0.9999000099990001,
+      "bonferroni_p": 1.0,
+      "candidate": "F2_tur_dict",
+      "contrast": "vs_null",
+      "k": 9867,
+      "mean": -0.08846711324999999,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.9867013298670133,
+      "passes_test": false,
+      "sd": 0.24402442893737908
+    },
+    {
+      "bh_q": 0.7983201679832017,
+      "bonferroni_p": 1.0,
+      "candidate": "F1_tur_prose",
+      "contrast": "order",
+      "k": 1995,
+      "mean": 0.04363118175,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.19958004199580043,
+      "passes_test": false,
+      "sd": 0.314581430879817
+    },
+    {
+      "bh_q": 0.9999000099990001,
+      "bonferroni_p": 1.0,
+      "candidate": "F1_tur_prose",
+      "contrast": "vs_null",
+      "k": 9314,
+      "mean": -0.0853887105,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.9314068593140686,
+      "passes_test": false,
+      "sd": 0.3510918500132968
+    },
+    {
+      "bh_q": 0.9999000099990001,
+      "bonferroni_p": 1.0,
+      "candidate": "F2_ita_dict",
+      "contrast": "order",
+      "k": 5784,
+      "mean": -0.006208224999999999,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.5784421557844216,
+      "passes_test": false,
+      "sd": 0.1942515476971957
+    },
+    {
+      "bh_q": 0.9999000099990001,
+      "bonferroni_p": 1.0,
+      "candidate": "F2_ita_dict",
+      "contrast": "vs_null",
+      "k": 9997,
+      "mean": -0.13522811725,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.9997000299970003,
+      "passes_test": false,
+      "sd": 0.21188708942588233
+    },
+    {
+      "bh_q": 0.9999000099990001,
+      "bonferroni_p": 1.0,
+      "candidate": "F2_hun_dict",
+      "contrast": "order",
+      "k": 6815,
+      "mean": -0.013606819000000001,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.6815318468153184,
+      "passes_test": false,
+      "sd": 0.18170461437980764
+    },
+    {
+      "bh_q": 0.9999000099990001,
+      "bonferroni_p": 1.0,
+      "candidate": "F2_hun_dict",
+      "contrast": "vs_null",
+      "k": 9999,
+      "mean": -0.14262671124999998,
+      "n": 40,
+      "n_flips": 10000,
+      "p": 0.9999000099990001,
+      "passes_test": false,
+      "sd": 0.22532014484241253
+    }
+  ],
+  "protocol_sha256": "1b68ff722548be0d0ed45c04c2332e911cd5f20638d628be223e6809039a2003",
+  "sanity": {
+    "it": {
+      "mean_delta": 0.043564607,
+      "mean_real": -7.887787564999999,
+      "mean_shuf": -7.9313521730000005,
+      "n": 10,
+      "p": 0.2870712928707129,
+      "passed_sanity": true,
+      "positive_lines": 5,
+      "sd_delta": 0.20984023810962768
+    },
+    "la": {
+      "mean_delta": 0.200416243,
+      "mean_real": -8.188008346,
+      "mean_shuf": -8.388424592,
+      "n": 10,
+      "p": 0.12088791120887911,
+      "passed_sanity": true,
+      "positive_lines": 7,
+      "sd_delta": 0.4772560002198128
+    },
+    "tr": {
+      "mean_delta": 0.195648483,
+      "mean_real": -7.493832497,
+      "mean_shuf": -7.689480978000001,
+      "n": 10,
+      "p": 0.0993900609939006,
+      "passed_sanity": true,
+      "positive_lines": 7,
+      "sd_delta": 0.4265301928859404
+    }
+  },
+  "schema": "voynich-exp09-llada-syntax/1",
+  "scores_sha256": "a961d7ee0580bdbcaeadb1dc0dd19317536ba24a1e0d4e4e6334079055b1d62d",
+  "seed": 20261219,
+  "v81_freeze_sha256": "473e34c0362d00c83699207f1325c983ef3029cc22e27817b467dde792c6be8e",
+  "verdict": "H0_RETAINED",
+  "winners": []
+}
