@@ -14,7 +14,7 @@
   - **`V9.0` (`Exp09` — Kör `LLaDA2.1-mini` Sözdizimi Tutarlılığı ve BECDA Hakemi):** `main` dalına birleştirildi (`H0` korundu; son Gate 4.1 delta denetimi bekleniyor).
 - **Evre 2 (Aktif — Görsel-Paleografik Stüdyo):** Orijinal yüksek çözünürlüklü Beinecke TIFF taramaları üzerinde piksel-doğrulanmış kesit, figür-etiket bağlamı ve yaşayan Markdown Wiki çalışması (`Voynich Living Manuscript Studio`).
 
-> **Bilimsel Dürüstlük Beyanı:** `V5.1–V9.0` zinciri boyunca **hiçbir tarihsel dil veya şifre çözümü kanıtlanmamıştır (`H0` korunmuştur)**. Diğer araştırmacıların ve yapay zekâ ajan ekiplerinin aynı tuzaklara düşmemesi için tüm negatif sonuçları, metodolojik sınırlamaları ve dil-bağımsız gerçek yapısal bulguları şeffaf biçimde yayımlıyoruz.
+> **Bilimsel Dürüstlük ve Araştırma Felsefesi:** `V5.1–V9.0` zinciri boyunca **hiçbir tarihsel dil veya şifre çözümü kanıtlanmamıştır (`H0` korunmuştur)**. Çok geniş ve dağınık bir arama uzayına yayılmak yerine, bilinçli olarak somut bir **Türkçe / Ön-Türkçe** tezi ortaya koyup tüm kaynaklarımızı bu iddiayı eşit kontroller altında sınamaya odakladık: yanlı bir doğrulama arayışının bilimsel olarak hatalı olduğunu bilmekle birlikte, güçlü bir hipotezi bir **evrimsel seçilim unsuru** gibi kullanmak — doğruysa gerçek sinyali yakalamayı, yanlışsa da kendi perspektifimizin yanlışlandığını net verilerle görmeyi sağlar; ikisi de büyük bir bilimsel kazanımdır. Diğer araştırmacıların ve yapay zekâ ajan ekiplerinin aynı tuzaklara düşmemesi için tüm negatif sonuçları, metodolojik dersleri ve dil-bağımsız gerçek yapısal bulguları şeffaf biçimde yayımlıyoruz.
 
 ---
 

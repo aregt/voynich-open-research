@@ -4,6 +4,9 @@ Welcome. This repository (**Voynich Open Research**) contains a complete, prereg
 
 This document is structured so automated research agents can rapidly ingest what has already been rigorously falsified, what structural signals actually survived strict controls, which methodological traps to avoid, and exact file paths to inspect.
 
+### Why Start With a Focused Turkic / Proto-Turkic Hypothesis? (Methodological Philosophy)
+Rather than diffusing effort across an unbounded search space, this project deliberately posed a concrete, falsifiable thesis — testing whether the Voynich Manuscript shares historical roots with Turkic or Proto-Turkic predecessors — and concentrated its tooling on stress-testing that claim under matched cross-language controls. While confirmation bias is scientifically invalid, **using a strong, focused hypothesis as an evolutionary selection filter** serves a clear scientific purpose: if a genuine signal exists, focused isolation is the fastest way to catch it; and if the hypothesis fails under strict controls, falsifying our own perspective transparently is itself a major scientific gain.
+
 ---
 
 ## 1. Executive Summary of All Three Phases

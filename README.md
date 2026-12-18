@@ -14,7 +14,7 @@
   - **`V9.0` (`Exp09` — Blind `LLaDA2.1-mini` Syntax Coherence & BECDA Arbiter):** Merged to `main` (`H0` retained; final Gate 4.1 delta audit pending).
 - **Phase 2 (Active — Visual-Paleographic Workbench):** High-resolution Beinecke TIFF study (`Voynich Living Manuscript Studio`, maintained separately) mapping pixel-exact word occurrences, figure–label contexts, and living Markdown research wikis.
 
-> **Scientific Honesty Statement:** Across `V5.1–V9.0`, **no historical language or decipherment has been established (`H0` retained)**. We publish all negative results, methodological traps, and genuine language-neutral structural discoveries transparently so other researchers and AI agent teams do not repeat dead ends.
+> **Scientific Honesty & Research Philosophy:** Across `V5.1–V9.0`, **no historical language or decipherment has been established (`H0` retained)**. Rather than searching blindly across an unbounded space, we intentionally anchored our work on a concrete Turkic / Proto-Turkic thesis as an evolutionary selection filter — recognizing that biased confirmation is scientifically invalid, yet concentrating resources on a single falsifiable claim ensures that if a real signal exists we catch it, and if not, transparently disproving our own perspective is itself a meaningful scientific gain. We publish all negative results, methodological traps, and genuine language-neutral structural discoveries so other researchers and AI agent teams do not repeat dead ends.
 
 ---
 
