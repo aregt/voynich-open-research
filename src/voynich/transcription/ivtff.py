@@ -35,10 +35,13 @@ class Locus:
         return f"<{self.label}>{self.body}{self.ending}".encode("ascii")
 
 
-def permitted_lines(raw, guard, counts):
+def permitted_lines(raw, guard, counts, allowed_splits=("Development", "Validation")):
     """Keep locator and original number. Comments are never decoded."""
     if guard.override is not None:
         raise HoldoutAccessError("No override")
+    allowed = set(allowed_splits)
+    if not allowed or not allowed <= {"Development", "Validation"}:
+        raise HoldoutAccessError("Invalid allowed_splits")
     current = None
     for n, line in enumerate(raw.splitlines(keepends=True), 1):
         if line.startswith(b"#"):
@@ -63,13 +66,16 @@ def permitted_lines(raw, guard, counts):
         guard.check([page])
         if guard.status[page] not in ("Development", "Validation"):
             raise HoldoutAccessError("Unexpected split")
+        if guard.status[page] not in allowed:
+            counts["deferred_loci" if m[2] else "deferred_pages"] += 1
+            continue
         yield n, page, m, line
 
 
-def parse(raw, guard):
+def parse(raw, guard, allowed_splits=("Development", "Validation")):
     digest = hashlib.sha256(raw).hexdigest()
     pages, records, counts = {}, [], Counter()
-    for n, page, m, line in permitted_lines(raw, guard, counts):
+    for n, page, m, line in permitted_lines(raw, guard, counts, allowed_splits=allowed_splits):
         if m[2] is None:
             if page in pages:
                 raise ValueError("Duplicate page")
