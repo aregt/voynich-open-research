@@ -341,8 +341,11 @@ def _build_metrics_rows(results_by_track):
                 "secondary_name": "macro_f1_present",
                 "secondary_value": m["macro_f1_present"],
                 "p_value": v["perm_page"]["p_f1"] if v["perm_page"] else None,
-                "p_adjusted": v["perm_page"]["p_acc"] if v["perm_page"] else None,
-                "notes": f"groups={v['n_groups']};active_f1={round(m['macro_f1_active'], 6)}",
+                "p_adjusted": None,
+                "notes": (
+                    f"groups={v['n_groups']};active_f1={round(m['macro_f1_active'], 6)}"
+                    + (f";p_acc={round(v['perm_page']['p_acc'], 6)}" if v["perm_page"] else "")
+                ),
             })
             d = res["test1_classification"]["development_logo"][mode]["4class_supported_12_groups"]
             rows.append({
@@ -417,8 +420,8 @@ def _build_metrics_rows(results_by_track):
                     "secondary_name": "delta_mh_edy10_A_minus_B",
                     "secondary_value": wh["delta_mh"]["edy10_A_minus_B"],
                     "p_value": wh["page_perm_p"]["edy_vs_eey"],
-                    "p_adjusted": wh["page_perm_p"]["edy10_A_minus_B"],
-                    "notes": f"jsd10={round(wh['jsd_10_bits'], 6)}",
+                    "p_adjusted": None,
+                    "notes": f"jsd10={round(wh['jsd_10_bits'], 6)};p_edy10={round(wh['page_perm_p']['edy10_A_minus_B'], 6)}",
                 })
             for fg in res["test2_stem_shift"]["folio_group_table"]:
                 rows.append({

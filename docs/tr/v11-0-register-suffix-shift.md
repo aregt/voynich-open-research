@@ -1,6 +1,7 @@
 # V11.0 / Exp12 — Currier B İçi Bölümler Arası Kök–Sonek Kayması ve Validation Genelleme Testi
 
 - **Ön-kayıt:** [H11.0-register-suffix-shift.md](../../hypotheses/H11.0-register-suffix-shift.md) (`aec48c6` commit'inde mühürlendi, LF SHA-256 `b9433156665dd358422ce88ef36f45c379cd8191f0574a37d17c01f5ed5bee65`, değiştirilmedi)
+- **Sonuç sonrası düzeltme eki (post-hoc):** [H11.0-amendment-p1.md](../../hypotheses/H11.0-amendment-p1.md) — **Uyarı:** Bu protokolde olumlu kararlar (`PASS_TEST1`, `PASS_TEST2_CLEAN`, `H11_CONFIRMED_PURE_REGISTER_SHIFT`, `H11_PARTIAL_SECTION_GENERALIZES_HAND_CONFOUNDED`) kilitli Validation kümesinde **erişilemezdir** (`C(8,4) = 70` -> tam `p_min = 0,014286 > 0,01`, `1.000` permütasyonda `8/8` için `p = 18/1001 = 0,017982`; Validation bölümleri arasında veya `Biyolojik-B` ile `Tarif-B` arasında ortak Davis kâtibi yoktur). Dolayısıyla deneyin doğrulayıcı gücü **sınırlı/keşifseldir**; orijinal ön-kayıtlı `H0_RETAINED` sonucu değiştirilmeden korunmuştur.
 - **Sabit tohum ve permütasyon:** `20261222` (`1.000` permütasyon)
 - **Karar Sorusu 1 (Test 1 — `Dev -> Val` 4-bölüm sınıflandırması):** **`REJECT_TEST1`** (`combined_nb` Validation doğruluğu `%25,0` [`2/8` sayfa], `macro_f1_present = 0,3667`, `p_acc = 0,5065`, `p_f1 = 0,4436`; karşılaştırma için Development grup-dışarıda `LOGO` doğruluğu `%89,13` [`41/46`], `Macro-F1 = 0,9106`)
 - **Karar Sorusu 2 (Test 2 — Aynı gövdede `-edy <-> -eey` kayması ve el/kâtip kontrolü):** **`PARTIAL_HAND_CONFOUNDED`** (örneklem-dışı aynı gövde kayması hem `Dev Biyolojik-B vs. Val Tarif-B` [`Delta_MH = +0,1521`, `p = 0,0050`, `p_bonf4 = 0,0200`, `7/8` gövde pozitif, `3` gövde `BH q <= 0,05`, tam grup sırası `1/5`] hem de saf Validation içi `Val Bitkisel-B vs. Val Tarif-B` [`Delta_MH = +0,1166`, `p = 0,0340`, `7/8` gövde pozitif] karşılaştırmalarında doğrulandı; ancak `Biyolojik-B` [`$H=2`, Quire 13] ile `Tarif-B` [`$H=3`, Quire 20] arasında ortak Davis kâtibi/eli `0`'dır)
@@ -11,8 +12,8 @@
 ## 1. Kilitli Veri Ayrımı Altında Currier B Kapsamı (`ZL3b`)
 
 Yalnızca `Currier B` sayfaları (`$L=B`, `?` ve `@` içermeyen `uzunluk >= 3` temiz tokenler):
-- **Development (`53` Currier B sayfası, `13` fiziksel grup, `14.747` `P_only` token; `64` Currier `A` ve `13` Currier `U` sayfası dışlandı):** `Bitkisel-B` (`15` sayfa, `4` grup, `1.651` `P` token, El `2` ve `5`), `Biyolojik-B` (`16` sayfa, `4` grup, `4.773` `P` token, El `2`), `Astronomik–Kozmolojik-B` (`7` sayfa, `1` grup `85-86-rose`, `1.498` `P` token, El `2` ve `4`), `Farmasötik/Tarif-B` (`15` sayfa, `4` grup, `6.826` `P` token, El `3`).
-- **Validation (toplam `8` Currier B sayfası — `4` Bitkisel-B, `4` Tarif-B, `0` Biyolojik-B, `0` Astronomik-B; `2` fiziksel grup, `1.811` `P_only` token):** `Bitkisel-B` (`26-31` grubu, Quire 4, El `2`, `4` sayfa, `347` `P` token) ve `Farmasötik/Tarif-B` (`105-114` grubu, Quire 20, El `3`, `4` sayfa, `1.464` `P` token). Kilitli `split_locked.csv` ve `ZL3b` `$L=` etiketleri altında `Biyolojik` bölümünde `0` Validation grubu vardır; `71-72` Astronomik grubu (`10` sayfa, `226` lokus) Currier `U`, `88-89` Farmasötik ile diğer `6` Bitkisel Validation grubu (`28` sayfa, `493` lokus) ise Currier `A` olduğundan Validation Currier B kümesinde **`0` Biyolojik-B ve `0` Astronomik-B sayfası** yer alır.
+- **Development (`53` Currier B sayfası, `13` fiziksel grup, `14.748` `P_only` token; `64` Currier `A` ve `13` Currier `U` sayfası dışlandı):** `Bitkisel-B` (`15` sayfa, `4` grup, `1.651` `P` token, El `2` ve `5`), `Biyolojik-B` (`16` sayfa, `4` grup, `4.773` `P` token, El `2`), `Astronomik–Kozmolojik-B` (`7` sayfa, `1` grup `85-86-rose`, `1.498` `P` token, El `2` ve `4`), `Farmasötik/Tarif-B` (`15` sayfa, `4` grup, `6.826` `P` token, El `3`).
+- **Validation (toplam `8` Currier B sayfası — `4` Bitkisel-B, `4` Tarif-B, `0` Biyolojik-B, `0` Astronomik-B; `2` fiziksel grup, `1.811` `P_only` token):** `Bitkisel-B` (`26-31` grubu, Quire 4, El `2`, `4` sayfa, `347` `P` token) ve `Farmasötik/Tarif-B` (`105-114` grubu, Quire 20, El `3`, `4` sayfa, `1.464` `P` token). Kilitli `split_locked.csv` ve `ZL3b` `$L=` etiketleri altında `Biyolojik` bölümünde `0` Validation grubu vardır; `71-72` Astronomik grubu (`8` sayfa, `219` lokus; tüm `U` toplamı `10` sayfa, `226` lokus) Currier `U`, `88-89` Farmasötik ile diğer `6` Bitkisel Validation grubu (`24` sayfa; tüm `A` toplamı `28` sayfa, `493` lokus) ise Currier `A` olduğundan Validation Currier B kümesinde **`0` Biyolojik-B ve `0` Astronomik-B sayfası** yer alır.
 
 ## 2. Test 1 — Saf Konu / Bölüm Genellemesi (`Dev -> Val`)
 
@@ -50,6 +51,8 @@ Yalnızca `Currier B` sayfaları (`$L=B`, `?` ve `@` içermeyen `uzunluk >= 3` t
 - `lk-`: `12/14` (`0,8571`) vs. `4/7` (`0,5714`) -> `+0,2857` (`p = 0,2318`, `q_BH = 0,2649`)
 - `qok-`: `296/365` (`0,8110`) vs. `24/29` (`0,8276`) -> `-0,0166` (`p = 0,5844`, `q_BH = 0,5844`)
 
+İkincil `P_plus_L` duyarlılık izi, Test 2'de `Val_Herbal_vs_Val_Pharma` eşiğini geçemediğinden **`REJECT_TEST2`** verir (`Delta_MH = +0,1166`, `p = 0,0579`).
+
 ### 3.2 Fiziksel Folyo Grubu ve Davis Eli (`$H`) Tablosu (`P_only`)
 
 | Ayrım | Quire | Grup | Bölüm | El (`$H`) | Sayfa | `P` Token | `-edy` (‰) | `-eey` (‰) | `-dy` (‰) | `-ky` (‰) | `-edy / (-edy + -eey)` |
@@ -70,7 +73,7 @@ Yalnızca `Currier B` sayfaları (`$L=B`, `?` ve `@` içermeyen `uzunluk >= 3` t
 | **Val** | **`4`** | **`26-31`** | **`Herbal`** | **`2`** | **`4`** | **`347`** | **`239,19`** | **`57,64`** | **`74,93`** | **`20,17`** | **`0,8058`** |
 | **Val** | **`20`** | **`105-114`** | **`Pharma-Recipes`** | **`3`** | **`4`** | **`1.464`** | **`141,39`** | **`60,11`** | **`81,97`** | **`7,51`** | **`0,7017`** |
 
-**Kâtip / El Yorumu:** Tüm El-2 (`$H=2`) Bitkisel ve Biyolojik grupları (`0,773–0,914`; Val `26-31` dahil `0,806`) ile El-5 Bitkisel grubu (`0,859`), El-3 (`$H=3`, Quire 20) Tarif gruplarının tamamının (`0,586–0,702`; Val `105-114` dahil `0,702`) üzerindedir. Buna karşılık aynı kâtip (`$H=2`) içinde `Biyolojik-B` ile `Bitkisel-B` karşılaştırıldığında **`-edy <-> -eey` oranı hiç değişmemektedir** (`Delta_MH = -0,0073`); aynı kâtip içindeki gerçek fark `-edy` (`314,1‰` vs `107,8‰`) ile `-dy/-ky` (`65,4‰` vs `165,1‰`, `p = 0,0010`) arasında ve `$H=2` `Astronomik-B`'ye karşı (`+0,2050`, `p = 0,0010`) oluşmaktadır. Dolayısıyla `Biyolojik-B <-> Tarif-B` arasındaki `-edy <-> -eey` kayması örneklem dışında istatistiksel olarak gerçek olmakla birlikte **El 2 (Quire 13) ile El 3 (Quire 20) kâtip/yazım sınırından bağımsız bir saf dilbilgisel kip olarak ayrılamamaktadır**.
+**Kâtip / El Yorumu:** Tüm El-2 (`$H=2`) Bitkisel ve Biyolojik grupları (`0,773–0,914`; Val `26-31` dahil `0,806`) ile El-5 Bitkisel grubu (`0,859`), El-3 (`$H=3`, Quire 20) Tarif gruplarının tamamının (`0,586–0,702`; Val `105-114` dahil `0,702`) üzerindedir. Buna karşılık aynı kâtip (`$H=2`) içinde `Biyolojik-B` ile `Bitkisel-B` karşılaştırıldığında `-edy <-> -eey` için **istatistiksel olarak anlamlı fark tespit edilmedi (`p = 0,5375`)** (`Delta_MH = -0,0073`); aynı kâtip içindeki gerçek fark `-edy` (`314,1‰` vs `107,8‰`) ile `-dy/-ky` (`65,4‰` vs `165,1‰`, `p = 0,0010`) arasında ve `$H=2` `Astronomik-B`'ye karşı (`+0,2050`, `p = 0,0010`) oluşmaktadır. Dolayısıyla `Biyolojik-B <-> Tarif-B` arasındaki `-edy <-> -eey` kayması örneklem dışında istatistiksel olarak gerçek olmakla birlikte **El 2 (Quire 13) ile El 3 (Quire 20) kâtip/yazım sınırından bağımsız bir saf dilbilgisel kip olarak ayrılamamaktadır**.
 
 ## 4. Test 3 — Doğal Dil Ardışık Blok Sonek Kayması Referansı
 
@@ -84,10 +87,13 @@ Yalnızca `Currier B` sayfaları (`$L=B`, `?` ve `@` içermeyen `uzunluk >= 3` t
 | Voynich Currier B bölüm-içi | Fiziksel grup çiftleri ortalaması | `0,0456` | `0,3796` | aynı bölüm içi forma sürüklenmesi |
 | **Voynich `Val Bitkisel-B <-> Val Tarif-B`** | **Görülmemiş Validation (`1.811` token)** | **`0,0730`** | **`0,4689`** | **GREEN `1.000w` ortalamasının `2,97x` katı** |
 | **Voynich `Dev Biyolojik-B <-> Val Tarif-B`** | **Ayrım-arası (`6.237` token)** | **`0,0833`** | **`0,6168`** | **GREEN `1.000w` ortalamasının `3,38x` katı** |
+| Voynich `Dev Biyolojik-B <-> Dev Tarif-B` | Yalnızca Development (`11.599` token) | `0,041215` | `0,4318` | `< 0,0456` taban (`development_exceeds_floor = false`) |
 | Voynich `Dev El-2 Bitkisel-B <-> El-2 Biyolojik-B` | Aynı kâtip (`$H=2`, `5.960` token) | `0,1201` | `0,7605` | GREEN `1.000w` ortalamasının `4,88x` katı |
+
+> **Not:** Test 3 kıyas etiketi (`EXCEEDS_MONO_REGISTER_DRIFT`) yalnızca örneklem-dışı (out-of-sample) çiftlerle (`Val Bitkisel-B <-> Val Tarif-B` ve `Dev Biyolojik-B <-> Val Tarif-B`) belirlenmektedir; örneklem-içi `Dev Biyolojik-B <-> Dev Tarif-B` çifti (`0,041215`) `0,0456` bölüm-içi tabanının altındadır (`development_exceeds_floor = false`).
 
 ## 5. Yeniden Üretim ve Çıktılar
 
-- `results/v11_0_register_shift/summary.json` (SHA-256 `8717892c31a98cecda0140ef59b691d5bacab59d1a0692882ce2096d177512fe`)
-- `results/v11_0_register_shift/metrics.csv` (`68` satır, SHA-256 `c6c8175ee2734bb71e9e149ca25a48c47de0643528563d3cf5bcc76bcd7c8f10`)
+- `results/v11_0_register_shift/summary.json` (SHA-256 `6783ee4e92770d52403840187f5ef30cbfcb3193f4617a317dfa35f33c39a9a7`)
+- `results/v11_0_register_shift/metrics.csv` (`68` satır, SHA-256 `7bf6f0033a803f68886b3ff2b9b1ddf4ffe1fee9ff9d2fd76f558ce819978aa6`)
 - `PYTHONHASHSEED=11` ve `PYTHONHASHSEED=99` koşularında bayt düzeyinde birebir özdeştir.

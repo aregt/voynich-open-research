@@ -1,6 +1,7 @@
 # V11.0 / Exp12 — Within-Currier-B Cross-Section Stem-Suffix Register Shift & Validation Generalization
 
 - **Preregistration:** [H11.0-register-suffix-shift.md](../../hypotheses/H11.0-register-suffix-shift.md) (sealed at commit `aec48c6`, LF SHA-256 `b9433156665dd358422ce88ef36f45c379cd8191f0574a37d17c01f5ed5bee65`, untouched)
+- **Post-hoc amendment:** [H11.0-amendment-p1.md](../../hypotheses/H11.0-amendment-p1.md) — **Notice:** Positive decisions (`PASS_TEST1`, `PASS_TEST2_CLEAN`, `H11_CONFIRMED_PURE_REGISTER_SHIFT`, `H11_PARTIAL_SECTION_GENERALIZES_HAND_CONFOUNDED`) are **unreachable** under this protocol on the locked Validation set (`C(8,4) = 70` -> exact `p_min = 0.014286 > 0.01`, `1,000`-perm `8/8` `p = 18/1001 = 0.017982`; no shared Davis hand across Validation sections or between `Biological-B` and `Pharma-Recipes-B`). Confirmatory power is therefore **limited/exploratory**, while the original preregistered `H0_RETAINED` outcome is preserved unchanged.
 - **Fixed seed & permutations:** `20261222` (`1,000` permutations)
 - **Decision Question 1 (Test 1 — `Dev -> Val` 4-section classification):** **`REJECT_TEST1`** (`combined_nb` Validation accuracy `25.0%` [`2/8` pages], `macro_f1_present = 0.3667`, `p_acc = 0.5065`, `p_f1 = 0.4436`, vs. Development Leave-One-Group-Out `89.13%` [`41/46`], `Macro-F1 = 0.9106`)
 - **Decision Question 2 (Test 2 — Same-stem `-edy <-> -eey` shift & hand control):** **`PARTIAL_HAND_CONFOUNDED`** (out-of-sample same-stem shift passes both `Dev Bio-B vs. Val Pharma-B` [`Delta_MH = +0.1521`, `p = 0.0050`, `p_bonf4 = 0.0200`, `7/8` stems positive, `3` stems `BH q <= 0.05`, exact group rank `1/5`] and pure within-Validation `Val Herbal-B vs. Val Pharma-B` [`Delta_MH = +0.1166`, `p = 0.0340`, `7/8` stems positive], but `Biological-B` [`$H=2`, Quire 13] and `Pharma-Recipes-B` [`$H=3`, Quire 20] share `0` overlapping Davis hands)
@@ -11,8 +12,8 @@
 ## 1. Corpus Scope Under Locked Split (`ZL3b` Currier B)
 
 Filtering strictly to `Currier B` pages (`$L=B`, clean projected tokens without `?` or `@`, `len >= 3`):
-- **Development (`53` Currier B pages, `13` physical groups, `14,747` `P_only` tokens; `64` Currier `A` and `13` Currier `U` pages excluded):** `Herbal-B` (`15` pages, `4` groups, `1,651` `P` tokens, Hands `2` & `5`), `Biological-B` (`16` pages, `4` groups, `4,773` `P` tokens, Hand `2`), `Astro-Cosmo-Zodiac-B` (`7` pages, `1` group `85-86-rose`, `1,498` `P` tokens, Hands `2` & `4`), `Pharma-Recipes-B` (`15` pages, `4` groups, `6,826` `P` tokens, Hand `3`).
-- **Validation (`8` Currier B pages total — `4` Herbal-B, `4` Pharma-Recipes-B, `0` Biological-B, `0` Astro-Cosmo-Zodiac-B; `2` physical groups, `1,811` `P_only` tokens):** `Herbal-B` (`4` pages in group `26-31`, Quire 4, Hand `2`, `347` `P` tokens) and `Pharma-Recipes-B` (`4` pages in group `105-114`, Quire 20, Hand `3`, `1,464` `P` tokens). Under `split_locked.csv` and `ZL3b` `$L=` tags, `Biological` has `0` Validation groups, `Astronomical` (`71-72`, `10` pages, `226` loci) is Currier `U`, and `Pharmaceutical` (`88-89`) plus `6` other `Herbal` Validation groups (`28` pages, `493` loci) are Currier `A` — leaving `0` Biological-B and `0` Astro-Cosmo-B pages in Validation Currier B.
+- **Development (`53` Currier B pages, `13` physical groups, `14,748` `P_only` tokens; `64` Currier `A` and `13` Currier `U` pages excluded):** `Herbal-B` (`15` pages, `4` groups, `1,651` `P` tokens, Hands `2` & `5`), `Biological-B` (`16` pages, `4` groups, `4,773` `P` tokens, Hand `2`), `Astro-Cosmo-Zodiac-B` (`7` pages, `1` group `85-86-rose`, `1,498` `P` tokens, Hands `2` & `4`), `Pharma-Recipes-B` (`15` pages, `4` groups, `6,826` `P` tokens, Hand `3`).
+- **Validation (`8` Currier B pages total — `4` Herbal-B, `4` Pharma-Recipes-B, `0` Biological-B, `0` Astro-Cosmo-Zodiac-B; `2` physical groups, `1,811` `P_only` tokens):** `Herbal-B` (`4` pages in group `26-31`, Quire 4, Hand `2`, `347` `P` tokens) and `Pharma-Recipes-B` (`4` pages in group `105-114`, Quire 20, Hand `3`, `1,464` `P` tokens). Under `split_locked.csv` and `ZL3b` `$L=` tags, `Biological` has `0` Validation groups; `Astronomical` (`71-72`, `8` pages, `219` loci; all Currier `U` excluded: `10` pages, `226` loci) is Currier `U`, and `Pharmaceutical` (`88-89`) plus the other `6` `Herbal` Validation groups (`24` pages; all Currier `A` excluded: `28` pages, `493` loci) are Currier `A` — leaving `0` Biological-B and `0` Astro-Cosmo-B pages in Validation Currier B.
 
 ## 2. Test 1 — Out-of-Sample Currier B Section Classification (`Dev -> Val`)
 
@@ -50,6 +51,8 @@ Per-stem `-edy / (-edy + -eey)` shift on **`Frozen Dev Biological-B` vs. `Unseen
 - `lk-`: `12/14` (`0.8571`) vs. `4/7` (`0.5714`) -> `+0.2857` (`p = 0.2318`, `q_BH = 0.2649`)
 - `qok-`: `296/365` (`0.8110`) vs. `24/29` (`0.8276`) -> `-0.0166` (`p = 0.5844`, `q_BH = 0.5844`)
 
+Secondary sensitivity track (`P_plus_L`) yields **`REJECT_TEST2`** because within-Validation `Val_Herbal_vs_Val_Pharma` fails the `p <= 0.05` threshold (`Delta_MH = +0.1166`, `p = 0.0579`).
+
 ### 3.2 Physical Folio-Group & Davis Hand (`$H`) Table (`P_only`)
 
 | Split | Quire | Group | Section | Hand (`$H`) | Pages | `P` Tokens | `-edy` (‰) | `-eey` (‰) | `-dy` (‰) | `-ky` (‰) | `-edy / (-edy + -eey)` |
@@ -70,7 +73,7 @@ Per-stem `-edy / (-edy + -eey)` shift on **`Frozen Dev Biological-B` vs. `Unseen
 | **Val** | **`4`** | **`26-31`** | **`Herbal`** | **`2`** | **`4`** | **`347`** | **`239.19`** | **`57.64`** | **`74.93`** | **`20.17`** | **`0.8058`** |
 | **Val** | **`20`** | **`105-114`** | **`Pharma-Recipes`** | **`3`** | **`4`** | **`1,464`** | **`141.39`** | **`60.11`** | **`81.97`** | **`7.51`** | **`0.7017`** |
 
-**Scribe/Hand Interpretation:** Every Hand-2 (`$H=2`) Herbal and Biological group (`0.773–0.914`, including Val `26-31` at `0.806`) and Hand-5 Herbal (`0.859`) sits above every Hand-3 (`$H=3`, Quire 20) Pharma-Recipes group (`0.586–0.702`, including Val `105-114` at `0.702`). Meanwhile, holding `$H=2` constant between `Biological-B` and `Herbal-B` yields **zero `-edy <-> -eey` shift** (`Delta_MH = -0.0073`), although `$H=2` **does** shift strongly between `-edy` (`314.1‰` vs `107.8‰`) and `-dy/-ky` (`65.4‰` vs `165.1‰`, `p = 0.0010`) and against `$H=2` `Astro-Cosmo-B` (`+0.2050`, `p = 0.0010`). Thus the `Bio-B <-> Pharma-B` `-edy <-> -eey` shift is real out-of-sample, but **cannot be disentangled from the Hand 2 (Quire 13) vs. Hand 3 (Quire 20) scribal/orthographic split**.
+**Scribe/Hand Interpretation:** Every Hand-2 (`$H=2`) Herbal and Biological group (`0.773–0.914`, including Val `26-31` at `0.806`) and Hand-5 Herbal (`0.859`) sits above every Hand-3 (`$H=3`, Quire 20) Pharma-Recipes group (`0.586–0.702`, including Val `105-114` at `0.702`). Meanwhile, holding `$H=2` constant between `Biological-B` and `Herbal-B`, **no statistically significant difference was detected (`p = 0.5375`)** for `-edy <-> -eey` (`Delta_MH = -0.0073`), although `$H=2` **does** shift strongly between `-edy` (`314.1‰` vs `107.8‰`) and `-dy/-ky` (`65.4‰` vs `165.1‰`, `p = 0.0010`) and against `$H=2` `Astro-Cosmo-B` (`+0.2050`, `p = 0.0010`). Thus the `Bio-B <-> Pharma-B` `-edy <-> -eey` shift is real out-of-sample, but **cannot be disentangled from the Hand 2 (Quire 13) vs. Hand 3 (Quire 20) scribal/orthographic split**.
 
 ## 4. Test 3 — Natural-Language Consecutive-Block Suffix Drift Benchmark
 
@@ -84,10 +87,13 @@ Per-stem `-edy / (-edy + -eey)` shift on **`Frozen Dev Biological-B` vs. `Unseen
 | Voynich Currier B within-section | Mean across physical-group pairs | `0.0456` | `0.3796` | same-section bifolio drift |
 | **Voynich `Val Herbal-B <-> Val Pharma-B`** | **Unseen Validation (`1,811` tokens)** | **`0.0730`** | **`0.4689`** | **`2.97x` GREEN `1,000w` mean** |
 | **Voynich `Dev Bio-B <-> Val Pharma-B`** | **Cross-split (`6,237` tokens)** | **`0.0833`** | **`0.6168`** | **`3.38x` GREEN `1,000w` mean** |
+| Voynich `Dev Bio-B <-> Dev Pharma-B` | Development only (`11,599` tokens) | `0.041215` | `0.4318` | `< 0.0456` floor (`development_exceeds_floor = false`) |
 | Voynich `Dev Hand2 Herbal-B <-> Hand2 Bio-B` | Same scribe (`$H=2`, `5,960` tokens) | `0.1201` | `0.7605` | `4.88x` GREEN `1,000w` mean |
+
+> **Note:** The Test 3 benchmark label (`EXCEEDS_MONO_REGISTER_DRIFT`) is determined solely by the out-of-sample pairs (`Val Herbal-B <-> Val Pharma-B` and `Dev Bio-B <-> Val Pharma-B`); the in-sample `Dev Bio-B <-> Dev Pharma-B` pair (`0.041215`) falls below the `0.0456` within-section floor (`development_exceeds_floor = false`).
 
 ## 5. Reproduction & Outputs
 
-- `results/v11_0_register_shift/summary.json` (SHA-256 `8717892c31a98cecda0140ef59b691d5bacab59d1a0692882ce2096d177512fe`)
-- `results/v11_0_register_shift/metrics.csv` (`68` rows, SHA-256 `c6c8175ee2734bb71e9e149ca25a48c47de0643528563d3cf5bcc76bcd7c8f10`)
+- `results/v11_0_register_shift/summary.json` (SHA-256 `6783ee4e92770d52403840187f5ef30cbfcb3193f4617a317dfa35f33c39a9a7`)
+- `results/v11_0_register_shift/metrics.csv` (`68` rows, SHA-256 `7bf6f0033a803f68886b3ff2b9b1ddf4ffe1fee9ff9d2fd76f558ce819978aa6`)
 - Byte-identical across `PYTHONHASHSEED=11` and `PYTHONHASHSEED=99`.
