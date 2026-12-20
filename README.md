@@ -32,6 +32,7 @@
 | **V8.0** | 14 historical encoding mechanisms × 4 languages | Closest to Voynich: **M03 Consonant skeleton**, **M12 Siyâkat/Uyghur merge**, **M05 Old Turkic-style split** (`0/56` met all 7/7 bands); live BECDA `24,000/24,000` | [V8.0 Report](docs/en/v8-0-encoding-discovery.md) |
 | **V8.1** | Unsupervised F1/F2 mapping optimization | `H0` retained in prose track; exploratory `ZL3b` 7-language dictionary track showed `F2 Turkish` at `3.494%` token (`2.541%` type) vs `0.054%` null mean (max `0.648%`) | [V8.1 Report](docs/en/v8-1-data-driven-mapping.md) |
 | **V8.2** | 2-stage compound encodings vs Timm–Schinner & Cardan grille (`Exp10`, `v8.2.0` PASS) | Replicated Round 7 `m`/`g` (`+12.44 pp` D) & `n→o/qo` (`25/31` D) on `ZL3b`; neither compound encodings (`<=1/4`), Timm–Schinner (`0/4`), nor Cardan grille (`1/4`) passed >1/4 axes (`H0` retained) | [V8.2 Report](docs/en/v8-2-compound-and-boundary.md) |
+| **V8.3** | Scribal line-end abbreviation & boundary transition (`Exp11`, `v8.3.0` PASS) | Right-margin suspension triggered Axis 1 (`+31..32 pp`) in *both* languages (`S01/S02`) and non-linguistic `S03` (`G02+LineEnd`, `2/4`, `V8.0=1.688`); `0` passed `4/4` (`H0` retained) | [V8.3 Report](docs/en/v8-3-line-end-abbreviation.md) |
 | **V9.0** | Blind `LLaDA2.1-mini` PLL + BECDA arbiter | Natural-language sanity passed `3/3` (`tr/la/it`), but shuffled-Voynich null control (`F2_null_ctrl = +0.1290`, `31/40`) beat all 4 real mappings — proving LLM syntax tests require matched null mappings | [V9.0 Report](docs/en/v9-0-llada-blind-syntax.md) |
 
 ---
