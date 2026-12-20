@@ -34,6 +34,7 @@
 | **V8.2** | 2-aşamalı bileşik kodlamalar vs Timm–Schinner & Cardan ızgarası (`Exp10`, `v8.2.0` PASS) | Round 7 `m`/`g` (`+12,44` puan D) ve `n→o/qo` (`25/31` D) `ZL3b`'de bağımsız doğrulandı; ne bileşik kodlamalar (`<=1/4`), ne Timm–Schinner (`0/4`), ne de Cardan ızgarası (`1/4`) 1/4 ekseni geçebildi (`H0` korundu) | [V8.2 Raporu](docs/tr/v8-2-compound-and-boundary.md) |
 | **V8.3** | Kâtip satır-sonu kısaltması & sınır geçişi (`Exp11`, `v8.3.0` PASS) | Sağ-marj kısaltması hem dillerde (`S01/S02`) hem dil-dışı `S03`'te (`G02+LineEnd`, `2/4`, `V8.0=1,688`) Eksen 1'i tetikledi (`+31..32` puan); `0` aday `4/4` geçti (`H0` korundu) | [V8.3 Raporu](docs/tr/v8-3-line-end-abbreviation.md) |
 | **V9.0** | Kör `LLaDA2.1-mini` PLL + BECDA hakemi | Doğal dil kalibrasyonu `3/3` geçti (`tr/la/it`), ancak karıştırılmış Voynich'ten öğrenilen null-kontrol (`F2_null_ctrl = +0,1290`, `31/40`) 4 gerçek dil eşlemesini de geçti — LLM sözdizimi testlerinde eşlenmiş null kontrolün zorunlu olduğunu kanıtladı | [V9.0 Raporu](docs/tr/v9-0-llada-blind-syntax.md) |
+| **V11.0** | Currier B içi kök–sonek kayması & kâtip kontrolü (`Exp12`, `v11.0.0` PASS WITH NOTES) | `-edy ↔ -eey` farkı `$H=2` vs `$H=3` kâtip sınırıyla iç içe (aynı kâtip `$H=2` içinde `Δ_MH = -0,0073`, `p = 0,5375`); aynı kâtip içindeki gerçek konu farkı `-edy` (`314,1‰`) vs `-dy/-ky` (`165,1‰`, `p = 0,0010`); `H0` korundu | [V11.0 Raporu](docs/tr/v11-0-register-suffix-shift.md) |
 
 ---
 
