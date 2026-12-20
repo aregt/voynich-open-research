@@ -574,9 +574,8 @@ def run_experiment(out_dir=OUT, *, val_words_override=None):
 
     summary_clean = _round_floats(summary, ndigits=12)
     summary_path = out_dir / "summary.json"
-    summary_path.write_text(
-        json.dumps(summary_clean, indent=2, sort_keys=True, ensure_ascii=True) + "\n",
-        encoding="utf8",
+    summary_path.write_bytes(
+        (json.dumps(summary_clean, indent=2, sort_keys=True, ensure_ascii=True) + "\n").encode("utf-8")
     )
     print(
         f"Exp13 complete: overall={overall_verdict}, Q1={q1_verdict} (leader={q1_family_leader}), "
