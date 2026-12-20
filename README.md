@@ -35,6 +35,7 @@
 | **V8.3** | Scribal line-end abbreviation & boundary transition (`Exp11`, `v8.3.0` PASS) | Right-margin suspension triggered Axis 1 (`+31..32 pp`) in *both* languages (`S01/S02`) and non-linguistic `S03` (`G02+LineEnd`, `2/4`, `V8.0=1.688`); `0` passed `4/4` (`H0` retained) | [V8.3 Report](docs/en/v8-3-line-end-abbreviation.md) |
 | **V9.0** | Blind `LLaDA2.1-mini` PLL + BECDA arbiter | Natural-language sanity passed `3/3` (`tr/la/it`), but shuffled-Voynich null control (`F2_null_ctrl = +0.1290`, `31/40`) beat all 4 real mappings — proving LLM syntax tests require matched null mappings | [V9.0 Report](docs/en/v9-0-llada-blind-syntax.md) |
 | **V11.0** | Within-Currier-B stem–suffix shift & scribe hand control (`Exp12`, `v11.0.0` PASS WITH NOTES) | `-edy ↔ -eey` shift is confounded with `$H=2` vs `$H=3` (within `$H=2`: `Δ_MH = -0.0073`, `p = 0.5375`); true within-`$H=2` topic contrast is `-edy` (`314.1‰`) vs `-dy/-ky` (`165.1‰`, `p = 0.0010`); `H0` retained | [V11.0 Report](docs/en/v11-0-register-suffix-shift.md) |
+| **V11.1** | `DR-005` Milanese `VC` cipher, Cappelli tachygraphy, illustrated control & `I_edge` (`Exp13`, `v11.1.0` PASS) | `D01` (`0/4`) & `D02` (`1/4`) failed 4-axis battery (`H0` retained); line-end `m`/`g` is stronger on *text-only* `Recipes` (`+21.17 pp` vs `+7.92 pp` Dev); real `ZL3b` `ΔI_edge = +0.1887/+0.1511` bits (`p=0.005`) completely falsified `G02`/`S03` grilles (`-0.004` bits) | [V11.1 Report](docs/en/v11-1-dr005-vc-and-tachygraphy.md) |
 
 ---
 

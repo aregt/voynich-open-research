@@ -35,6 +35,7 @@
 | **V8.3** | Kâtip satır-sonu kısaltması & sınır geçişi (`Exp11`, `v8.3.0` PASS) | Sağ-marj kısaltması hem dillerde (`S01/S02`) hem dil-dışı `S03`'te (`G02+LineEnd`, `2/4`, `V8.0=1,688`) Eksen 1'i tetikledi (`+31..32` puan); `0` aday `4/4` geçti (`H0` korundu) | [V8.3 Raporu](docs/tr/v8-3-line-end-abbreviation.md) |
 | **V9.0** | Kör `LLaDA2.1-mini` PLL + BECDA hakemi | Doğal dil kalibrasyonu `3/3` geçti (`tr/la/it`), ancak karıştırılmış Voynich'ten öğrenilen null-kontrol (`F2_null_ctrl = +0,1290`, `31/40`) 4 gerçek dil eşlemesini de geçti — LLM sözdizimi testlerinde eşlenmiş null kontrolün zorunlu olduğunu kanıtladı | [V9.0 Raporu](docs/tr/v9-0-llada-blind-syntax.md) |
 | **V11.0** | Currier B içi kök–sonek kayması & kâtip kontrolü (`Exp12`, `v11.0.0` PASS WITH NOTES) | `-edy ↔ -eey` farkı `$H=2` vs `$H=3` kâtip sınırıyla iç içe (aynı kâtip `$H=2` içinde `Δ_MH = -0,0073`, `p = 0,5375`); aynı kâtip içindeki gerçek konu farkı `-edy` (`314,1‰`) vs `-dy/-ky` (`165,1‰`, `p = 0,0010`); `H0` korundu | [V11.0 Raporu](docs/tr/v11-0-register-suffix-shift.md) |
+| **V11.1** | `DR-005` Milano `VC` şifresi, Cappelli steno, çizimli/çizimsiz kontrol & `I_edge` (`Exp13`, `v11.1.0` PASS) | `D01` (`0/4`) ve `D02` (`1/4`) 4 ekseni geçemedi (`H0` korundu); satır-sonu `m`/`g` çizimsiz Tarif sayfalarında çok daha güçlü (`+21,17` vs `+7,92` puan Dev); gerçek `ZL3b` `ΔI_edge = +0,1887/+0,1511` bit (`p=0,005`) delikli tabloları (`G02`/`S03`: `-0,004`) tamamen çökertti | [V11.1 Raporu](docs/tr/v11-1-dr005-vc-and-tachygraphy.md) |
 
 ---
 
