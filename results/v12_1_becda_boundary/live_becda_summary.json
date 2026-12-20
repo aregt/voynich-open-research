@@ -1,0 +1,511 @@
+{
+  "baselines": {
+    "R0_raw": {
+      "Delta_I_edge_bits": 0.145908633332,
+      "H2_bits": 2.151899226264,
+      "H3_bits": 1.870537397344,
+      "I_obs_bits": 0.188699843398,
+      "I_shuf_mean_bits": 0.042791210067,
+      "mean_len": 5.013328327389,
+      "n_lines": 622,
+      "n_lines_multi": 619,
+      "n_pairs": 4705,
+      "perm_p": 0.005,
+      "tokens": 5327,
+      "ttr": 0.391965458983,
+      "types": 2088
+    },
+    "R1_pmi17": {
+      "applied_merge_rate_pct": 5.86609989373,
+      "applied_merges": 276,
+      "delta_i_edge_reduction_pct": 43.073059297639,
+      "gate_abstention_rate": 0.0,
+      "matched_random_mean_reduction_pct": 7.644045728424,
+      "n_real_pairs": 4705,
+      "n_shuf_pairs": 4705,
+      "real_merge_rate": 0.065037194474,
+      "real_merge_rate_pct": 6.503719447396,
+      "real_merges_proposed": 306,
+      "reduction_perm_p": 0.005,
+      "selectivity": 2.335877862595,
+      "selectivity_smoothed": 2.330798479087,
+      "shuf_merge_rate": 0.02784272051,
+      "shuf_merge_rate_pct": 2.78427205101,
+      "shuf_merges_proposed": 131,
+      "structural": {
+        "Delta_I_edge_bits": 0.083061321176,
+        "H2_bits": 2.148261068255,
+        "H3_bits": 1.866401502751,
+        "I_obs_bits": 0.124706623419,
+        "I_shuf_mean_bits": 0.041645302242,
+        "mean_len": 5.287269847555,
+        "n_lines": 622,
+        "n_lines_multi": 617,
+        "n_pairs": 4429,
+        "perm_p": 0.005,
+        "tokens": 5051,
+        "ttr": 0.424272421303,
+        "types": 2143
+      },
+      "unit_efficiency": 6.622834771091
+    }
+  },
+  "closed_loci_skipped": 1126,
+  "decisions": {
+    "T1_verdict": "T1_SPACES_DISTINCT_FROM_RANDOM_SPLITS",
+    "T2_detail": {
+      "C1_strict_selectivity": false,
+      "C2_perm_sig": true,
+      "C3_meaningful_reduction": true,
+      "qualifying_c3_gates": [
+        "B_full"
+      ],
+      "r1_pmi17_unit_efficiency": 6.622834771091,
+      "verdict": "H0_RETAINED"
+    },
+    "T2_verdict": "H0_RETAINED"
+  },
+  "dev_groups": 31,
+  "dev_p_lines": 2646,
+  "experiment": "exp15_v12_1_becda_boundary",
+  "freeze_sha256": "837da2abda75e57f5dd4cf74cb7322d30f037c98766d8bfa087cca093b20562a",
+  "holdout_access": [],
+  "ledgers": {
+    "T1_internal_split": {
+      "engine_manifest": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/12.1",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "learn_summary": {
+        "batches": 8,
+        "errors": 0,
+        "processed": 8000,
+        "succeeded": 8000
+      },
+      "ledger_entries": 5,
+      "ledger_filename": "v12_1_T1_internal_split_v12-overnight-claude-lab01.jsonl",
+      "ledger_head": "7736e183cd63154f7b80006b863e620c14e7f0f3f0bc6f3f988129c6827fe287",
+      "ledger_metrics_sha256": "480b41544e47a839ceaa238324c437b6cf55ac8fc9fef4135ddaad30deb97be6",
+      "ledger_sha256": "3c0609e8f33981e88fea12ea3f688b27cb7de7d5995e9faeff93f5eec53a4d5c",
+      "ledger_tenant_metrics": {
+        "abstained": 9124,
+        "abstention_rate": 0.9696068,
+        "accuracy_on_scored": null,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 0,
+        "errors": 0,
+        "records": 9410,
+        "route:ask_human": 9124,
+        "route:known_pattern": 286,
+        "scored": 0
+      },
+      "manifest_sha256": "845081853881d0c9cfbcedfec9e47e3f418c2753adc7d68a221feda618dac9cc",
+      "replay_verified": true,
+      "status_after": {
+        "alarm": false,
+        "cold_start": false,
+        "observations": 8000
+      },
+      "status_before": {
+        "cold_start": true,
+        "observations": 0
+      },
+      "tenant": "v12-overnight-claude-lab01"
+    },
+    "T2_contextual_bond": {
+      "engine_manifest": {
+        "api": "v2",
+        "batch_bytes": 1044480,
+        "batch_records": 1000,
+        "client": "voynich-research/12.1",
+        "engine": "becda-http-v2",
+        "neural_allowed": false,
+        "order": "(folio_id, line_id, token_idx)",
+        "semantic_expected": "0",
+        "semantic_flag_checked": true,
+        "service": "BECDA",
+        "url": "https://becda.com"
+      },
+      "learn_summary": {
+        "batches": 5,
+        "errors": 0,
+        "processed": 4629,
+        "succeeded": 4629
+      },
+      "ledger_entries": 5,
+      "ledger_filename": "v12_1_T2_contextual_bond_v12-2-reading-arbiter-live02.jsonl",
+      "ledger_head": "78c6efc94600189ae47affbdfe780ca97e44922953f68985e85905fa431f3e2c",
+      "ledger_metrics_sha256": "1cd88e91ed4de1c71f6a9824934aa8a30e85137f6e020f399c1e8eeba796d28e",
+      "ledger_sha256": "5ab0d1fe53236a8bdbd812d62fdbaef45ff15310124d4a79ccb1f3c2ce42337b",
+      "ledger_tenant_metrics": {
+        "abstained": 9119,
+        "abstention_rate": 0.96907545,
+        "accuracy_on_scored": null,
+        "audit": 0,
+        "auto_approved": 0,
+        "correct": 0,
+        "errors": 0,
+        "records": 9410,
+        "route:ask_human": 9119,
+        "route:known_pattern": 291,
+        "scored": 0
+      },
+      "manifest_sha256": "4ed3be7cddd687b82b9a8730bd218346b448846f493d9202bf37298ec37efcf5",
+      "replay_verified": true,
+      "status_after": {
+        "alarm": false,
+        "cold_start": false,
+        "observations": 4629
+      },
+      "status_before": {
+        "cold_start": true,
+        "observations": 0
+      },
+      "tenant": "v12-2-reading-arbiter-live02"
+    }
+  },
+  "mode": "live-becda",
+  "outside_loci_skipped": 1,
+  "perm_draws": 199,
+  "protocol_file": "hypotheses/H12.1-becda-boundary-arbiter.md",
+  "protocol_sha256": "07aef97d6d12d6a7767ec81b299d32b0f259ead443e5c9f0a540f3b082c9ff62",
+  "seed": 20261225,
+  "semantic_mode": {
+    "allow_semantic": false,
+    "semantic_env_checked": true,
+    "semantic_expected": "0"
+  },
+  "sources": {
+    "ZL3b": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  },
+  "stage1_deferred_loci": 926,
+  "stage2_deferred_loci": 3332,
+  "tasks": {
+    "T1_internal_split": {
+      "decision": {
+        "t1_like_internal_splits": false,
+        "verdict": "T1_SPACES_DISTINCT_FROM_RANDOM_SPLITS"
+      },
+      "engine": "becda-http-v2",
+      "gates": {
+        "B_balanced": {
+          "applied_merge_rate_pct": 0.0,
+          "applied_merges": 0,
+          "delta_i_edge_reduction_pct": -0.061547495029,
+          "gate_abstention_rate": 1.0,
+          "matched_random_mean_reduction_pct": 0.0,
+          "n_real_pairs": 4705,
+          "n_shuf_pairs": 4705,
+          "real_abstained": 4705,
+          "real_merge_rate": 0.0,
+          "real_merge_rate_pct": 0.0,
+          "real_merges_proposed": 0,
+          "real_separates": 0,
+          "reduction_perm_p": 1.0,
+          "selectivity": null,
+          "selectivity_smoothed": 1.0,
+          "shuf_abstained": 4705,
+          "shuf_gate_abstention_rate": 1.0,
+          "shuf_merge_rate": 0.0,
+          "shuf_merge_rate_pct": 0.0,
+          "shuf_merges_proposed": 0,
+          "shuf_separates": 0,
+          "structural": {
+            "Delta_I_edge_bits": 0.145998436441,
+            "H2_bits": 2.151899226264,
+            "H3_bits": 1.870537397344,
+            "I_obs_bits": 0.188699843398,
+            "I_shuf_mean_bits": 0.042701406958,
+            "mean_len": 5.013328327389,
+            "n_lines": 622,
+            "n_lines_multi": 619,
+            "n_pairs": 4705,
+            "perm_p": 0.005,
+            "tokens": 5327,
+            "ttr": 0.391965458983,
+            "types": 2088
+          },
+          "threshold": 0.75,
+          "unit_efficiency": 0.0
+        },
+        "B_full": {
+          "applied_merge_rate_pct": 3.889479277365,
+          "applied_merges": 183,
+          "delta_i_edge_reduction_pct": 12.70952680757,
+          "gate_abstention_rate": 0.0,
+          "matched_random_mean_reduction_pct": 1.743341369592,
+          "n_real_pairs": 4705,
+          "n_shuf_pairs": 4705,
+          "real_abstained": 0,
+          "real_merge_rate": 0.04165781084,
+          "real_merge_rate_pct": 4.165781083953,
+          "real_merges_proposed": 196,
+          "real_separates": 4509,
+          "reduction_perm_p": 0.005,
+          "selectivity": 1.661016949153,
+          "selectivity_smoothed": 1.658227848101,
+          "shuf_abstained": 0,
+          "shuf_gate_abstention_rate": 0.0,
+          "shuf_merge_rate": 0.025079702444,
+          "shuf_merge_rate_pct": 2.507970244421,
+          "shuf_merges_proposed": 118,
+          "shuf_separates": 4587,
+          "structural": {
+            "Delta_I_edge_bits": 0.127364336464,
+            "H2_bits": 2.160081579829,
+            "H3_bits": 1.88918074206,
+            "I_obs_bits": 0.165235177311,
+            "I_shuf_mean_bits": 0.037870840847,
+            "mean_len": 5.19167962675,
+            "n_lines": 622,
+            "n_lines_multi": 619,
+            "n_pairs": 4522,
+            "perm_p": 0.005,
+            "tokens": 5144,
+            "ttr": 0.412908242613,
+            "types": 2124
+          },
+          "threshold": 0.0,
+          "unit_efficiency": 3.050934879062
+        },
+        "B_strict": {
+          "applied_merge_rate_pct": 0.0,
+          "applied_merges": 0,
+          "delta_i_edge_reduction_pct": -0.267551552512,
+          "gate_abstention_rate": 1.0,
+          "matched_random_mean_reduction_pct": 0.0,
+          "n_real_pairs": 4705,
+          "n_shuf_pairs": 4705,
+          "real_abstained": 4705,
+          "real_merge_rate": 0.0,
+          "real_merge_rate_pct": 0.0,
+          "real_merges_proposed": 0,
+          "real_separates": 0,
+          "reduction_perm_p": 1.0,
+          "selectivity": null,
+          "selectivity_smoothed": 1.0,
+          "shuf_abstained": 4705,
+          "shuf_gate_abstention_rate": 1.0,
+          "shuf_merge_rate": 0.0,
+          "shuf_merge_rate_pct": 0.0,
+          "shuf_merges_proposed": 0,
+          "shuf_separates": 0,
+          "structural": {
+            "Delta_I_edge_bits": 0.146299014146,
+            "H2_bits": 2.151899226264,
+            "H3_bits": 1.870537397344,
+            "I_obs_bits": 0.188699843398,
+            "I_shuf_mean_bits": 0.042400829253,
+            "mean_len": 5.013328327389,
+            "n_lines": 622,
+            "n_lines_multi": 619,
+            "n_pairs": 4705,
+            "perm_p": 0.005,
+            "tokens": 5327,
+            "ttr": 0.391965458983,
+            "types": 2088
+          },
+          "threshold": 0.9,
+          "unit_efficiency": 0.0
+        }
+      },
+      "native_routes_real": {
+        "errors": 0,
+        "native_abstained": 4546,
+        "native_abstention_rate": 0.966206163656,
+        "native_merge": 16,
+        "native_separate": 143,
+        "records": 4705,
+        "routes": {
+          "ask_human": 4546,
+          "known_pattern": 159
+        }
+      },
+      "native_routes_shuf": {
+        "errors": 0,
+        "native_abstained": 4578,
+        "native_abstention_rate": 0.973007438895,
+        "native_merge": 5,
+        "native_separate": 122,
+        "records": 4705,
+        "routes": {
+          "ask_human": 4578,
+          "known_pattern": 127
+        }
+      },
+      "task": "T1_internal_split"
+    },
+    "T2_contextual_bond": {
+      "decision": {
+        "C1_strict_selectivity": false,
+        "C2_perm_sig": true,
+        "C3_meaningful_reduction": true,
+        "qualifying_c3_gates": [
+          "B_full"
+        ],
+        "r1_pmi17_unit_efficiency": 6.622834771091,
+        "verdict": "H0_RETAINED"
+      },
+      "engine": "becda-http-v2",
+      "gates": {
+        "B_balanced": {
+          "applied_merge_rate_pct": 0.0,
+          "applied_merges": 0,
+          "delta_i_edge_reduction_pct": -0.015567454402,
+          "gate_abstention_rate": 1.0,
+          "matched_random_mean_reduction_pct": 0.0,
+          "n_real_pairs": 4705,
+          "n_shuf_pairs": 4705,
+          "real_abstained": 4705,
+          "real_merge_rate": 0.0,
+          "real_merge_rate_pct": 0.0,
+          "real_merges_proposed": 0,
+          "real_separates": 0,
+          "reduction_perm_p": 1.0,
+          "selectivity": null,
+          "selectivity_smoothed": 1.0,
+          "shuf_abstained": 4705,
+          "shuf_gate_abstention_rate": 1.0,
+          "shuf_merge_rate": 0.0,
+          "shuf_merge_rate_pct": 0.0,
+          "shuf_merges_proposed": 0,
+          "shuf_separates": 0,
+          "structural": {
+            "Delta_I_edge_bits": 0.145931347592,
+            "H2_bits": 2.151899226264,
+            "H3_bits": 1.870537397344,
+            "I_obs_bits": 0.188699843398,
+            "I_shuf_mean_bits": 0.042768495807,
+            "mean_len": 5.013328327389,
+            "n_lines": 622,
+            "n_lines_multi": 619,
+            "n_pairs": 4705,
+            "perm_p": 0.005,
+            "tokens": 5327,
+            "ttr": 0.391965458983,
+            "types": 2088
+          },
+          "threshold": 0.75,
+          "unit_efficiency": 0.0
+        },
+        "B_full": {
+          "applied_merge_rate_pct": 10.201912858661,
+          "applied_merges": 480,
+          "delta_i_edge_reduction_pct": 62.766596335161,
+          "gate_abstention_rate": 0.0,
+          "matched_random_mean_reduction_pct": 8.798201919275,
+          "n_real_pairs": 4705,
+          "n_shuf_pairs": 4705,
+          "real_abstained": 0,
+          "real_merge_rate": 0.119872476089,
+          "real_merge_rate_pct": 11.987247608927,
+          "real_merges_proposed": 564,
+          "real_separates": 4141,
+          "reduction_perm_p": 0.005,
+          "selectivity": 1.5,
+          "selectivity_smoothed": 1.499335989376,
+          "shuf_abstained": 0,
+          "shuf_gate_abstention_rate": 0.0,
+          "shuf_merge_rate": 0.07991498406,
+          "shuf_merge_rate_pct": 7.991498405951,
+          "shuf_merges_proposed": 376,
+          "shuf_separates": 4329,
+          "structural": {
+            "Delta_I_edge_bits": 0.05432675043,
+            "H2_bits": 2.160395521277,
+            "H3_bits": 1.888842232227,
+            "I_obs_bits": 0.094719598466,
+            "I_shuf_mean_bits": 0.040392848035,
+            "mean_len": 5.509799876212,
+            "n_lines": 622,
+            "n_lines_multi": 617,
+            "n_pairs": 4225,
+            "perm_p": 0.005,
+            "tokens": 4847,
+            "ttr": 0.455333195791,
+            "types": 2207
+          },
+          "threshold": 0.0,
+          "unit_efficiency": 5.236114109165
+        },
+        "B_strict": {
+          "applied_merge_rate_pct": 0.0,
+          "applied_merges": 0,
+          "delta_i_edge_reduction_pct": 0.113841147203,
+          "gate_abstention_rate": 1.0,
+          "matched_random_mean_reduction_pct": 0.0,
+          "n_real_pairs": 4705,
+          "n_shuf_pairs": 4705,
+          "real_abstained": 4705,
+          "real_merge_rate": 0.0,
+          "real_merge_rate_pct": 0.0,
+          "real_merges_proposed": 0,
+          "real_separates": 0,
+          "reduction_perm_p": 1.0,
+          "selectivity": null,
+          "selectivity_smoothed": 1.0,
+          "shuf_abstained": 4705,
+          "shuf_gate_abstention_rate": 1.0,
+          "shuf_merge_rate": 0.0,
+          "shuf_merge_rate_pct": 0.0,
+          "shuf_merges_proposed": 0,
+          "shuf_separates": 0,
+          "structural": {
+            "Delta_I_edge_bits": 0.14574252927,
+            "H2_bits": 2.151899226264,
+            "H3_bits": 1.870537397344,
+            "I_obs_bits": 0.188699843398,
+            "I_shuf_mean_bits": 0.042957314129,
+            "mean_len": 5.013328327389,
+            "n_lines": 622,
+            "n_lines_multi": 619,
+            "n_pairs": 4705,
+            "perm_p": 0.005,
+            "tokens": 5327,
+            "ttr": 0.391965458983,
+            "types": 2088
+          },
+          "threshold": 0.9,
+          "unit_efficiency": 0.0
+        }
+      },
+      "native_routes_real": {
+        "errors": 0,
+        "native_abstained": 4539,
+        "native_abstention_rate": 0.964718384697,
+        "native_merge": 86,
+        "native_separate": 80,
+        "records": 4705,
+        "routes": {
+          "ask_human": 4539,
+          "known_pattern": 166
+        }
+      },
+      "native_routes_shuf": {
+        "errors": 0,
+        "native_abstained": 4580,
+        "native_abstention_rate": 0.973432518597,
+        "native_merge": 24,
+        "native_separate": 101,
+        "records": 4705,
+        "routes": {
+          "ask_human": 4580,
+          "known_pattern": 125
+        }
+      },
+      "task": "T2_contextual_bond"
+    }
+  },
+  "val_groups": 10,
+  "val_p_lines": 622
+}
