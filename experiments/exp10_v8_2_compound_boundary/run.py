@@ -97,6 +97,7 @@ def _flatten_row(family, model, language, split, res, axis4_pass):
         "a1_mg_diff_pp": a1["mg_diff_pp"],
         "a1_top2_end_diff_pp": a1["top2_end_diff_pp"],
         "a1_top2_enriched_diff_pp": a1["top2_enriched_diff_pp"],
+        "a1_enriched_perm_p": a1["enriched_perm_p"],
         "a1_perm_p": a1["perm_p"],
         "a1_passed": a1["passed"],
         "a2_raw_all_diff_pp": a2["raw_all"]["diff_pp"],
@@ -142,41 +143,24 @@ def _write_csv(path, rows):
             writer.writerow({k: round(v, 12) if isinstance(v, float) else v for k, v in row.items()})
 
 
-def run_experiment(out_dir=OUT, *, val_words_override=None):
-    # 1. Verify preregistration protocol hash before anything else.
-    proto_digest = _sha256_bytes(H82.read_bytes().replace(b"\r\n", b"\n"))
-    if proto_digest != PROTOCOL:
-        raise ValueError(f"H8.2 protocol drift: {proto_digest} != {PROTOCOL}")
+def fit_and_freeze_development(raw_zl3b, guard, dev_prose):
+    """Stage 1: decode ONLY Development lines, fit all tables, and freeze SHA-256.
 
-    # 2. Load ZL3b strictly through HoldoutGuard (zero Hold-out decoding).
-    guard = HoldoutGuard()
-    raw_zl3b = green_tx.checked(green_tx.FILE.read_bytes())
-    zl3b_lines, tx_counts = extract_zl3b_lines(raw_zl3b, guard)
-    dev_lines = [ln for ln in zl3b_lines if ln["split"] == "Development"]
-    val_lines = [ln for ln in zl3b_lines if ln["split"] == "Validation"]
-
+    Validation, Prospective Hold-out (1,126 loci), and f116v bodies remain undecoded.
+    """
+    dev_lines, dev_tx_counts = extract_zl3b_lines(
+        raw_zl3b, guard, allowed_splits=("Development",)
+    )
     dev_groups = sorted({ln["group"] for ln in dev_lines})
-    val_groups = sorted({ln["group"] for ln in val_lines})
-    if len(dev_groups) != 31 or len(val_groups) != 10:
-        raise ValueError(f"Unexpected physical groups: Dev={len(dev_groups)}, Val={len(val_groups)}")
+    if len(dev_groups) != 31:
+        raise ValueError(f"Unexpected Development physical groups: {len(dev_groups)}")
 
-    # 3. Load GREEN prose corpora (4000 Dev / 1000 Val per language).
-    corpora = green_corpora.load()
-    dev_prose = {lang: corpora[lang][:4000] for lang in LANGUAGES}
-    val_prose = {lang: corpora[lang][4000:] for lang in LANGUAGES}
-    if val_words_override is not None:
-        val_prose = val_words_override
-
-    # 4. Fit & FREEZE all Development-only tables BEFORE any Validation evaluation.
     frozen_compound = fit_compound_tables(dev_prose)
     frozen_generators = calibrate_generators(dev_lines, seed=SEED)
     frozen_zl3b_boundary = fit_boundary_classes(dev_lines)
 
-    # Also fit alphabet-invariant boundary classes on Development encoded prose for each (model, lang).
     dev_specs = _line_specs(dev_lines)
-    val_specs = _line_specs(val_lines)
     bp_dev_specs = [s for s in dev_specs if s["currier"] == "B" and s["layer"] == "P"]
-    bp_val_specs = [s for s in val_specs if s["currier"] == "B" and s["layer"] == "P"]
 
     dev_encoded_lines = {}
     frozen_mech_boundaries = {}
@@ -202,6 +186,74 @@ def run_experiment(out_dir=OUT, *, val_words_override=None):
         "generator_boundaries_sha256": _canonical_sha256(frozen_gen_boundaries),
     }
     frozen_tables_sha256 = _canonical_sha256(frozen_bundle)
+
+    return {
+        "dev_lines": dev_lines,
+        "dev_tx_counts": dev_tx_counts,
+        "dev_groups": dev_groups,
+        "dev_specs": dev_specs,
+        "bp_dev_specs": bp_dev_specs,
+        "frozen_compound": frozen_compound,
+        "frozen_generators": frozen_generators,
+        "frozen_zl3b_boundary": frozen_zl3b_boundary,
+        "dev_encoded_lines": dev_encoded_lines,
+        "frozen_mech_boundaries": frozen_mech_boundaries,
+        "gen_dev_lines": gen_dev_lines,
+        "frozen_gen_boundaries": frozen_gen_boundaries,
+        "frozen_bundle": frozen_bundle,
+        "frozen_tables_sha256": frozen_tables_sha256,
+    }
+
+
+def run_experiment(out_dir=OUT, *, val_words_override=None):
+    # 1. Verify preregistration protocol hash before anything else.
+    proto_digest = _sha256_bytes(H82.read_bytes().replace(b"\r\n", b"\n"))
+    if proto_digest != PROTOCOL:
+        raise ValueError(f"H8.2 protocol drift: {proto_digest} != {PROTOCOL}")
+
+    # 2. Load raw ZL3b bytes and GREEN prose corpora (4000 Dev / 1000 Val per language).
+    guard = HoldoutGuard()
+    raw_zl3b = green_tx.checked(green_tx.FILE.read_bytes())
+    corpora = green_corpora.load()
+    dev_prose = {lang: corpora[lang][:4000] for lang in LANGUAGES}
+    val_prose = {lang: corpora[lang][4000:] for lang in LANGUAGES}
+    if val_words_override is not None:
+        val_prose = val_words_override
+
+    # 3. Stage 1: Decode ONLY Development bodies, fit all tables, and FREEZE SHA-256.
+    stage1 = fit_and_freeze_development(raw_zl3b, guard, dev_prose)
+    dev_lines = stage1["dev_lines"]
+    dev_tx_counts = stage1["dev_tx_counts"]
+    dev_groups = stage1["dev_groups"]
+    frozen_compound = stage1["frozen_compound"]
+    frozen_generators = stage1["frozen_generators"]
+    frozen_zl3b_boundary = stage1["frozen_zl3b_boundary"]
+    dev_encoded_lines = stage1["dev_encoded_lines"]
+    frozen_mech_boundaries = stage1["frozen_mech_boundaries"]
+    gen_dev_lines = stage1["gen_dev_lines"]
+    frozen_gen_boundaries = stage1["frozen_gen_boundaries"]
+    frozen_bundle = stage1["frozen_bundle"]
+    frozen_tables_sha256 = stage1["frozen_tables_sha256"]
+
+    # 4. Stage 2 (strictly AFTER freezing): decode ONLY Validation bodies.
+    val_lines, val_tx_counts = extract_zl3b_lines(
+        raw_zl3b, guard, allowed_splits=("Validation",)
+    )
+    val_groups = sorted({ln["group"] for ln in val_lines})
+    if len(val_groups) != 10:
+        raise ValueError(f"Unexpected Validation physical groups: {len(val_groups)}")
+    if (
+        dev_tx_counts["closed_loci"] != val_tx_counts["closed_loci"]
+        or dev_tx_counts["closed_loci"] != 1126
+        or dev_tx_counts["outside_loci"] != val_tx_counts["outside_loci"]
+        or dev_tx_counts["outside_loci"] != 1
+    ):
+        raise ValueError(
+            f"Two-stage guard count mismatch: dev={dict(dev_tx_counts)}, val={dict(val_tx_counts)}"
+        )
+
+    val_specs = _line_specs(val_lines)
+    bp_val_specs = [s for s in val_specs if s["currier"] == "B" and s["layer"] == "P"]
 
     # 5. Compute Real ZL3b Development and Validation targets (4 axes + folio group consistency).
     target_dev_v8 = v8_measure([w for ln in dev_lines for w in ln["words"] if w])
@@ -301,8 +353,11 @@ def run_experiment(out_dir=OUT, *, val_words_override=None):
             "val_a4_pass_count": sum(1 for r in m_val if r["a4_passed"]),
         }
 
-    # Complete reproduction check (4/4 axes on Validation).
-    complete_winners = [r for r in val_rows if r["axes_passed"] == 4]
+    # Complete reproduction check (4/4 axes on Validation) — candidate families only (exclude baselines).
+    candidate_val_rows = [
+        r for r in val_rows if r["family"] in ("FamilyA_Compound", "FamilyB_Generator")
+    ]
+    complete_winners = [r for r in candidate_val_rows if r["axes_passed"] == 4]
 
     # Family A vs Family B comparison (H8.2 Decision Question 2).
     fam_a_best = max(
@@ -344,10 +399,14 @@ def run_experiment(out_dir=OUT, *, val_words_override=None):
         },
         "guard": guard.manifest(),
         "holdout_access": guard.log,
-        "closed_loci_skipped": tx_counts["closed_loci"],
-        "outside_loci_skipped": tx_counts["outside_loci"],
+        "closed_loci_skipped": val_tx_counts["closed_loci"],
+        "outside_loci_skipped": val_tx_counts["outside_loci"],
+        "stage1_deferred_loci": dev_tx_counts["deferred_loci"],
+        "stage2_deferred_loci": val_tx_counts["deferred_loci"],
         "dev_groups": len(dev_groups),
         "val_groups": len(val_groups),
+        "dev_currier_b_lines": sum(1 for ln in dev_lines if ln["currier"] == "B"),
+        "val_currier_b_lines": sum(1 for ln in val_lines if ln["currier"] == "B"),
         "frozen_tables": frozen_bundle,
         "frozen_tables_sha256": frozen_tables_sha256,
         "frozen_zl3b_boundary_classes": frozen_zl3b_boundary["classes"],
@@ -360,7 +419,9 @@ def run_experiment(out_dir=OUT, *, val_words_override=None):
             "zl3b_val_mg_cont_pct": real_val["axis1"]["mg_cont_pct"],
             "zl3b_val_mg_para_pct": real_val["axis1"]["mg_para_pct"],
             "zl3b_dev_top2_enriched_diff_pp": real_dev["axis1"]["top2_enriched_diff_pp"],
+            "zl3b_dev_top2_enriched_perm_p": real_dev["axis1"]["enriched_perm_p"],
             "zl3b_val_top2_enriched_diff_pp": real_val["axis1"]["top2_enriched_diff_pp"],
+            "zl3b_val_top2_enriched_perm_p": real_val["axis1"]["enriched_perm_p"],
             "note": (
                 "Sign convention cont_pct - para_pct matches H8.2; compare magnitude "
                 "and direction directly against alxbouchard Round 7 (+16.26 pp)."

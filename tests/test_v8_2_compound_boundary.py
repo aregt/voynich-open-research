@@ -17,10 +17,11 @@ sys.path[:0] = [str(ROOT), str(ROOT / "src")]
 
 from experiments.exp10_v8_2_compound_boundary import run as exp10
 from scripts import fetch_green_corpora as green_corpora
-from voynich.encodings.compound import encode_compound, fit_compound_tables
+from voynich.encodings.compound import encode_compound, fit_compound_tables, wrap_to_template
 from voynich.evaluation.boundary_battery import extract_zl3b_lines
 from voynich.evaluation.holdout import HOLDOUT, HoldoutAccessError, HoldoutGuard
 from voynich.transcription import ivtff
+from scripts import fetch_green_transcriptions as green_tx
 
 
 class TestV82CompoundAndBoundary(unittest.TestCase):
@@ -56,6 +57,61 @@ class TestV82CompoundAndBoundary(unittest.TestCase):
         bad_raw = b"<f999z>\n<f999z.1,+P0>daiin\n"
         with self.assertRaises(HoldoutAccessError):
             ivtff.parse(bad_raw, HoldoutGuard())
+
+    def test_wrap_to_template_single_pass_no_repetition(self):
+        words = [f"w{i}" for i in range(5)]
+        templates = [
+            {"page": "1r", "group": "g1", "split": "Development", "currier": "B", "layer": "P", "is_para_end": False, "n_words": 3},
+            {"page": "1r", "group": "g1", "split": "Development", "currier": "B", "layer": "P", "is_para_end": False, "n_words": 4},
+            {"page": "1r", "group": "g1", "split": "Development", "currier": "B", "layer": "P", "is_para_end": True, "n_words": 3},
+        ]
+        lines = wrap_to_template(words, templates)
+        emitted = [w for ln in lines for w in ln["words"]]
+        self.assertEqual(emitted, words)
+        self.assertEqual(len(emitted), len(set(emitted)))
+        self.assertEqual(len(lines), 2)
+        self.assertEqual([len(ln["words"]) for ln in lines], [3, 2])
+
+    def test_validation_poisoning_immunity_stage1(self):
+        raw_clean = green_tx.checked(green_tx.FILE.read_bytes())
+        guard = HoldoutGuard()
+        poisoned_lines = []
+        current = None
+        poisoned_count = 0
+        for line in raw_clean.splitlines(keepends=True):
+            if line.startswith(b"#"):
+                poisoned_lines.append(line)
+                continue
+            m = ivtff.HEADER.match(line)
+            if not m:
+                poisoned_lines.append(line)
+                continue
+            name = m[1].decode("ascii")
+            page = ivtff.ALIASES.get(name, name)
+            if m[2] is None:
+                current = page
+            if guard.status.get(page) == "Validation" and m[2] is not None:
+                poisoned_lines.append(m[0] + b"\xff\xfe\x80\n")
+                poisoned_count += 1
+            else:
+                poisoned_lines.append(line)
+        self.assertGreater(poisoned_count, 0)
+        raw_poisoned = b"".join(poisoned_lines)
+
+        corpora = green_corpora.load()
+        dev_prose = {lang: corpora[lang][:4000] for lang in exp10.LANGUAGES}
+
+        stage1_clean = exp10.fit_and_freeze_development(raw_clean, HoldoutGuard(), dev_prose)
+        stage1_poisoned = exp10.fit_and_freeze_development(raw_poisoned, HoldoutGuard(), dev_prose)
+
+        self.assertEqual(stage1_clean["frozen_tables_sha256"], stage1_poisoned["frozen_tables_sha256"])
+        self.assertEqual(stage1_clean["frozen_bundle"], stage1_poisoned["frozen_bundle"])
+        self.assertGreater(stage1_poisoned["dev_tx_counts"]["deferred_loci"], 0)
+        self.assertEqual(stage1_poisoned["dev_tx_counts"]["closed_loci"], 1126)
+        self.assertEqual(stage1_poisoned["dev_tx_counts"]["outside_loci"], 1)
+
+        with self.assertRaises(UnicodeDecodeError):
+            extract_zl3b_lines(raw_poisoned, HoldoutGuard(), allowed_splits=("Validation",))
 
     def test_dev_only_freeze_invariance(self):
         corpora = green_corpora.load()
@@ -93,12 +149,21 @@ class TestV82CompoundAndBoundary(unittest.TestCase):
         self.assertEqual(summary["outside_loci_skipped"], 1)
         self.assertEqual(summary["dev_groups"], 31)
         self.assertEqual(summary["val_groups"], 10)
+        self.assertEqual(summary["val_currier_b_lines"], 207)
+        self.assertIn("enriched_perm_p", summary["real_zl3b"]["Development"]["axis1"])
+        self.assertIn("enriched_perm_p", summary["real_zl3b"]["Validation"]["axis1"])
+        self.assertIn("zl3b_dev_top2_enriched_perm_p", summary["round7_reference"])
+        self.assertIn("zl3b_val_top2_enriched_perm_p", summary["round7_reference"])
+        for w in summary["complete_winners_4_of_4"]:
+            self.assertIn(w["family"], ("FamilyA_Compound", "FamilyB_Generator"))
         self.assertEqual(
             sha256(csv_path.read_bytes()).hexdigest(),
             summary["files"]["metrics.csv"],
         )
         with csv_path.open(encoding="utf8") as f:
-            rows = list(csv.DictReader(f))
+            reader = csv.DictReader(f)
+            self.assertIn("a1_enriched_perm_p", reader.fieldnames)
+            rows = list(reader)
         # (1 Real + 3 Baseline*4 + 3 Compound*4 + 2 Generator) * 2 splits = 27 * 2 = 54 rows.
         self.assertEqual(len(rows), 54)
         self.assertFalse(list(out.rglob("*.jsonl")))

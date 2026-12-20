@@ -40,9 +40,9 @@ def _to_signs(word):
     return tuple(word)
 
 
-def extract_zl3b_lines(raw_bytes, guard):
+def extract_zl3b_lines(raw_bytes, guard, *, allowed_splits=("Development", "Validation")):
     """Parse ZL3b through HoldoutGuard with zero Hold-out decoding."""
-    pages, loci, counts = ivtff.parse(raw_bytes, guard)
+    pages, loci, counts = ivtff.parse(raw_bytes, guard, allowed_splits=allowed_splits)
     if (counts["closed_loci"] != 1126 or counts["outside_loci"] != 1
             or len(guard.holdout_groups) != 11 or guard.log):
         raise ValueError(f"ZL3b guard/scope mismatch: {dict(counts)}, holdout={len(guard.holdout_groups)}")
@@ -284,6 +284,20 @@ def evaluate_4_axes(lines, target_v8_metrics, frozen_boundary, key, *,
             ge1 += 1
     axis1_perm_p = (1 + ge1) / (1 + PERM_DRAWS)
 
+    if voynich_alphabet:
+        enriched_set = set(cls["top2_enriched_signs"])
+        rng1_en = _stream_rng(seed, key, "axis1_enriched_perm")
+        perm_flags_en = list(para_flags)
+        ge1_en = 0
+        for _ in range(PERM_DRAWS):
+            rng1_en.shuffle(perm_flags_en)
+            _, _, d, _, _ = _axis1_diff_pp(end_signs, perm_flags_en, enriched_set)
+            if d >= en_diff - 1e-12:
+                ge1_en += 1
+        axis1_enriched_perm_p = (1 + ge1_en) / (1 + PERM_DRAWS)
+    else:
+        axis1_enriched_perm_p = axis1_perm_p
+
     axis1_pass = bool(obs_axis1 >= 5.0 and axis1_perm_p <= 0.05)
 
     # --- Axis 2: Within-line word-boundary transitions ---
@@ -359,6 +373,7 @@ def evaluate_4_axes(lines, target_v8_metrics, frozen_boundary, key, *,
             "top2_enriched_cont_pct": en_cont,
             "top2_enriched_para_pct": en_para,
             "top2_enriched_diff_pp": en_diff,
+            "enriched_perm_p": axis1_enriched_perm_p,
             "perm_p": axis1_perm_p,
             "passed": axis1_pass,
         },

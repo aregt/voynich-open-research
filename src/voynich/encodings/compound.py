@@ -109,8 +109,7 @@ def encode_compound(mechanism, lang, words, frozen_tables):
 def wrap_to_template(words, line_templates):
     """Wrap a flat token list deterministically onto (n_words, is_para_end, meta) lines.
 
-    If total template slots exceed len(words), tokens cycle deterministically from
-    index 0; in normal Exp10 use, each line keeps exact template length counts.
+    Single-pass (1x) non-repeating placement: stops once the word pool is exhausted.
     """
     if not words:
         raise ValueError("Cannot wrap empty word list")
@@ -118,11 +117,15 @@ def wrap_to_template(words, line_templates):
     pos = 0
     total = len(words)
     for spec in line_templates:
+        if pos >= total:
+            break
         n = spec["n_words"]
         if n <= 0:
             continue
-        chunk = [words[(pos + k) % total] for k in range(n)]
-        pos += n
+        chunk = list(words[pos : pos + n])
+        if not chunk:
+            break
+        pos += len(chunk)
         lines.append({
             "page": spec["page"],
             "group": spec["group"],
