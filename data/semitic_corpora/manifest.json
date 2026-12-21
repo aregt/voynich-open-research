@@ -2,7 +2,7 @@
   "ara_abjad": {
     "bytes": 86105,
     "file": "data/semitic_corpora/ara_abjad.txt",
-    "license": "Public Domain",
+    "license": "CC BY 3.0 (Tanzil Project, http://tanzil.net — attribution required; lossless consonantal transliteration for scientific evaluation)",
     "name": "Classical Arabic Consonantal Abjad (Surahs 2-5, Tanzil simple-clean via AlQuran Cloud)",
     "sha256": "0293ec743c97acc93191fa76aca88e452377b5dc37a8d03c713fde2aae2492c8",
     "sources": [
@@ -38,7 +38,7 @@
   "heb_abjad": {
     "bytes": 55411,
     "file": "data/semitic_corpora/heb_abjad.txt",
-    "license": "Public Domain",
+    "license": "Public Domain (Westminster Leningrad Codex via Sefaria)",
     "name": "Biblical Hebrew Consonantal Abjad (Genesis 1-30, Westminster Leningrad Codex via Sefaria)",
     "sha256": "3332d2542bf9e105c46744e46d3320a6f1c8900577f99177384d8b8c5328cd56",
     "sources": [
