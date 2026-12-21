@@ -1,0 +1,158 @@
+{
+  "med_deu": {
+    "bytes": 95434,
+    "file": "data/medieval_corpora/med_deu.txt",
+    "license": "Public Domain (Internet Archive / Google Books 1861)",
+    "name": "Middle High German Herbal (Konrad von Megenberg, Das Buch der Natur - Von den Kräutern, ed. Pfeiffer 1861)",
+    "sha256": "6a5d7948c137be2f21012324a8a8600613eada9a3fff79ab81abb056565d6bca",
+    "sources": [
+      "https://archive.org/details/bub_gb_R_EEAAAAYAAJ"
+    ],
+    "stats": {
+      "H1_bits": 4.1176,
+      "H2_bits": 3.1727,
+      "mean_len": 4.2127,
+      "sample": [
+        "von",
+        "den",
+        "krautem",
+        "ez",
+        "spricht",
+        "auck",
+        "i",
+        "uuiufi",
+        "daz",
+        "die",
+        "uederwaus",
+        "cliarrent",
+        "stet",
+        "suocht",
+        "oder",
+        "unruewig",
+        "stet",
+        "mit",
+        "kleppem",
+        "und"
+      ],
+      "tokens": 18308,
+      "types": 4673
+    }
+  },
+  "med_fra_lat_circa": {
+    "bytes": 141972,
+    "file": "data/medieval_corpora/med_fra_lat_circa.txt",
+    "license": "Public Domain (Internet Archive 1886)",
+    "name": "Medieval Salernitan Herbal (L'Opera salernitana Circa instans, ed. Camus 1886)",
+    "sha256": "d1acd0cf70e84614c0b0e1f4f7745dfd2630b61b7fa2d2b0bb23c241b8311e46",
+    "sources": [
+      "https://archive.org/details/loperasalernita00camugoog"
+    ],
+    "stats": {
+      "H1_bits": 4.0541,
+      "H2_bits": 3.2934,
+      "mean_len": 4.7931,
+      "sample": [
+        "dicitur",
+        "vel",
+        "frutex",
+        "nascens",
+        "iuxta",
+        "conflnem",
+        "babilonie",
+        "cassia",
+        "lignea",
+        "vel",
+        "xillocassia",
+        "e",
+        "est",
+        "v",
+        "escorce",
+        "d",
+        "ung",
+        "petit",
+        "arbre",
+        "qui"
+      ],
+      "tokens": 24507,
+      "types": 6532
+    }
+  },
+  "med_ita": {
+    "bytes": 69981,
+    "file": "data/medieval_corpora/med_ita.txt",
+    "license": "Public Domain (Internet Archive / Wellcome Library)",
+    "name": "Medieval Italian Medical (Libro della cura delle malattie, 14th c. Florentine, ed. Manuzzi 1863)",
+    "sha256": "6d570e22057b9b54dee548be5b61c2c497f4c5937897a799e4e3d3d3e4e1dae9",
+    "sources": [
+      "https://archive.org/details/b3047064x"
+    ],
+    "stats": {
+      "H1_bits": 3.9658,
+      "H2_bits": 2.9898,
+      "mean_len": 4.6761,
+      "sample": [
+        "capitolo",
+        "primo",
+        "conservare",
+        "i",
+        "capelli",
+        "da",
+        "conservare",
+        "i",
+        "capelli",
+        "sono",
+        "molte",
+        "e",
+        "diverse",
+        "medicine",
+        "ma",
+        "generali",
+        "sono",
+        "queste",
+        "i",
+        "j"
+      ],
+      "tokens": 12329,
+      "types": 2174
+    }
+  },
+  "med_lat": {
+    "bytes": 142865,
+    "file": "data/medieval_corpora/med_lat.txt",
+    "license": "Public Domain (Internet Archive)",
+    "name": "Latin Medical Treatise (A. Cornelii Celsi De medicina libri octo, ed. 1891)",
+    "sha256": "e52582c25d029dc00f2a2303631a1762eb9f73156325271ac53a7ece25770028",
+    "sources": [
+      "https://archive.org/details/acorneliicelside00cels"
+    ],
+    "stats": {
+      "H1_bits": 4.0258,
+      "H2_bits": 3.1938,
+      "mean_len": 5.4806,
+      "sample": [
+        "ut",
+        "alimenta",
+        "sanis",
+        "corporibus",
+        "agricultura",
+        "sic",
+        "sanitatem",
+        "aegris",
+        "medicina",
+        "promittit",
+        "haec",
+        "nusquam",
+        "quidem",
+        "non",
+        "est",
+        "siquidem",
+        "etiam",
+        "imperitissimae",
+        "gentes",
+        "herbas"
+      ],
+      "tokens": 22045,
+      "types": 5766
+    }
+  }
+}
