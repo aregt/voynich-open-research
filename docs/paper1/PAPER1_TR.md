@@ -1,6 +1,6 @@
 # Voynich Elyazması (Beinecke MS 408) Üzerinde Ön-Kayıtlı, Sızıntısız Yapısal ve Çok-Dilli Sınırlar
 
-**Sürüm:** Makale I Taslağı (Bağımsız Denetimli `v5.1.0` – `v12.2.0` / `Exp00` – `Exp16` Sürümlerinin Bütünleşik Sentezi)  
+**Sürüm:** Makale I Final Sentezi (19 Bağımsız Denetimli Sürümün Bütünleşik Sentezi: `v5.1.0` – `v15.0.0` / `Exp00` – `Exp19`)  
 **Kod ve Kanıt Deposu:** `https://github.com/aregt/voynich-open-research`  
 **Canlı Paleografik Atlas:** `https://aregt.github.io/voynich-living-studio/`  
 **Tarih:** 21 Aralık 2026  
@@ -9,7 +9,7 @@
 
 ## Özet
 
-15. yüzyıla tarihlenen Voynich Elyazması (Beinecke MS 408) üzerine öne sürülen okuma ve çözümleme iddialarının büyük bölümü; kayıpsız harf muhasebesi, dengeli çok-dilli kontroller ve görülmemiş veri (`Validation`) sınaması uygulandığında çökmektedir. Bu çalışmada, kilitli `52` fiziksel folyo grubu (`31` Development, `10` Validation ve tüm sürümler boyunca **sıfır gövde erişimiyle** kapalı tutulan `11` Prospective Hold-out grubu — `1.126` `ZL3b` / `962` `v101` lokusu + `f116v`), iki aşamalı bayt-düzeyinde ayrıştırma izolasyonu, çapraz model ailesi bağımsız denetimleri ve deterministik seçici-çekimserlik karar belleği motoru (**BECDA**, kamusal HTTP `/v2` sözleşmesi + Record–Replay kanıt defterleri) altında yürütülen `16` mühürlü sürümü (`v5.1.0`–`v12.2.0`) sunuyoruz.
+15. yüzyıla tarihlenen Voynich Elyazması (Beinecke MS 408) üzerine öne sürülen okuma ve çözümleme iddialarının büyük bölümü; kayıpsız harf muhasebesi, dengeli çok-dilli kontroller, kalibreli pozitif kontrol eşikleri ve görülmemiş veri (`Validation`) sınaması uygulandığında çökmektedir. Bu çalışmada, kilitli `52` fiziksel folyo grubu (`31` Development, `10` Validation ve tüm sürümler boyunca **sıfır gövde erişimiyle** gelecek araştırmacılara bilimsel emanet olarak kapalı tutulan `11` Prospective Hold-out grubu — `1.126` `ZL3b` / `962` `v101` lokusu + `f116v`), iki aşamalı bayt-düzeyinde ayrıştırma izolasyonu, çapraz model ailesi bağımsız denetimleri ve deterministik seçici-çekimserlik karar belleği motoru (**BECDA**, kamusal HTTP `/v2` sözleşmesi + Record–Replay kanıt defterleri) altında tamamlanan `19` mühürlü sürümü (`v5.1.0`–`v15.0.0`) sunuyoruz.
 
 Bulgular iki ana eksende özetlenir:
 1. **Yaygın Çözümleme ve Üretim Ailelerinin Sıkı Kontrollerle Elenmesi (Tüm okuma iddialarında `H0` korundu):** Adli denetimler (`V5.1`–`V5.3`) sessiz harf kaybının benzersiz kelime biçimlerinin `%74,42`'sini çökerttiğini ve `33` elle eklenmiş sözlük kaydının çıkarılmasıyla anlamlılığın kaybolduğunu gösterdi. Bütçe-eşli `11` dilli sözlük testlerinde (`V6.2`), `14` tek-aşamalı (`V8.0`) ve `2`-aşamalı bileşik (`V8.2`) tarihsel kodlamada, sağ-marj satır-sonu kısaltmasında (`V8.3`), 15. yy Milano `VC`+nomenklatör şifresi ile Cappelli tıp stenosunda (`V11.1`), kör `LLaDA2.1-mini` çift yönlü dil modeli sözdizimi testinde (`V9.0` — karıştırılmış Voynich null eşlemesi 4 gerçek dil eşlemesinin tamamını `31/40` ile yendi), 7 dilde ünlü/ünsüz kutup kilitli yeniden bölümlenmiş hizalamada (`V12.0`) ve gerçek-şifre pozitif kontrollü `16` dilli "1-to-1 ötesi" laboratuvarında (abjad, BPE sıkıştırma, bölüm şablonu, CV/VC hece — gerçek homofonik şifreler `%20–29` tür düzeyinde çözülürken Voynich `%1–2`'de kaldı) **hiçbir tarihsel dil veya okunabilir çözümleme doğrulanmadı**. Aynı zamanda dil-dışı üreticiler (`Timm–Schinner` `0/4`; `Cardan` ızgaraları `G02`/`S03`) Voynich'in bitişik kelime kenar bağı (`ΔI_edge = +0,1887` bit Dev / `+0,1511` bit Val, `p = 0,005`) karşısında tamamen çöktü (`-0,004` bit, `p ≈ 0,995`), ve basit tekdüze verbose şifre (`1 harf → 2–3 glif`) düşük `H2` ile kısa kelime uzunluğunu birlikte açıklayamadı (`V12.2`).
@@ -25,7 +25,7 @@ Bulgular iki ana eksende özetlenir:
 
 ---
 
-## 2. Özet Sonuç Tablosu (`V5.1` – `V12.2`)
+## 2. Özet Sonuç Tablosu (`V5.1` – `V15.0`)
 
 | Sürüm | Deney | Temel Soru | Bağımsız Denetimli Sonuç |
 |---|---|---|---|
@@ -40,6 +40,9 @@ Bulgular iki ana eksende özetlenir:
 | `v12.0.0` | `Exp14` | Gözetimsiz yeniden bölümleme + V/C kutuplu hizalama (7 dil) | **`S1_PASS`:** `17` Dev kuralı Val `ΔI_edge`'yi **`%43,21`** düşürdü (`p = 0,005`), `qo-` bölmesi `-%102,55` bozdu; `0/22` V/C kutup okuması |
 | `v12.1.0` | `Exp15` | Bağlamsal sınır hakemi (**Canlı BECDA** vs. Açık Referans) | `T1`: `~%96` boşluk rastgele iç-kesim değil; Açık Ref `PARTIAL_CONTEXTUAL_PASS` (`-%52,3..-%56,4`); **Canlı BECDA** **`-%62,77`** (`B_full`, `p = 0,005`) & **`3,58x`** tanısal yerel-rota seçiciliği (`%96,47` çekimserlik) |
 | `v12.2.0` | `Exp16` | Uzunluk–entropi çelişkisi, eşleşmiş-K ek sinyali, tekrar bastırması | Dondurulmuş `BPE-14` Val `H2`'yi `3,095` bite çıkarıp uzunluğu `3,20` birime indirdi (`H12_2A_PARTIAL`); Dev `$H=2` `prefix2` `25/25` eşleşmiş-K rastgele bölmesini yendi (`H12_2B_PASS`); Val tekrar oranı `0,800–0,815` (`H12_2C_FAIL`) |
+| `v13.0.0` | `Exp17` | Kalibreli Cappelli (`Model A`) ve `scriptio continua` (`Model B`) — 4 tarihsel tıp derlemi | `PC-A 4/4` (`%79,0–%96,8`, `%23,3–%43,2` tip) ve `PC-B 3/3` (`%74,5–%80,7`); Voynich Val `0/6` (`%2,1–%8,5` Model A doğrulayıcı, `%1,2–%6,1` Model B keşifsel) — tüm `6/6` dil boş-modeli `BH q <= 0,015` ile geçmesine rağmen |
+| `v14.0.0` | `Exp18` | Kalibreli 3-konumlu çok-alfabeli (`Model P`) & `BPE-14` hece yazısı (`Model S`) | Ayrık `[%75..%100]` `PC-P 3/4` (`%99,95–%99,96`, `%41,8–%48,1` tip) ve `PC-S 4/4` (`%99,97–%100,0`, `%32,2–%48,1` tip); Voynich Val `0/4` kalibreli tıp dili (`%0,77–%2,90` Model P, `%0,73–%3,97` Model S) + `2` kalibresiz kontrol |
+| `v15.0.0` | `Exp19` | **Resmî Son Perde:** Durum-bağımlı dil-dışı / Naibbe 6-eksen bataryası & Semitik abjad | **İz 1:** Gerçek Val `ZL3b` `6/6`; 5 Dev üreteci en fazla `5/6` (`N04` yalnız `raw_H2 = 2,81`; `N01` `4/6` `H2 = 1,55`; Naibbe `N03` `4/6` düz Zipf `-0,672`). **İz 2:** İbranice (`K=22`) ve Arapça (`K=28`) `PC-H 2/2` (`%100,0` doğruluk, `%33,2–%38,8` tip); Voynich Val `0/4` (`%1,24–%2,30`) |
 
 ---
 

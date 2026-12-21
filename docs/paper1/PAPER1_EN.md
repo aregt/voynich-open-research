@@ -1,6 +1,6 @@
 # Preregistered, Leakage-Free Structural and Cross-Linguistic Constraints on the Voynich Manuscript (Beinecke MS 408)
 
-**Version:** Paper I Draft (Consolidating Audited Releases `v5.1.0` – `v12.2.0`, `Exp00` – `Exp16`)  
+**Version:** Paper I Final Synthesis (Consolidating All 19 Audited Releases `v5.1.0` – `v15.0.0`, `Exp00` – `Exp19`)  
 **Repository:** `https://github.com/aregt/voynich-open-research`  
 **Living Paleographic Companion:** `https://aregt.github.io/voynich-living-studio/`  
 **Date:** December 21, 2026  
@@ -9,7 +9,7 @@
 
 ## Abstract
 
-Claimed decipherments of the 15th-century Voynich Manuscript (Beinecke MS 408) routinely collapse when subjected to lossless transcription accounting, balanced multi-language controls, and out-of-sample evaluation. We report a 16-release (`v5.1.0`–`v12.2.0`), strictly preregistered, byte-reproducible computational investigation governed by a locked 52-group physical folio split (`31` Development, `10` Validation, and `11` sealed Prospective Hold-out groups — `1,126` `ZL3b` / `962` `v101` loci plus `f116v`, kept at **zero decoded accesses** throughout), two-stage byte-level parsing isolation, cross-family independent audits, and a deterministic selective-abstention decision-memory arbiter (**BECDA**, HTTP `/v2` with Record–Replay ledgers).
+Claimed decipherments of the 15th-century Voynich Manuscript (Beinecke MS 408) routinely collapse when subjected to lossless transcription accounting, balanced multi-language controls, calibrated positive-control benchmarks, and out-of-sample evaluation. We report a complete 19-release (`v5.1.0`–`v15.0.0`), strictly preregistered, byte-reproducible computational investigation governed by a locked 52-group physical folio split (`31` Development, `10` Validation, and `11` sealed Prospective Hold-out groups — `1,126` `ZL3b` / `962` `v101` loci plus `f116v`, kept permanently at **zero decoded accesses** as a scientific bequest for future researchers), two-stage byte-level parsing isolation, cross-family independent audits, and a deterministic selective-abstention decision-memory arbiter (**BECDA**, HTTP `/v2` with Record–Replay ledgers).
 
 Our results establish two complementary bodies of evidence:
 1. **Rigorous Falsification of Common Decipherment & Generation Families (`H0` retained across all reading claims):** Forensic auditing (`V5.1`–`V5.3`) exposed silent character loss collapsing `74.42%` of unique forms and manual-lexicon artifacts inflating hit rates to `48.74%`. Across budget-matched 11-language dictionary trials (`V6.2`), 14 single-stage (`V8.0`) and 2-stage compound (`V8.2`) historical encodings, scribal right-margin suspension (`V8.3`), 15th-century Milanese `VC`+nomenclator ciphers and Cappelli tachygraphy (`V11.1`), blind `LLaDA2.1-mini` bidirectional masked-LM syntax scoring (`V9.0`, where a shuffled-Voynich null mapping beat all four real-language mappings `31/40`), V/C polarity-constrained resegmented alignment across 7 languages (`V12.0`), and an exploratory 16-language beyond-1-to-1 battery (abjad, BPE compression, template alignment, CV/VC syllables with real-cipher positive controls recovering `20%–29%` of types vs. `1%–2%` on Voynich), **no historical language or readable decipherment survived controls**. Simultaneously, non-linguistic generators (`Timm–Schinner` self-citation `0/4`; `Cardan` grille `G02`/`S03`) collapsed completely (`ΔI_edge ≈ -0.004` bits, `p ≈ 0.995`) against Voynich's cross-word edge coupling (`+0.1887` bits Dev / `+0.1511` bits Val, `p = 0.005`), and uniform verbose encoding (`1` letter `→ 2–3` glyphs) failed to match Voynich's low `H2` and short word length simultaneously (`V12.2`).
@@ -26,7 +26,7 @@ Our results establish two complementary bodies of evidence:
 
 ---
 
-## 2. Consolidated Quantitative Results (`V5.1` – `V12.2`)
+## 2. Consolidated Quantitative Results (`V5.1` – `V15.0`)
 
 | Release | Experiment | Core Test | Headline Audited Outcome |
 |---|---|---|---|
@@ -41,6 +41,9 @@ Our results establish two complementary bodies of evidence:
 | `v12.0.0` | `Exp14` | Unsupervised resegmentation + V/C polarity (7 langs) | **`S1_PASS`:** `17` Dev-frozen rules cut Val `ΔI_edge` by **`43.21%`** (`p = 0.005`); `qo-` split worsened `-102.55%`; `0/22` V/C polarity lexical signal |
 | `v12.1.0` | `Exp15` | Contextual word-boundary arbiter (Live BECDA vs. Open Ref) | `T1`: `~96%` spaces distinct from random mid-word cuts; Open Ref `PARTIAL_CONTEXTUAL_PASS` (`-52.3%..-56.4%`); **Live BECDA** **`-62.77%`** (`B_full`, `p = 0.005`) & **`3.58x`** diagnostic native-route selectivity (`96.47%` abstention) |
 | `v12.2.0` | `Exp16` | Length–entropy contradiction, matched-K affix signal, repetition suppression | Frozen `BPE-14` lifted Val `H2` to `3.095` bits at `3.20` units/word (`H12_2A_PARTIAL`); Dev `$H=2` `prefix2` beat `25/25` matched-K random partitions (`5.36x` vs `4.51x`, `H12_2B_PASS`); Val repetition ratio `0.800–0.815` (`H12_2C_FAIL`) |
+| `v13.0.0` | `Exp17` | Calibrated Cappelli (`Model A`) & `scriptio continua` (`Model B`) over 4 historical medical corpora | `PC-A 4/4` (`79.0%–96.8%` acc, `23.3%–43.2%` types) & `PC-B 3/3` (`74.5%–80.7%`); unseen Voynich Val `0/6` (`2.1%–8.5%` Model A confirmatory; `1.2%–6.1%` Model B exploratory) despite all `6/6` beating random nulls (`BH q <= 0.015`) |
+| `v14.0.0` | `Exp18` | Calibrated 3-slot polyalphabetic (`Model P`) & `BPE-14` syllabary (`Model S`) | Disjoint `[75%..100%]` `PC-P 3/4` (`99.95%–99.96%` acc, `41.8%–48.1%` types) & `PC-S 4/4` (`99.97%–100.0%` acc, `32.2%–48.1%` types); unseen Voynich Val `0/4` calibrated medical languages (`0.77%–2.90%` Model P; `0.73%–3.97%` Model S) + `2` uncalibrated controls |
+| `v15.0.0` | `Exp19` | **Official Finale:** Stateful non-linguistic / Naibbe 6-axis battery & Semitic abjad | **Track 1:** Real Val `ZL3b` `6/6`; 5 Dev generators peaked at `5/6` (`N04` failed `raw_H2 = 2.81`; `N01` `4/6` `H2 = 1.55`; Naibbe `N03` `4/6` flat Zipf `-0.672`). **Track 2:** Hebrew (`K=22`) & Arabic (`K=28`) `PC-H 2/2` at `100.0%` acc (`33.2%–38.8%` types); Voynich Val `0/4` (`1.24%–2.30%`) |
 
 ---
 

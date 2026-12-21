@@ -9,17 +9,17 @@
 ## Project Status
 
 - **Phase 0 (Legacy V1–V5):** Historical ML/phonetic and lexicon-matching trials (`446/915` candidate hits on 3 folios), forensically audited and reproduced in `V5.1–V5.3`.
-- **Phase 1 (`V5.1 – V12.2`):**
-  - **16 sealed & independently audited tagged releases (`v5.1.0` → `v12.2.0`):** deterministic byte-identical reproduction, two-stage byte-level `Development → Validation` isolation, strict `Prospective Hold-out` protection (`11` physical folio groups, `1,126` `ZL3b` / `962` `v101` loci + `f116v`, **`0` decoded accesses across all releases**).
+- **Phase 1 (`V5.1 – V15.0`, Official Series Complete):**
+  - **19 sealed & independently audited tagged releases (`v5.1.0` → `v15.0.0`):** deterministic byte-identical reproduction, two-stage byte-level `Development → Validation` isolation, cross-family independent audits, and permanent `Prospective Hold-out` protection (`11` physical folio groups, `1,126` `ZL3b` / `962` `v101` loci + `f116v`, **`0` decoded accesses across all releases** — preserved untouched as a scientific bequest for future researchers).
   - **`V9.0` (`Exp09` — Blind `LLaDA2.1-mini` Syntax Coherence & BECDA Arbiter):** Merged to `main` (`H0` retained).
-  - **Paper I Draft (EN & TR):** [PAPER1_EN.md](docs/paper1/PAPER1_EN.md) · [PAPER1_TR.md](docs/paper1/PAPER1_TR.md)
+  - **Paper I Final Synthesis (EN & TR):** [PAPER1_EN.md](docs/paper1/PAPER1_EN.md) · [PAPER1_TR.md](docs/paper1/PAPER1_TR.md)
 - **Phase 2 (Live — Visual-Paleographic Workbench):** High-resolution Beinecke MS 408 study ([Voynich Living Manuscript Studio](https://aregt.github.io/voynich-living-studio/)) covering **5 Hand 2 folios** (`f33v`, `f34r`, `f75v`, `f77r`, `f81v`) and **70 pixel-verified observations** (`verified = 0`) with lossless PNG Deep Zoom tiles and bilingual `EN | TR` Markdown wikis.
 
-> **Scientific Honesty & Research Philosophy:** Across `V5.1–V9.0`, **no historical language or decipherment has been established (`H0` retained)**. Rather than searching blindly across an unbounded space, we intentionally anchored our work on a concrete Turkic / Proto-Turkic thesis as an evolutionary selection filter — recognizing that biased confirmation is scientifically invalid, yet concentrating resources on a single falsifiable claim ensures that if a real signal exists we catch it, and if not, transparently disproving our own perspective is itself a meaningful scientific gain. We publish all negative results, methodological traps, and genuine language-neutral structural discoveries so other researchers and AI agent teams do not repeat dead ends.
+> **Scientific Honesty & Tribute to Craft (`V5.1–V15.0`):** Across all 19 audited releases (`v5.1.0`–`v15.0.0`), **no historical language or readable decipherment has been established (`H0` retained)** — and we close the experimental decipherment series at `v15.0.0` with respect for the 15th-century creator's extraordinary structural craft, leaving the 11-group `Prospective Hold-out` sealed (`0` accesses) for future teams. Rather than searching blindly across an unbounded space, we initially anchored our work on a concrete Turkic / Proto-Turkic thesis as an evolutionary selection filter and then expanded systematically across classical/medieval European medical corpora, Semitic consonantal abjads, polyalphabetic ciphers, syllabaries, and stateful non-linguistic generators. We publish every negative result, calibrated falsification, methodological trap, and genuine language-neutral structural discovery openly so future researchers and AI agent teams can start from higher ground.
 
 ---
 
-## Key Findings Across Versions (`V5.1 – V9.0`)
+## Key Findings Across Versions (`V5.1 – V15.0`)
 
 | Release | Focus | Headline Finding | Report |
 |---|---|---|---|
@@ -40,6 +40,9 @@
 | **V12.0** | Orthographic resegmentation & V/C polarity alignment (`Exp14`, `v12.0.0` PASS WITH NOTES) | **`S1_PASS`:** `17` Dev-frozen edge-PMI rules cut Validation `ΔI_edge` by **`43.21%`** (`p = 0.005`), while splitting `qo-` worsened it `-102.55%`; `0/22` V/C polarity cells and `0/11` `R1_free` cells produced lexical decipherment | [V12.0 Report](docs/en/v12-0-resegment-polarity.md) |
 | **V12.1** | Contextual word-boundary arbiter: **Live BECDA** vs. Open Reference (`Exp15`, `v12.1.0` PASS WITH NOTES) | Both engines proved Voynich spaces are distinct from random mid-word cuts (`T1`, `~96%` `SEPARATE`); `OpenContextualArbiter` `PARTIAL_CONTEXTUAL_PASS` (`-52.3%..-56.4%`); **Live BECDA** (`100%` Record–Replay) reached **`-62.77%`** `ΔI_edge` at `B_full` and **`3.58x`** diagnostic native-route (`known_pattern`, `96.47%` abstention) selectivity | [V12.1 Report](docs/en/v12-1-becda-boundary-arbiter.md) |
 | **V12.2** | Length–entropy contradiction, matched-K affix signal & repetition suppression (`Exp16`, `v12.2.0` PASS WITH NOTES) | Frozen `BPE-14` lifted Validation `H2` to `3.095` bits while shrinking words to `3.20` units/word (vs `4.7–6.7` in 4 GREEN languages, making uniform verbose ciphers highly unlikely); Dev Hand 2 `prefix2` beat `25/25` matched-K random partitions (`5.36x` vs `4.51x`, `H12_2B_PASS`); Val repetition ratio `0.800–0.815` (`H12_2C_FAIL` vs `0.85` cutoff) | [V12.2 Report](docs/en/v12-2-structural-contradictions.md) |
+| **V13.0** | Calibrated classical/medieval medical Cappelli & `scriptio continua` (`Exp17`, `v13.0.0` Claude Audit `PASS WITH NOTES`) | `PC-A` passed `4/4` (`79.0%–96.8%` acc, `23.3%–43.2%` types) & `PC-B` `3/3` (`74.5%–80.7%`) on Celsus, 14th-c. Italian, MHG, and Salernitan corpora; unseen Voynich Val collapsed `0/6` (`2.1%–8.5%` Model A confirmatory; `1.2%–6.1%` Model B exploratory) despite beating random nulls at `BH q <= 0.015` | [V13.0 Report](docs/en/v13-0-calibrated-medieval-medical.md) |
+| **V14.0** | Calibrated 3-slot polyalphabetic (`Model P`) & `BPE-14` syllabary (`Model S`) (`Exp18`, `v14.0.0` Claude Audit `PASS WITH NOTES`) | Disjoint `[75%..100%]` positive controls passed `PC-P 3/4` (`99.95%–99.96%` acc, `41.8%–48.1%` types) & `PC-S 4/4` (`99.97%–100.0%` acc, `32.2%–48.1%` types); unseen Voynich Val collapsed `0/4` calibrated medical languages (`0.77%–2.90%` Model P; `0.73%–3.97%` Model S) + `2` uncalibrated controls | [V14.0 Report](docs/en/v14-0-polyalphabetic-and-syllabary.md) |
+| **V15.0** | **Official Finale:** Stateful non-linguistic / Naibbe 6-axis battery & Semitic abjad (`Exp19`, `v15.0.0` Claude Audit `PASS WITH NOTES`) | **Track 1:** Real Val `ZL3b` passed `6/6`; 5 Dev-fitted generators peaked at `5/6` (`N04_productive_stateful` failed only `raw_H2 = 2.81 > 2.35`; closed-table `N01` `4/6` `H2 = 1.55 < 1.95`; Naibbe `N03` `4/6` flat Zipf `-0.672`). **Track 2:** Biblical Hebrew (`K=22`) & Classical Arabic (`K=28`) `PC-H 2/2` at `100.0%` acc (`33.2%–38.8%` types); Voynich Val `0/4` (`1.24%–2.30%`) | [V15.0 Report](docs/en/v15-0-nonlinguistic-and-semitic.md) |
 
 ---
 
@@ -47,9 +50,9 @@
 
 - `FOR_AI_AGENTS.md` — structured onboarding map for AI agents and collaborative teams.
 - `src/voynich/` — modular Python research package (lossless segmentation, IVTFF/v101 parsers, HoldoutGuard, encoding catalog, optimization, blind LLaDA scorer, BECDA `/v2` client & replay ledger).
-- `experiments/` — reproducible experiment runners (`exp00` through `exp09`).
+- `experiments/` — reproducible experiment runners (`exp00` through `exp19`).
 - `results/` — published aggregate JSON/CSV results and BECDA run manifests (zero private data, zero files > 5 MB).
-- `hypotheses/` — preregistered protocols (`H6.1`–`H9.0` + `H7.0-amendment-f116v.md`).
+- `hypotheses/` — preregistered protocols (`H6.1`–`H15.0` + post-hoc audit amendments).
 - `docs/en/`, `docs/tr/`, `docs/decisions/`, `docs/adr/` — bilingual reports and architectural decisions.
 - `data/manifests/` — sanitized provenance, license manifests, and locked 52-group physical folio split (`split_locked.csv`).
 - `tests/` — unit, determinism, hold-out poisoning immunity, and public hygiene test suites.
