@@ -1,0 +1,871 @@
+{
+  "calibration": {
+    "pc_p_details": {
+      "med_deu": {
+        "hit_types_count": 152,
+        "pass": false,
+        "sample_decoded": [
+          "diu",
+          "smalg",
+          "hki",
+          "ailr",
+          "julkfrawnn",
+          "altmutz",
+          "gemeind",
+          "ailem",
+          "melsnden",
+          "aher",
+          "das",
+          "alber"
+        ],
+        "symbol_accuracy": 0.8132,
+        "token_hit_rate": 0.4765,
+        "top10_share": 0.446,
+        "total_types": 864,
+        "type_hit_rate": 0.1759
+      },
+      "med_fra_lat_circa": {
+        "hit_types_count": 404,
+        "pass": true,
+        "sample_decoded": [
+          "yel",
+          "fouorum",
+          "citri",
+          "lea",
+          "autres",
+          "preignent",
+          "le",
+          "jus",
+          "de",
+          "v",
+          "arbre",
+          "dea"
+        ],
+        "symbol_accuracy": 0.9996,
+        "token_hit_rate": 0.6815,
+        "top10_share": 0.2722,
+        "total_types": 966,
+        "type_hit_rate": 0.4182
+      },
+      "med_ita": {
+        "hit_types_count": 302,
+        "pass": true,
+        "sample_decoded": [
+          "e",
+          "f",
+          "usanza",
+          "lascia",
+          "sia",
+          "fatta",
+          "signora",
+          "della",
+          "vena",
+          "epatica",
+          "cioe",
+          "quella"
+        ],
+        "symbol_accuracy": 0.9996,
+        "token_hit_rate": 0.754,
+        "top10_share": 0.3422,
+        "total_types": 628,
+        "type_hit_rate": 0.4809
+      },
+      "med_lat": {
+        "hit_types_count": 427,
+        "pass": true,
+        "sample_decoded": [
+          "deinde",
+          "ubi",
+          "ea",
+          "parte",
+          "qua",
+          "exiguum",
+          "foramen",
+          "est",
+          "ore",
+          "spiritus",
+          "adductus",
+          "est"
+        ],
+        "symbol_accuracy": 0.9995,
+        "token_hit_rate": 0.691,
+        "top10_share": 0.2504,
+        "total_types": 975,
+        "type_hit_rate": 0.4379
+      }
+    },
+    "pc_p_ok": true,
+    "pc_p_passed": 3,
+    "pc_p_total": 4,
+    "pc_s_details": {
+      "med_deu": {
+        "hit_types_count": 278,
+        "mean_decoded_len": 4.3275,
+        "pass": true,
+        "sample_decoded": [
+          "diu",
+          "slang",
+          "hki",
+          "ainr",
+          "junkfrawcn",
+          "antlutz",
+          "geleich",
+          "ainem",
+          "menschen",
+          "aber",
+          "das",
+          "ander"
+        ],
+        "token_hit_rate": 0.681,
+        "top10_share": 0.3517,
+        "total_types": 864,
+        "type_hit_rate": 0.3218,
+        "unit_accuracy": 1.0,
+        "unit_inventory_size": 40
+      },
+      "med_fra_lat_circa": {
+        "hit_types_count": 404,
+        "mean_decoded_len": 4.724,
+        "pass": true,
+        "sample_decoded": [
+          "yel",
+          "fouorum",
+          "citri",
+          "lea",
+          "autres",
+          "preignent",
+          "le",
+          "jus",
+          "de",
+          "v",
+          "arbre",
+          "dea"
+        ],
+        "token_hit_rate": 0.6815,
+        "top10_share": 0.2722,
+        "total_types": 966,
+        "type_hit_rate": 0.4182,
+        "unit_accuracy": 1.0,
+        "unit_inventory_size": 40
+      },
+      "med_ita": {
+        "hit_types_count": 302,
+        "mean_decoded_len": 4.6385,
+        "pass": true,
+        "sample_decoded": [
+          "e",
+          "f",
+          "usanza",
+          "lascia",
+          "sia",
+          "fatta",
+          "signora",
+          "della",
+          "vena",
+          "epatica",
+          "cioe",
+          "quella"
+        ],
+        "token_hit_rate": 0.754,
+        "top10_share": 0.3422,
+        "total_types": 628,
+        "type_hit_rate": 0.4809,
+        "unit_accuracy": 0.9997,
+        "unit_inventory_size": 39
+      },
+      "med_lat": {
+        "hit_types_count": 427,
+        "mean_decoded_len": 5.328,
+        "pass": true,
+        "sample_decoded": [
+          "deinde",
+          "ubi",
+          "ea",
+          "parte",
+          "qua",
+          "exiguum",
+          "foramen",
+          "est",
+          "ore",
+          "spiritus",
+          "adductus",
+          "est"
+        ],
+        "token_hit_rate": 0.691,
+        "top10_share": 0.2504,
+        "total_types": 975,
+        "type_hit_rate": 0.4379,
+        "unit_accuracy": 1.0,
+        "unit_inventory_size": 39
+      }
+    },
+    "pc_s_ok": true,
+    "pc_s_passed": 4,
+    "pc_s_total": 4
+  },
+  "corpora_meta": {
+    "fin": {
+      "sha256": "23ff7e395d076bbde5e1d44800067ca6686e91fe4c1b68dc681b8f93a344d391",
+      "syllabary_units": 34,
+      "test_tokens": 1250,
+      "total_tokens": 5000,
+      "train_tokens": 3000
+    },
+    "med_deu": {
+      "sha256": "6a5d7948c137be2f21012324a8a8600613eada9a3fff79ab81abb056565d6bca",
+      "syllabary_units": 40,
+      "test_tokens": 2000,
+      "total_tokens": 18308,
+      "train_tokens": 10984
+    },
+    "med_fra_lat_circa": {
+      "sha256": "d1acd0cf70e84614c0b0e1f4f7745dfd2630b61b7fa2d2b0bb23c241b8311e46",
+      "syllabary_units": 40,
+      "test_tokens": 2000,
+      "total_tokens": 24507,
+      "train_tokens": 14704
+    },
+    "med_ita": {
+      "sha256": "6d570e22057b9b54dee548be5b61c2c497f4c5937897a799e4e3d3d3e4e1dae9",
+      "syllabary_units": 39,
+      "test_tokens": 2000,
+      "total_tokens": 12329,
+      "train_tokens": 7397
+    },
+    "med_lat": {
+      "sha256": "e52582c25d029dc00f2a2303631a1762eb9f73156325271ac53a7ece25770028",
+      "syllabary_units": 39,
+      "test_tokens": 2000,
+      "total_tokens": 22045,
+      "train_tokens": 13227
+    },
+    "tur": {
+      "sha256": "2dee1fd6cf24b932178a38333c14a18113f5d4ba5beeea186448bcab5e67073f",
+      "syllabary_units": 37,
+      "test_tokens": 1250,
+      "total_tokens": 5000,
+      "train_tokens": 3000
+    }
+  },
+  "decision": "H0_RETAINED_CALIBRATED_FALSIFICATION",
+  "experiment": "Exp18_V14_0_polyalphabetic_and_syllabary",
+  "metrics_csv_sha256": "21444b9e332876b7a5e290a81a53cee219f6d7d7cfb236803988f949bd673748",
+  "n_perm": 199,
+  "preregistration_sha256": "7020298166c12dda7048a4159044599801fbce28b46690b27741ed0179471826",
+  "seed": 20261227,
+  "stage1_development": {
+    "audit": {
+      "closed_loci_skipped": 1126,
+      "deferred_loci_skipped": 926,
+      "holdout_access": [],
+      "loci": 3332,
+      "outside_loci_skipped": 1,
+      "p_words": 22486,
+      "pages": 130,
+      "split": "Development"
+    },
+    "bpe14_stats": {
+      "H1": 4.7275,
+      "H2": 3.0384,
+      "mean_len": 3.0586,
+      "tokens": 22486,
+      "types": 4963
+    },
+    "dev_eval_p": {
+      "fin": {
+        "hit_types_count": 22,
+        "sample_decoded": [
+          "raoipi",
+          "tlat",
+          "on",
+          "ouamme",
+          "siet",
+          "siera",
+          "muirti",
+          "t",
+          "pen",
+          "siensa",
+          "sera",
+          "mlian"
+        ],
+        "token_hit_rate": 0.069,
+        "top10_share": 0.9736,
+        "total_types": 4961,
+        "type_hit_rate": 0.0044
+      },
+      "med_deu": {
+        "hit_types_count": 90,
+        "sample_decoded": [
+          "krtehe",
+          "murd",
+          "ft",
+          "farlls",
+          "wend",
+          "wensn",
+          "daesie",
+          "m",
+          "ent",
+          "wendon",
+          "wnsn",
+          "duert"
+        ],
+        "token_hit_rate": 0.1493,
+        "top10_share": 0.6144,
+        "total_types": 4957,
+        "type_hit_rate": 0.0182
+      },
+      "med_fra_lat_circa": {
+        "hit_types_count": 71,
+        "sample_decoded": [
+          "reanyi",
+          "oset",
+          "as",
+          "arella",
+          "init",
+          "inide",
+          "urndti",
+          "o",
+          "sis",
+          "iniuce",
+          "iide",
+          "usnes"
+        ],
+        "token_hit_rate": 0.1389,
+        "top10_share": 0.7317,
+        "total_types": 4962,
+        "type_hit_rate": 0.0143
+      },
+      "med_ita": {
+        "hit_types_count": 47,
+        "sample_decoded": [
+          "voanui",
+          "gror",
+          "el",
+          "egolla",
+          "iner",
+          "inedo",
+          "ugndti",
+          "g",
+          "sel",
+          "inesco",
+          "iedo",
+          "urnol"
+        ],
+        "token_hit_rate": 0.1147,
+        "top10_share": 0.8143,
+        "total_types": 4961,
+        "type_hit_rate": 0.0095
+      },
+      "med_lat": {
+        "hit_types_count": 40,
+        "sample_decoded": [
+          "teorga",
+          "etes",
+          "id",
+          "ilesst",
+          "cris",
+          "cride",
+          "plrdua",
+          "e",
+          "nid",
+          "crimne",
+          "cide",
+          "ptred"
+        ],
+        "token_hit_rate": 0.071,
+        "top10_share": 0.8848,
+        "total_types": 4960,
+        "type_hit_rate": 0.0081
+      },
+      "tur": {
+        "hit_types_count": 24,
+        "sample_decoded": [
+          "yaulez",
+          "brar",
+          "en",
+          "enadde",
+          "ilir",
+          "iliyi",
+          "onlykz",
+          "b",
+          "din",
+          "ilimsi",
+          "iiyi",
+          "orlan"
+        ],
+        "token_hit_rate": 0.0678,
+        "top10_share": 0.9495,
+        "total_types": 4961,
+        "type_hit_rate": 0.0048
+      }
+    },
+    "dev_eval_s": {
+      "fin": {
+        "hit_types_count": 23,
+        "mean_decoded_len": 4.2295,
+        "sample_decoded": [
+          "siulaja",
+          "aime",
+          "en",
+          "uyan",
+          "pa",
+          "piina",
+          "kyllinrja",
+          "a",
+          "iiin",
+          "pata",
+          "jaiina",
+          "killen"
+        ],
+        "token_hit_rate": 0.0473,
+        "top10_share": 0.9671,
+        "total_types": 4553,
+        "type_hit_rate": 0.0051
+      },
+      "med_deu": {
+        "hit_types_count": 116,
+        "mean_decoded_len": 3.8319,
+        "sample_decoded": [
+          "vinatst",
+          "tlan",
+          "e",
+          "insen",
+          "nu",
+          "nirt",
+          "deseirfst",
+          "t",
+          "lir",
+          "nuz",
+          "stirt",
+          "deleie"
+        ],
+        "token_hit_rate": 0.2365,
+        "top10_share": 0.5293,
+        "total_types": 4925,
+        "type_hit_rate": 0.0236
+      },
+      "med_fra_lat_circa": {
+        "hit_types_count": 92,
+        "mean_decoded_len": 4.069,
+        "sample_decoded": [
+          "lalecam",
+          "auis",
+          "o",
+          "leres",
+          "de",
+          "dita",
+          "frbtnm",
+          "a",
+          "uit",
+          "deet",
+          "mita",
+          "fubo"
+        ],
+        "token_hit_rate": 0.1881,
+        "top10_share": 0.5775,
+        "total_types": 4936,
+        "type_hit_rate": 0.0186
+      },
+      "med_ita": {
+        "hit_types_count": 62,
+        "mean_decoded_len": 4.0867,
+        "sample_decoded": [
+          "qatuec",
+          "emon",
+          "al",
+          "atga",
+          "pn",
+          "pioe",
+          "sigenoerc",
+          "e",
+          "mio",
+          "pnla",
+          "cioe",
+          "simenal"
+        ],
+        "token_hit_rate": 0.1595,
+        "top10_share": 0.7133,
+        "total_types": 4947,
+        "type_hit_rate": 0.0125
+      },
+      "med_lat": {
+        "hit_types_count": 69,
+        "mean_decoded_len": 3.9852,
+        "sample_decoded": [
+          "borsac",
+          "apem",
+          "it",
+          "orlum",
+          "que",
+          "quiusa",
+          "ultusrc",
+          "a",
+          "pius",
+          "queo",
+          "ciusa",
+          "uptit"
+        ],
+        "token_hit_rate": 0.1408,
+        "top10_share": 0.6529,
+        "total_types": 4948,
+        "type_hit_rate": 0.0139
+      },
+      "tur": {
+        "hit_types_count": 25,
+        "mean_decoded_len": 3.9426,
+        "sample_decoded": [
+          "fildic",
+          "inan",
+          "u",
+          "ilyir",
+          "kin",
+          "kari",
+          "yaygrlc",
+          "i",
+          "nar",
+          "kinde",
+          "cari",
+          "yangu"
+        ],
+        "token_hit_rate": 0.0948,
+        "top10_share": 0.9155,
+        "total_types": 4909,
+        "type_hit_rate": 0.0051
+      }
+    },
+    "frozen_stage1_sha256": "ffb1bf1534694ecf709db8d30f17622c660676602b7d50b30b8257a31fa43620",
+    "raw_stats": {
+      "H1": 3.8639,
+      "H2": 2.0261,
+      "mean_len": 4.965,
+      "tokens": 22486,
+      "types": 4963
+    }
+  },
+  "stage2_validation": {
+    "audit": {
+      "closed_loci_skipped": 1126,
+      "deferred_loci_skipped": 3332,
+      "holdout_access": [],
+      "loci": 926,
+      "outside_loci_skipped": 1,
+      "p_words": 5325,
+      "pages": 46,
+      "split": "Validation"
+    },
+    "bpe14_stats": {
+      "H1": 4.6778,
+      "H2": 3.095,
+      "mean_len": 3.1688,
+      "tokens": 5325,
+      "types": 2070
+    },
+    "model_p": {
+      "fin": {
+        "hit_types_count": 17,
+        "null_type_hit_mean": 0.0004,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "jpsno",
+          "miena",
+          "muien",
+          "eroita",
+          "s",
+          "sia",
+          "esamme",
+          "sara",
+          "sien",
+          "muia",
+          "epltta",
+          "miet"
+        ],
+        "token_hit_rate": 0.0496,
+        "top10_share": 0.9659,
+        "total_types": 2069,
+        "type_hit_rate": 0.0082
+      },
+      "med_deu": {
+        "hit_types_count": 60,
+        "null_type_hit_mean": 0.0073,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "ihodr",
+          "dendn",
+          "daent",
+          "sstein",
+          "w",
+          "wen",
+          "sorlls",
+          "wrsn",
+          "went",
+          "daen",
+          "shuiin",
+          "dend"
+        ],
+        "token_hit_rate": 0.1416,
+        "top10_share": 0.6233,
+        "total_types": 2070,
+        "type_hit_rate": 0.029
+      },
+      "med_fra_lat_circa": {
+        "hit_types_count": 52,
+        "null_type_hit_mean": 0.0077,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "cycuo",
+          "uniue",
+          "urnis",
+          "edante",
+          "i",
+          "ine",
+          "ecella",
+          "iede",
+          "inis",
+          "urne",
+          "eystte",
+          "unit"
+        ],
+        "token_hit_rate": 0.1606,
+        "top10_share": 0.7556,
+        "total_types": 2070,
+        "type_hit_rate": 0.0251
+      },
+      "med_ita": {
+        "hit_types_count": 36,
+        "null_type_hit_mean": 0.0054,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "mucse",
+          "uneso",
+          "ugnel",
+          "adanto",
+          "i",
+          "ino",
+          "acolla",
+          "iodo",
+          "inel",
+          "ugno",
+          "aurtto",
+          "uner"
+        ],
+        "token_hit_rate": 0.1367,
+        "top10_share": 0.8585,
+        "total_types": 2070,
+        "type_hit_rate": 0.0174
+      },
+      "med_lat": {
+        "hit_types_count": 29,
+        "null_type_hit_mean": 0.0035,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "mgnmo",
+          "prime",
+          "plrid",
+          "adorue",
+          "c",
+          "cre",
+          "anesst",
+          "cede",
+          "crid",
+          "plre",
+          "agtuue",
+          "pris"
+        ],
+        "token_hit_rate": 0.077,
+        "top10_share": 0.8659,
+        "total_types": 2070,
+        "type_hit_rate": 0.014
+      },
+      "tur": {
+        "hit_types_count": 16,
+        "null_type_hit_mean": 0.0018,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "hesma",
+          "olimi",
+          "onlin",
+          "ayulki",
+          "i",
+          "ili",
+          "asadde",
+          "iayi",
+          "ilin",
+          "onli",
+          "aerkki",
+          "olir"
+        ],
+        "token_hit_rate": 0.0885,
+        "top10_share": 0.9618,
+        "total_types": 2069,
+        "type_hit_rate": 0.0077
+      }
+    },
+    "model_s": {
+      "fin": {
+        "hit_types_count": 14,
+        "mean_decoded_len": 4.2573,
+        "null_type_hit_mean": 0.0032,
+        "p_value": 0.01,
+        "q_value": 0.01,
+        "sample_decoded": [
+          "yamoni",
+          "laa",
+          "kylliin",
+          "iinha",
+          "ja",
+          "pa",
+          "iman",
+          "jaena",
+          "piin",
+          "kylla",
+          "iaimaa",
+          "la"
+        ],
+        "token_hit_rate": 0.0469,
+        "top10_share": 0.984,
+        "total_types": 1927,
+        "type_hit_rate": 0.0073
+      },
+      "med_deu": {
+        "hit_types_count": 82,
+        "mean_decoded_len": 3.9392,
+        "null_type_hit_mean": 0.0163,
+        "p_value": 0.005,
+        "q_value": 0.006,
+        "sample_decoded": [
+          "stgdi",
+          "aut",
+          "deseiir",
+          "irunt",
+          "st",
+          "nt",
+          "igen",
+          "stet",
+          "nir",
+          "deseit",
+          "itlert",
+          "au"
+        ],
+        "token_hit_rate": 0.2381,
+        "top10_share": 0.571,
+        "total_types": 2064,
+        "type_hit_rate": 0.0397
+      },
+      "med_fra_lat_circa": {
+        "hit_types_count": 67,
+        "mean_decoded_len": 4.1033,
+        "null_type_hit_mean": 0.014,
+        "p_value": 0.005,
+        "q_value": 0.006,
+        "sample_decoded": [
+          "ralini",
+          "cea",
+          "frbit",
+          "itpa",
+          "m",
+          "da",
+          "iles",
+          "moa",
+          "dit",
+          "frba",
+          "iauona",
+          "ce"
+        ],
+        "token_hit_rate": 0.2116,
+        "top10_share": 0.6424,
+        "total_types": 2065,
+        "type_hit_rate": 0.0324
+      },
+      "med_ita": {
+        "hit_types_count": 46,
+        "mean_decoded_len": 4.0402,
+        "null_type_hit_mean": 0.0097,
+        "p_value": 0.005,
+        "q_value": 0.006,
+        "sample_decoded": [
+          "geddei",
+          "une",
+          "sigenio",
+          "iole",
+          "c",
+          "pe",
+          "ida",
+          "cale",
+          "pio",
+          "sigene",
+          "iemane",
+          "un"
+        ],
+        "token_hit_rate": 0.1628,
+        "top10_share": 0.7682,
+        "total_types": 2064,
+        "type_hit_rate": 0.0223
+      },
+      "med_lat": {
+        "hit_types_count": 59,
+        "mean_decoded_len": 4.0719,
+        "null_type_hit_mean": 0.0082,
+        "p_value": 0.005,
+        "q_value": 0.006,
+        "sample_decoded": [
+          "ladeti",
+          "sea",
+          "ultius",
+          "iusva",
+          "c",
+          "qua",
+          "idum",
+          "cita",
+          "quius",
+          "ulta",
+          "iapera",
+          "se"
+        ],
+        "token_hit_rate": 0.1536,
+        "top10_share": 0.7029,
+        "total_types": 2069,
+        "type_hit_rate": 0.0285
+      },
+      "tur": {
+        "hit_types_count": 20,
+        "mean_decoded_len": 3.9497,
+        "null_type_hit_mean": 0.0043,
+        "p_value": 0.005,
+        "q_value": 0.006,
+        "sample_decoded": [
+          "yibvea",
+          "dini",
+          "yaygar",
+          "arvi",
+          "c",
+          "ki",
+          "abir",
+          "cui",
+          "kar",
+          "yaygi",
+          "ainuri",
+          "din"
+        ],
+        "token_hit_rate": 0.1168,
+        "top10_share": 0.9309,
+        "total_types": 2052,
+        "type_hit_rate": 0.0097
+      }
+    },
+    "p_pass_langs": [],
+    "raw_stats": {
+      "H1": 3.8715,
+      "H2": 2.1425,
+      "mean_len": 4.9884,
+      "tokens": 5325,
+      "types": 2070
+    },
+    "s_pass_langs": []
+  }
+}
