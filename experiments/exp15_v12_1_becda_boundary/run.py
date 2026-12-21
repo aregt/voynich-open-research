@@ -515,6 +515,8 @@ def run_live_becda(
             tid = replay.doc["run"]["tenant"]
             if replay.doc["run"].get("freeze_sha256") != stage1["freeze_sha256"]:
                 raise ValueError(f"Ledger freeze_sha256 mismatch on {task_name}")
+            if replay.doc["run"].get("protocol_sha256") != PROTOCOL:
+                raise ValueError(f"Ledger protocol_sha256 mismatch on {task_name}")
             replay.health()
             st_before = replay.status(tid)
             if st_before.get("observations", -1) != 0:
@@ -550,6 +552,7 @@ def run_live_becda(
                 "ledger_head": replay.doc["head"],
                 "ledger_entries": replay.doc["entries"],
                 "manifest_sha256": _sha256_bytes(mpath.read_bytes()),
+                "ledger_protocol_sha256": replay.doc["run"].get("protocol_sha256"),
                 "replay_verified": True,
                 "status_before": {
                     "observations": st_before.get("observations"),
@@ -741,6 +744,7 @@ def run_live_becda(
             "ledger_head": replay.doc["head"],
             "ledger_entries": replay.doc["entries"],
             "manifest_sha256": _sha256_bytes(mpath.read_bytes()),
+            "ledger_protocol_sha256": replay.doc["run"].get("protocol_sha256"),
             "replay_verified": True,
             "status_before": {
                 "observations": st_before.get("observations"),

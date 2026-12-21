@@ -60,8 +60,8 @@
 
 | Task | Clean Tenant | Train Obs | Val Records | Real `ask_human` (Abst.) | Real `known_pattern` (`MERGE` / `SEPARATE`) | Shuf `known_pattern` (`MERGE` / `SEPARATE`) | Native Merge Selectivity | Replay Verified | Ledger SHA-256 |
 |---|---|---:|---:|---:|---|---|---:|---|---|
-| `T1_internal_split` | `v12-overnight-claude-lab01` | 8,000 | 9,410 | 4,546 (96.62%) | 159 (`16` / `143`) | 127 (`5` / `122`) | 3.20x | Yes (`0` errors) | `3c0609e8f33981e88fea12ea3f688b27cb7de7d5995e9faeff93f5eec53a4d5c` |
-| `T2_contextual_bond` | `v12-2-reading-arbiter-live02` | 4,629 | 9,410 | 4,539 (96.47%) | 166 (`86` / `80`) | 125 (`24` / `101`) | **3.58x** | Yes (`0` errors) | `5ab0d1fe53236a8bdbd812d62fdbaef45ff15310124d4a79ccb1f3c2ce42337b` |
+| `T1_internal_split` | `v12-1-t1-final01` | 8,000 | 9,410 | 4,546 (96.62%) | 159 (`16` / `143`) | 127 (`5` / `122`) | 3.20x | Yes (`0` errors) | `42b380385acc35a1080effa7edeb5df284d2f0a6979afd4b9dc39b094ecd7d71` |
+| `T2_contextual_bond` | `v12-1-t2-final01` | 4,629 | 9,410 | 4,539 (96.47%) | 166 (`86` / `80`) | 125 (`24` / `101`) | **3.58x** | Yes (`0` errors) | `f323b45a44a90c51fcb3c6ba0914f6a0bbbd1e3df3952f9e7a563118bf175e9c` |
 
 ---
 

@@ -92,10 +92,11 @@
         "succeeded": 8000
       },
       "ledger_entries": 5,
-      "ledger_filename": "v12_1_T1_internal_split_v12-overnight-claude-lab01.jsonl",
-      "ledger_head": "7736e183cd63154f7b80006b863e620c14e7f0f3f0bc6f3f988129c6827fe287",
-      "ledger_metrics_sha256": "480b41544e47a839ceaa238324c437b6cf55ac8fc9fef4135ddaad30deb97be6",
-      "ledger_sha256": "3c0609e8f33981e88fea12ea3f688b27cb7de7d5995e9faeff93f5eec53a4d5c",
+      "ledger_filename": "v12_1_T1_internal_split_v12-1-t1-final01.jsonl",
+      "ledger_head": "44a623578b82e37aba8feb050a182cc82184d64f37a7c9bf5de720bad3381ec1",
+      "ledger_metrics_sha256": "92354e466a4c5b9219e2aad21eea2c2bf48d7898f338f48bfbfa8b6d96de0c53",
+      "ledger_protocol_sha256": "07aef97d6d12d6a7767ec81b299d32b0f259ead443e5c9f0a540f3b082c9ff62",
+      "ledger_sha256": "42b380385acc35a1080effa7edeb5df284d2f0a6979afd4b9dc39b094ecd7d71",
       "ledger_tenant_metrics": {
         "abstained": 9124,
         "abstention_rate": 0.9696068,
@@ -109,7 +110,7 @@
         "route:known_pattern": 286,
         "scored": 0
       },
-      "manifest_sha256": "845081853881d0c9cfbcedfec9e47e3f418c2753adc7d68a221feda618dac9cc",
+      "manifest_sha256": "99bda5464f3424f3ef8ac700c8ef5e7637116d10c5cc169cba08678bdf2db898",
       "replay_verified": true,
       "status_after": {
         "alarm": false,
@@ -120,7 +121,7 @@
         "cold_start": true,
         "observations": 0
       },
-      "tenant": "v12-overnight-claude-lab01"
+      "tenant": "v12-1-t1-final01"
     },
     "T2_contextual_bond": {
       "engine_manifest": {
@@ -143,10 +144,11 @@
         "succeeded": 4629
       },
       "ledger_entries": 5,
-      "ledger_filename": "v12_1_T2_contextual_bond_v12-2-reading-arbiter-live02.jsonl",
-      "ledger_head": "78c6efc94600189ae47affbdfe780ca97e44922953f68985e85905fa431f3e2c",
-      "ledger_metrics_sha256": "1cd88e91ed4de1c71f6a9824934aa8a30e85137f6e020f399c1e8eeba796d28e",
-      "ledger_sha256": "5ab0d1fe53236a8bdbd812d62fdbaef45ff15310124d4a79ccb1f3c2ce42337b",
+      "ledger_filename": "v12_1_T2_contextual_bond_v12-1-t2-final01.jsonl",
+      "ledger_head": "de8bfc629cfe24042e721a126d5993f9b531868c8ff2f834328a976df438d479",
+      "ledger_metrics_sha256": "04405b0080b72bc48289a81cb375ea0f0eefb655d6ea4bede267c3d957c791f3",
+      "ledger_protocol_sha256": "07aef97d6d12d6a7767ec81b299d32b0f259ead443e5c9f0a540f3b082c9ff62",
+      "ledger_sha256": "f323b45a44a90c51fcb3c6ba0914f6a0bbbd1e3df3952f9e7a563118bf175e9c",
       "ledger_tenant_metrics": {
         "abstained": 9119,
         "abstention_rate": 0.96907545,
@@ -160,7 +162,7 @@
         "route:known_pattern": 291,
         "scored": 0
       },
-      "manifest_sha256": "4ed3be7cddd687b82b9a8730bd218346b448846f493d9202bf37298ec37efcf5",
+      "manifest_sha256": "dabbc3f1313f8a7748f44f79ccda8ce4e3742af871a671be519aff40e168fcb2",
       "replay_verified": true,
       "status_after": {
         "alarm": false,
@@ -171,7 +173,7 @@
         "cold_start": true,
         "observations": 0
       },
-      "tenant": "v12-2-reading-arbiter-live02"
+      "tenant": "v12-1-t2-final01"
     }
   },
   "mode": "live-becda",

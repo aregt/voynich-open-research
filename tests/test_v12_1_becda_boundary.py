@@ -209,6 +209,7 @@ class TestV121BecdaBoundaryArbiter(unittest.TestCase):
             self.assertTrue(lrec["engine_manifest"]["semantic_flag_checked"])
             self.assertEqual(len(lrec["ledger_sha256"]), 64)
             self.assertEqual(len(lrec["manifest_sha256"]), 64)
+            self.assertEqual(lrec["ledger_protocol_sha256"], exp15.PROTOCOL)
             self.assertNotIn("\\", lrec["ledger_filename"])
             self.assertNotIn("/", lrec["ledger_filename"])
 
