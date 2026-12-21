@@ -5,6 +5,9 @@
 - **Fixed seed & decision date:** `20261226`
 - **Data isolation:** Two-stage byte-level parsing (`HoldoutGuard` + `ivtff.parse`). Stage 1 decoded only `Development` (`31` physical groups, `2,646` `P`-layer lines, `22,496` tokens) and froze the `14`-step BPE merge table (`bpe14_sha256 = ed67076acb9072c4fbd7c24b55e3bb14737d1a72cd348a4eb88cd7a1d38db55c`) and V12.0 `R1_merge` rules (`17` rules, `r1_rules_sha256 = 9ac1c4fe91c7a43659c9ffaae15a5691470e88ea89566ee96a2398a562ff5ad2`, combined `freeze_sha256 = 100b5bf237deec17f4dea2d6464463ccd9664944b81a8f741fcd4ed099231e67`) while leaving `926` `Validation`, `1,126` `Prospective Hold-out`, and `1` `f116v` loci undecoded. Stage 2 decoded only `Validation` (`10` physical groups, `622` `P`-layer lines, `5,327` tokens, `4,705` adjacent pairs; `3,332` `Development`, `1,126` `Prospective Hold-out`, and `1` `f116v` loci skipped undecoded). `holdout_access = []`.
 - **Published artifacts:** [summary.json](../../results/v12_2_structural_contradictions/summary.json) and [metrics.csv](../../results/v12_2_structural_contradictions/metrics.csv) (`40` rows, canonical UTF-8 LF, `0` CRLF, SHA-256 `c9744ff0ecc7d362dbc8c26486cc3c3ff743f004c5b243cba805fddd798793c4`).
+- **Audit & Provenance Caveat (`VO-Audit-V12.2-Claude`, `PASS WITH NOTES`):**
+  - *P1-1 (Prior publication of raw Validation values):* Raw Validation `H2 = 2.1519` bits and `mean_len = 5.0133` were already published in `v12.0.0` (`docs/en/v12-0-resegment-polarity.md`) and `v12.1.0` prior to `H12.2`; therefore, clearing the raw `H2 <= 2.25` / `mean_len <= 5.50` bar is **not** a blind unseen confirmation. Only the **Stage-1 frozen `BPE-14` (`H2 = 3.0946`, `mean_len = 3.1962`)** measurement is newly evaluated on Validation (excluding the raw bar leaves the formal `H12_2A_PARTIAL` verdict unchanged).
+  - *P2-2 / P2-3 / P2-4 (Sensitivity & scope):* Under 5-replicate verbose simulations, exact pass counts are seed-sensitive (so simple uniform verbose encoding is *highly unlikely* rather than strictly impossible); under `H12.2-b`, the primary `PASS` holds strictly within **Development Hand 2** (`prefix2` remains robust under 300 independent random partitions, `p = 0.010`, while `suffix2` is borderline under uniform random partitions, `p = 0.51`, and neither exceeded random partitions on Validation Currier B).
 
 ---
 
@@ -89,16 +92,20 @@ Ordered 14 deterministic merges (`bpe14_sha256 = ed67076acb9072c4fbd7c24b55e3bb1
 | GREEN 4-lang mean | `fixed_8` (`val_template`) | — | — | — | — | — | **0.2180** (`0.2073`) | — | `3/4` pass |
 
 - **Formal Verdict:** **`H12_2C_FAIL`**.
-- **Interpretation:** On unseen Validation (`7/10` physical groups are Currier A Herbal, with lower baseline repetition rate `0.0055` than Development's `0.0103`), Voynich's observed-to-expected adjacent repetition ratio was `0.8001` (`R0_raw`) and `0.8149` (`R1_merge`). Neither shows statistically significant suppression (`p = 0.125–0.140`), and both remain above all `4/4` GREEN controls (including Finnish dialogue prose at `0.7666` / `0.7168`, where punctuation removal merges dialogue speaker turns and emphatic reduplications like *niin niin*). Nevertheless, falling `0.035–0.050` below the preregistered `>= 0.85` boundary (together with Finnish `0.7666 > 0.70`) falsifies the strict uniform `>= 0.85 vs <= 0.70` separation claim on unseen Validation.
+- **Interpretation:** On unseen Validation (`5/10` physical groups are purely Currier A Herbal, `58-65` is mixed, `26-31` is Currier B Herbal, and the `622` `P`-layer lines come from `9` groups because `71-72` contains no `P`-lines; baseline repetition rate `0.0055` vs. Development's `0.0103`), Voynich's observed-to-expected adjacent repetition ratio was `0.8001` (`R0_raw`) and `0.8149` (`R1_merge`). Neither shows statistically significant suppression (`p = 0.125–0.140`), and both remain above all `4/4` GREEN controls (including Finnish dialogue prose at `0.7666` / `0.7168`, where punctuation removal merges dialogue speaker turns and emphatic reduplications like *niin niin*). Nevertheless, falling `0.035–0.050` below the preregistered `>= 0.85` boundary (together with Finnish `0.7666 > 0.70`) falsifies the strict uniform `>= 0.85 vs <= 0.70` separation claim on unseen Validation.
 
 ---
 
 ## 4. Reproduction & Verification
 
 ```bash
-# Clean-clone deterministic reproduction (byte-identical across PYTHONHASHSEED 11 and 99)
+# 1. Fetch pinned GREEN inputs on a fresh clone (ZL3b + 4 prose corpora)
+python -B scripts/fetch_green_transcriptions.py
+python -B scripts/fetch_green_corpora.py
+
+# 2. Clean-clone deterministic reproduction (byte-identical across PYTHONHASHSEED 11 and 99)
 python -B experiments/exp16_v12_2_structural_contradictions/run.py
 
-# Verification suite
-python -B -m unittest tests/test_v12_2_structural_contradictions.py
+# 3. Verification suite
+python -B -m pytest tests/test_v12_2_structural_contradictions.py tests/test_v6_0_core.py -v
 ```

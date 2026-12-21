@@ -5,6 +5,9 @@
 - **Sabit tohum ve karar tarihi:** `20261226`
 - **Veri izolasyonu:** İki aşamalı bayt-düzeyinde ayrıştırma (`HoldoutGuard` + `ivtff.parse`). Aşama 1 yalnızca `Development` (`31` fiziksel grup, `2.646` `P`-katmanı satırı, `22.496` token) lokuslarını çözdü; `14` adımlık BPE birleştirme tablosunu (`bpe14_sha256 = ed67076acb9072c4fbd7c24b55e3bb14737d1a72cd348a4eb88cd7a1d38db55c`) ve V12.0 `R1_merge` kurallarını (`17` kural, `r1_rules_sha256 = 9ac1c4fe91c7a43659c9ffaae15a5691470e88ea89566ee96a2398a562ff5ad2`, birleşik `freeze_sha256 = 100b5bf237deec17f4dea2d6464463ccd9664944b81a8f741fcd4ed099231e67`) dondururken `926` `Validation`, `1.126` `Prospective Hold-out` ve `1` `f116v` lokusunu gövdesi çözülmeden atladı. Aşama 2 yalnızca `Validation` (`10` fiziksel grup, `622` `P`-katmanı satırı, `5.327` token, `4.705` bitişik çift; `3.332` `Development`, `1.126` `Prospective Hold-out` ve `1` `f116v` lokusu çözülmeden atlandı) lokuslarını çözdü. `holdout_access = []`.
 - **Yayımlanan çıktılar:** [summary.json](../../results/v12_2_structural_contradictions/summary.json) ve [metrics.csv](../../results/v12_2_structural_contradictions/metrics.csv) (`40` satır, kanonik UTF-8 LF, `0` CRLF, SHA-256 `c9744ff0ecc7d362dbc8c26486cc3c3ff743f004c5b243cba805fddd798793c4`).
+- **Denetim ve Provenans Şerhi (`VO-Audit-V12.2-Claude`, `PASS WITH NOTES`):**
+  - *P1-1 (Ham Validation değerlerinin önceki yayını):* Validation ham `H2 = 2,1519` bit ve `mean_len = 5,0133` değerleri `H12.2` ön-kaydından önce `v12.0.0` ve `v12.1.0` sürümlerinde yayımlanmıştı; dolayısıyla ham eşik geçişi kör bir doğrulama kanıtı değildir. Validation üzerinde yeni ölçülen doğrulayıcı bileşen yalnızca **Aşama 1 dondurulmuş `BPE-14` (`H2 = 3,0946`, `mean_len = 3,1962`)** testidir (ham eşik hariç tutulsa da resmi `H12_2A_PARTIAL` kararı değişmez).
+  - *P2-2 / P2-3 / P2-4 (Duyarlılık ve kapsam):* 5 tekrarlı verbose benzetimlerinde dil geçiş sayıları tohuma duyarlıdır (basit tekdüze verbose model "imkânsız" yerine "çok düşük olasılıklı" olarak yorumlanmalıdır); `H12.2-b` birincil `PASS` kararı yalnızca **Development El 2** ile sınırlıdır (bağımsız 300 rastgele bölümlemede `prefix2` sağlam `p = 0,010`, `suffix2` tekdüze rastgele bölümlemede sınırda `p = 0,51`; Validation Currier B'de ikisi de rastgelenin altındadır).
 
 ---
 
@@ -89,16 +92,20 @@ Deterministik 14 birleştirme (`bpe14_sha256 = ed67076acb9072c4fbd7c24b55e3bb147
 | GREEN 4-dil ort. | `fixed_8` (`val_template`) | — | — | — | — | — | **0,2180** (`0,2073`) | — | `3/4` geçti |
 
 - **Resmi Karar:** **`H12_2C_FAIL`**.
-- **Yorum:** Görülmemiş Validation setinde (`10` grubun `7`'si Currier A Bitkisel; taban tekrar oranı Development'taki `0,0103`'e karşılık `0,0055`), Voynich'in gözlenen/beklenen bitişik tekrar oranı `0,8001` (`R0_raw`) ve `0,8149` (`R1_merge`) çıktı. Her iki değer de istatistiksel olarak anlamlı bir bastırma göstermemekte (`p = 0,125–0,140`) ve `4/4` doğal dil kontrolünün tamamının üzerinde kalmaktadır (noktalama temizlenince konuşmacı/ikileme tekrarları içeren Fince diyalog metni `0,7666` / `0,7168` dahil). Ancak ön-kayıtlı `>= 0,85` alt sınırının `0,035–0,050` altında kalınması (ve Fince'nin `0,70` üstünde olması), görülmemiş Validation üzerinde kesin `>= 0,85 vs <= 0,70` ayrım iddiasını yanlışlamıştır.
+- **Yorum:** Görülmemiş Validation setinde (`10` fiziksel grubun `5`'i tamamen Currier A Bitkisel, `58-65` karışık, `26-31` Currier B Bitkisel olup `622` `P`-satırı `71-72` grubunda `P`-satırı bulunmadığından `9` gruptan gelir; taban tekrar oranı Development'taki `0,0103`'e karşılık `0,0055`), Voynich'in gözlenen/beklenen bitişik tekrar oranı `0,8001` (`R0_raw`) ve `0,8149` (`R1_merge`) çıktı. Her iki değer de istatistiksel olarak anlamlı bir bastırma göstermemekte (`p = 0,125–0,140`) ve `4/4` doğal dil kontrolünün tamamının üzerinde kalmaktadır (noktalama temizlenince konuşmacı/ikileme tekrarları içeren Fince diyalog metni `0,7666` / `0,7168` dahil). Ancak ön-kayıtlı `>= 0,85` alt sınırının `0,035–0,050` altında kalınması (ve Fince'nin `0,70` üstünde olması), görülmemiş Validation üzerinde kesin `>= 0,85 vs <= 0,70` ayrım iddiasını yanlışlamıştır.
 
 ---
 
 ## 4. Yeniden Üretim ve Doğrulama
 
 ```bash
-# Temiz-klon deterministik yeniden üretim (PYTHONHASHSEED 11 ve 99 bayt-özdeş)
+# 1. Temiz klonda sabitlenmiş GREEN girdileri indir (ZL3b + 4 düzyazı korpusu)
+python -B scripts/fetch_green_transcriptions.py
+python -B scripts/fetch_green_corpora.py
+
+# 2. Temiz-klon deterministik yeniden üretim (PYTHONHASHSEED 11 ve 99 bayt-özdeş)
 python -B experiments/exp16_v12_2_structural_contradictions/run.py
 
-# Doğrulama test paketi
-python -B -m unittest tests/test_v12_2_structural_contradictions.py
+# 3. Doğrulama test paketi
+python -B -m pytest tests/test_v12_2_structural_contradictions.py tests/test_v6_0_core.py -v
 ```
