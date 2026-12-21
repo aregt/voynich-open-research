@@ -1,25 +1,25 @@
 # V13.0 (`Exp17`) — Kalibreli Ölçek-Eşleşmeli Orta Çağ Tıp Şifre Çözümleme ve Yanlışlama Testi
 
 - **Dal / Tohum:** `v13.0-calibrated-medieval-medical` / `tohum = 20261224` (`199` dengeli çoklu-küme boş-model permütasyonu)
-- **Ön-Kayıt:** [H13.0-calibrated-medieval-medical.md](../../hypotheses/H13.0-calibrated-medieval-medical.md) (LF SHA-256: `e714e9209c34271b10a5b27bcee2e3c61a9a0b5653ce9f4811b18ab6027449bd`)
+- **Ön-Kayıt:** [H13.0-calibrated-medieval-medical.md](../../hypotheses/H13.0-calibrated-medieval-medical.md) (LF SHA-256: `e714e9209c34271b10a5b27bcee2e3c61a9a0b5653ce9f4811b18ab6027449bd`, Commit 1'den beri değişmedi) + denetim sonrası zeyil: [H13.0-amendment-p1.md](../../hypotheses/H13.0-amendment-p1.md)
 - **Aşama 1 Dondurulmuş Paket SHA-256:** `0c4c8f078125c50f` (tam özet: [summary.json](../../results/v13_0_calibrated_medical/summary.json))
 - **Veri Kilidi:** İki aşamalı bayt düzeyinde `Development` (`3.332` lokus, `stage1_deferred = 926`) -> görülmemiş `Validation` (`926` lokus, `stage2_deferred = 3.332`). `Prospective Hold-out` (`1.126` lokus) ve `f116v` (`1` lokus) gövdesi **hiç çözülmedi** (`holdout_access = []`).
 - **Ön-Kayıtlı Nihai Karar:** **`H0_RETAINED_CALIBRATED_FALSIFICATION`**
 
 ---
 
-## 1. Motivasyon ve Kamu Malı 1400'ler Dönemi Tıp Derlemleri
+## 1. Motivasyon ve Kamu Malı Tarihsel Tıp/Bitki Derlemleri
 
-`V12.2`, Voynich `ZL3b` metnini 14 BPE birleştirmesiyle (`BPE-14`, 33 sembol) sıkıştırmanın doğal dil koşullu entropisini (`Validation H2 = 3,095` bit) geri getirdiğini, ancak ortalama kelime uzunluğunu **`3,20` birim/kelime** düzeyine indirdiğini göstermişti (kısaltmasız modern/klasik dillerde `4,72-6,74` harf/kelime).
+`V12.2`, Voynich `ZL3b` metnini 14 BPE birleştirmesiyle (`BPE-14`, `ZL3b` üzerinde `37–39` özgün sembol) sıkıştırmanın doğal dil koşullu entropisini (`Validation H2 = 3,095` bit) geri getirdiğini, ancak ortalama kelime uzunluğunu **`3,20` birim/kelime** düzeyine indirdiğini göstermişti (kısaltmasız modern/klasik dillerde `4,72-6,74` harf/kelime).
 
-`V13.0`, bu ölçek uyuşmazlığını **dört gerçek Kamu Malı Orta Çağ tıp/bitki derlemi** ([data/medieval_corpora/manifest.json](../../data/medieval_corpora/manifest.json)) ve GREEN `tur`/`fin` kontrolleriyle doğrudan sınar:
+`V13.0`, bu ölçek uyuşmazlığını **dört gerçek Kamu Malı klasik ve Orta Çağ tıp/bitki derlemi** ([data/medieval_corpora/manifest.json](../../data/medieval_corpora/manifest.json)) ve GREEN `tur`/`fin` kontrolleriyle doğrudan sınar:
 
 | Derlem | Tarihsel Kaynak (Kamu Malı) | Ham Token | Ham `mean_len` | Cappelli `mean_len` | Cappelli `H2` (bit) |
 |---|---|---:|---:|---:|---:|
-| `med_lat` | Celsus, *De medicina libri octo* (1891) | 22.045 | 5,481 | **3,261** | 3,578 |
-| `med_ita` | *Libro della cura delle malattie* (14. yy Floransa, 1863) | 12.329 | 4,676 | **3,009** | 3,421 |
+| `med_lat` | Celsus, *De medicina libri octo* (MS 1. yy Klasik Latince, 1891 basımı) | 22.045 | 5,481 | **3,261** | 3,578 |
+| `med_ita` | *Libro della cura delle malattie* (14. yy Floransa İtalyancası, 1863) | 12.329 | 4,676 | **3,009** | 3,421 |
 | `med_deu` | Konrad von Megenberg, *Das Buch der Natur: Von den Kräutern* (14. yy Orta Yüksek Almanca, 1861) | 18.308 | 4,213 | **2,763** | 3,594 |
-| `med_fra_lat_circa` | Salerno *Circa Instans* (Orta Çağ Latince + Eski Fransızca, 1886) | 24.507 | 4,793 | **3,007** | 3,636 |
+| `med_fra_lat_circa` | Salerno *Circa Instans* (12–14. yy Orta Çağ Latince + Eski Fransızca geleneği, 1886) | 24.507 | 4,793 | **3,007** | 3,636 |
 | `tur` | GREEN Türkçe kontrolü | 5.000 | 6,770 | 3,879 | 3,542 |
 | `fin` | GREEN Fince kontrolü | 5.000 | 6,148 | 3,544 | 3,495 |
 
@@ -39,7 +39,7 @@ Harf çökmesini önleyen **dengeli 33-sembollü çözücü** (`26` harfin tamam
 | `PC_B_scriptio_continua33` | `med_ita` | **0,8066** | — | — | — | 0,1898 | **PASS** |
 | `PC_B_scriptio_continua33` | `med_deu` | **0,7826** | — | — | — | 0,1427 | **PASS** |
 
-*Kalibrasyon notu:* `PC_B` gerçek boşluksuz şifrelerde `%74,5-%80,7` sembol doğruluğu ve `%11,3-%19,0` uzunluk `>=4` akış kapsaması verdi (`H13.0` resmî eşiği `0,35`). Hem resmî eşik (`0,35`) hem deneysel `PC_B` bandı (`0,113-0,190`) şeffafça raporlanmıştır; Voynich her ikisinin de çok altındadır.
+*Kalibrasyon ve Kapsam Notları (bkz. [H13.0-amendment-p1.md](../../hypotheses/H13.0-amendment-p1.md)):* (1) Pozitif kontroller `33` homofonik sembol kullanırken, `ZL3b` `BPE-14` fiilen `37–39` özgün sembol üretmektedir (her ikisi de `max_per_letter = 2` altında `26` harfin tamamını kapsar). (2) `PC_B` gerçek boşluksuz şifrelerde `%74,5–%80,7` sembol doğruluğu ve `%11,3–%19,0` uzunluk `>=4` akış kapsaması vermiştir; dolayısıyla `H13.0`'daki `0,35` Model B eşiği kalibresiz kalmış olup üç gerçek kontrol de bu eşiği geçemez. Bu nedenle Model B sonucu **keşifseldir** (Voynich'in `%1,2–%6,1` değeri deneysel `PC_B` bandının da `2–10` kat altındadır); birincil kalibreli yanlışlama kanıtı **Model A**'dan gelir. (3) Commit 1 öncesi Development kalibrasyonunda `PC_B med_lat` `0,5734` almış, aynı 2.500-tokenlik test dilimleri kullanılmış ve ayrıca keşifsel bir `BPE-6` (`<= 26` sembol) denemesi (`%1,3–%6,3` tip isabeti) yapılmıştır.
 
 ---
 

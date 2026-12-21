@@ -1,25 +1,25 @@
 # V13.0 (`Exp17`) — Calibrated Scale-Matched Medieval Medical Decipherment & Falsification Test
 
 - **Branch / Seed:** `v13.0-calibrated-medieval-medical` / `seed = 20261224` (`199` balanced-multiset null permutations)
-- **Preregistration:** [H13.0-calibrated-medieval-medical.md](../../hypotheses/H13.0-calibrated-medieval-medical.md) (LF SHA-256: `e714e9209c34271b10a5b27bcee2e3c61a9a0b5653ce9f4811b18ab6027449bd`)
+- **Preregistration:** [H13.0-calibrated-medieval-medical.md](../../hypotheses/H13.0-calibrated-medieval-medical.md) (LF SHA-256: `e714e9209c34271b10a5b27bcee2e3c61a9a0b5653ce9f4811b18ab6027449bd`, untouched since Commit 1) + post-hoc audit disclosures in [H13.0-amendment-p1.md](../../hypotheses/H13.0-amendment-p1.md)
 - **Stage-1 Frozen Bundle SHA-256:** `0c4c8f078125c50f` (full hash in [summary.json](../../results/v13_0_calibrated_medical/summary.json))
 - **Data Lock:** Strictly two-stage byte-level `Development` (`3,332` loci, `stage1_deferred = 926`) -> unseen `Validation` (`926` loci, `stage2_deferred = 3,332`). `Prospective Hold-out` (`1,126` loci) and `f116v` (`1` locus) were never decoded (`holdout_access = []`).
 - **Pre-Registered Decision:** **`H0_RETAINED_CALIBRATED_FALSIFICATION`**
 
 ---
 
-## 1. Motivation & Public Domain 1400s Medieval Medical Corpora
+## 1. Motivation & Public Domain Historical Medical/Herbal Corpora
 
-`V12.2` showed that compressing Voynich `ZL3b` with 14 BPE merges (`BPE-14`, 33 symbols) restores natural character conditional entropy (`H2 = 3.095` bits on Validation) but shrinks mean word length to `3.20` units/word — far below unabbreviated modern/classical languages (`4.72-6.74` letters/word).
+`V12.2` showed that compressing Voynich `ZL3b` with 14 BPE merges (`BPE-14`, yielding `37–39` distinct symbols in `ZL3b`) restores natural character conditional entropy (`H2 = 3.095` bits on Validation) but shrinks mean word length to `3.20` units/word — far below unabbreviated modern/classical languages (`4.72-6.74` letters/word).
 
-`V13.0` resolves this scale mismatch using **four genuine Public Domain historical medical/herbal corpora** (pinned with SHA-256 in [data/medieval_corpora/manifest.json](../../data/medieval_corpora/manifest.json)) alongside GREEN `tur` and `fin` controls:
+`V13.0` resolves this scale mismatch using **four genuine Public Domain classical and medieval medical/herbal corpora** (pinned with SHA-256 in [data/medieval_corpora/manifest.json](../../data/medieval_corpora/manifest.json)) alongside GREEN `tur` and `fin` controls:
 
 | Corpus | Historical Source (Public Domain) | Raw Tokens | Raw `mean_len` | Cappelli `mean_len` | Cappelli `H2` (bits) |
 |---|---|---:|---:|---:|---:|
-| `med_lat` | Celsus, *De medicina libri octo* (1891) | 22,045 | 5.481 | **3.261** | 3.578 |
+| `med_lat` | Celsus, *De medicina libri octo* (1st c. CE Classical Latin, ed. 1891) | 22,045 | 5.481 | **3.261** | 3.578 |
 | `med_ita` | *Libro della cura delle malattie* (14th c. Florentine, ed. 1863) | 12,329 | 4.676 | **3.009** | 3.421 |
 | `med_deu` | Konrad von Megenberg, *Das Buch der Natur: Von den Kräutern* (14th c. MHG, ed. 1861) | 18,308 | 4.213 | **2.763** | 3.594 |
-| `med_fra_lat_circa` | Salernitan *Circa Instans* (Medieval Latin + Old French, ed. 1886) | 24,507 | 4.793 | **3.007** | 3.636 |
+| `med_fra_lat_circa` | Salernitan *Circa Instans* (12th–14th c. Medieval Latin + Old French, ed. 1886) | 24,507 | 4.793 | **3.007** | 3.636 |
 | `tur` | GREEN Turkish control | 5,000 | 6.770 | 3.879 | 3.542 |
 | `fin` | GREEN Finnish control | 5,000 | 6.148 | 3.544 | 3.495 |
 
@@ -39,7 +39,7 @@ Using a **non-collapsing surjective/balanced 33-symbol solver** (all `26` letter
 | `PC_B_scriptio_continua33` | `med_ita` | **0.8066** | — | — | — | 0.1898 | **PASS** |
 | `PC_B_scriptio_continua33` | `med_deu` | **0.7826** | — | — | — | 0.1427 | **PASS** |
 
-*Calibration note:* In `PC_B`, real 33-symbol space-free ciphers achieved `74.5%-80.7%` symbol accuracy and `11.3%-19.0%` greedy length-`>=4` stream word coverage (whereas the preregistered `H13.0` formal threshold for Model B was `0.35`). We report both the formal threshold (`0.35`) and the empirical `PC_B` band (`0.113-0.190`); Voynich falls far below both.
+*Calibration & Scope Notes (see [H13.0-amendment-p1.md](../../hypotheses/H13.0-amendment-p1.md)):* (1) Positive controls used `33` homophonic symbols, while Voynich `ZL3b` `BPE-14` yields `37–39` distinct symbols (both map surjectively onto all `26` letters under `max_per_letter = 2`). (2) In `PC_B`, real 33-symbol space-free ciphers achieved `74.5%–80.7%` symbol accuracy and `11.3%–19.0%` greedy length-`>=4` stream word coverage — meaning the preregistered `0.35` Model B threshold was uncalibrated and all three genuine controls would fail it. Consequently, Model B's `0/6` result on `>= 0.35` is **exploratory** (though Voynich `1.2%–6.1%` still falls `2x–10x` below the empirical `PC_B` band `11.3%–19.0%`), whereas **Model A** provides the primary calibrated falsification. (3) Prior Development-only calibration before Commit 1 scored `0.5734` on `PC_B med_lat`, reused the same 2,500-token held-out corpus slices, and included an exploratory `BPE-6` (`<= 26` symbols) Development probe (`1.3%–6.3%` type hit).
 
 ---
 
