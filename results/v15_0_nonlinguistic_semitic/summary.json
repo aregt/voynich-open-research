@@ -1,0 +1,334 @@
+{
+  "calibration_pc_h": {
+    "details": {
+      "ara_abjad": {
+        "hit_types_count": 364,
+        "pass": true,
+        "sample_decoded": [
+          "wglmk",
+          "ma",
+          "lm",
+          "tkn",
+          "tglm",
+          "wkan",
+          "fDl",
+          "allh",
+          "glyk",
+          "gZyma",
+          "la",
+          "cyr"
+        ],
+        "symbol_accuracy": 1.0,
+        "token_hit_rate": 0.643,
+        "top10_share": 0.2823,
+        "total_types": 939,
+        "type_hit_rate": 0.3876
+      },
+      "heb_abjad": {
+        "hit_types_count": 294,
+        "pass": true,
+        "sample_decoded": [
+          "at",
+          "eynyh",
+          "wtra",
+          "at",
+          "ycxq",
+          "wtpl",
+          "mel",
+          "hgml",
+          "wtamr",
+          "al",
+          "hebd",
+          "my"
+        ],
+        "symbol_accuracy": 1.0,
+        "token_hit_rate": 0.5945,
+        "top10_share": 0.2742,
+        "total_types": 885,
+        "type_hit_rate": 0.3322
+      }
+    },
+    "ok": true,
+    "passed": 2,
+    "total": 2
+  },
+  "experiment": "Exp19_V15_0_nonlinguistic_and_semitic",
+  "metrics_csv_sha256": "5492f06c20e2141dbb292c2caa610e37d8ce54e0c67410c6c8590994b4793d0c",
+  "n_perm": 199,
+  "preregistration_sha256": "32e2a22782350b1242edbe7efb0e7a2e9f6b8e0eb9c652701a1593ac15976982",
+  "seed": 20261228,
+  "semitic_meta": {
+    "ara_abjad": {
+      "alphabet_size": 28,
+      "sha256": "0293ec743c97acc93191fa76aca88e452377b5dc37a8d03c713fde2aae2492c8",
+      "test_tokens": 2000,
+      "total_tokens": 16257,
+      "train_tokens": 9754
+    },
+    "heb_abjad": {
+      "alphabet_size": 22,
+      "sha256": "3332d2542bf9e105c46744e46d3320a6f1c8900577f99177384d8b8c5328cd56",
+      "test_tokens": 2000,
+      "total_tokens": 11696,
+      "train_tokens": 7017
+    }
+  },
+  "stage1_development": {
+    "audit": {
+      "closed_loci_skipped": 1126,
+      "deferred_loci_skipped": 926,
+      "holdout_access": [],
+      "loci": 3332,
+      "outside_loci_skipped": 1,
+      "p_lines": 2623,
+      "p_words": 22486,
+      "pages": 130,
+      "split": "Development"
+    },
+    "dev_ord_viol": 0.2451,
+    "frozen_stage1_sha256": "5419a7307cbf21feb6d5c6cdd744b53480e1e4a6b58bc22404ac1ccb3ae9db5c"
+  },
+  "stage2_validation": {
+    "track1_6axis": {
+      "N00_stateless_grille": {
+        "OrdViol": 0.2069,
+        "axes": {
+          "A1_raw_len_H2": false,
+          "A2_bpe14_len_H2": false,
+          "A3_ord_viol": true,
+          "A4_delta_I_edge": false,
+          "A5_line_end_mg": false,
+          "A6_zipf": true
+        },
+        "bpe_H2": 2.1644,
+        "bpe_len": 2.4519,
+        "delta_I_edge": 0.0005,
+        "line_end_mg_pp": 0.38,
+        "p_delta_I_edge": 0.4,
+        "p_line_end_mg": 0.285,
+        "passed_axes": 2,
+        "raw_H2": 1.506,
+        "raw_len": 4.5575,
+        "zipf": -1.0581
+      },
+      "N01_stateful_grille": {
+        "OrdViol": 0.2028,
+        "axes": {
+          "A1_raw_len_H2": false,
+          "A2_bpe14_len_H2": false,
+          "A3_ord_viol": true,
+          "A4_delta_I_edge": true,
+          "A5_line_end_mg": true,
+          "A6_zipf": true
+        },
+        "bpe_H2": 2.2494,
+        "bpe_len": 2.497,
+        "delta_I_edge": 0.1021,
+        "line_end_mg_pp": 13.33,
+        "p_delta_I_edge": 0.005,
+        "p_line_end_mg": 0.005,
+        "passed_axes": 4,
+        "raw_H2": 1.5522,
+        "raw_len": 4.5259,
+        "zipf": -1.0423
+      },
+      "N02_naibbe_lat": {
+        "OrdViol": 0.2418,
+        "axes": {
+          "A1_raw_len_H2": false,
+          "A2_bpe14_len_H2": false,
+          "A3_ord_viol": true,
+          "A4_delta_I_edge": false,
+          "A5_line_end_mg": true,
+          "A6_zipf": false
+        },
+        "bpe_H2": 2.7073,
+        "bpe_len": 3.0577,
+        "delta_I_edge": 0.0008,
+        "line_end_mg_pp": 12.09,
+        "p_delta_I_edge": 0.365,
+        "p_line_end_mg": 0.005,
+        "passed_axes": 2,
+        "raw_H2": 1.9471,
+        "raw_len": 4.8191,
+        "zipf": -0.4503
+      },
+      "N03_naibbe_edge_lat": {
+        "OrdViol": 0.2343,
+        "axes": {
+          "A1_raw_len_H2": true,
+          "A2_bpe14_len_H2": false,
+          "A3_ord_viol": true,
+          "A4_delta_I_edge": true,
+          "A5_line_end_mg": true,
+          "A6_zipf": false
+        },
+        "bpe_H2": 2.6477,
+        "bpe_len": 3.1381,
+        "delta_I_edge": 0.2084,
+        "line_end_mg_pp": 9.85,
+        "p_delta_I_edge": 0.005,
+        "p_line_end_mg": 0.005,
+        "passed_axes": 4,
+        "raw_H2": 2.0005,
+        "raw_len": 4.9729,
+        "zipf": -0.6723
+      },
+      "N04_productive_stateful": {
+        "OrdViol": 0.227,
+        "axes": {
+          "A1_raw_len_H2": false,
+          "A2_bpe14_len_H2": true,
+          "A3_ord_viol": true,
+          "A4_delta_I_edge": true,
+          "A5_line_end_mg": true,
+          "A6_zipf": true
+        },
+        "bpe_H2": 3.5732,
+        "bpe_len": 3.3692,
+        "delta_I_edge": 0.1231,
+        "line_end_mg_pp": 13.69,
+        "p_delta_I_edge": 0.005,
+        "p_line_end_mg": 0.005,
+        "passed_axes": 5,
+        "raw_H2": 2.8074,
+        "raw_len": 4.6291,
+        "zipf": -0.7611
+      },
+      "REAL_ZL3b_Val": {
+        "OrdViol": 0.2675,
+        "axes": {
+          "A1_raw_len_H2": true,
+          "A2_bpe14_len_H2": true,
+          "A3_ord_viol": true,
+          "A4_delta_I_edge": true,
+          "A5_line_end_mg": true,
+          "A6_zipf": true
+        },
+        "bpe_H2": 3.0949,
+        "bpe_len": 3.1676,
+        "delta_I_edge": 0.1446,
+        "line_end_mg_pp": 14.7,
+        "p_delta_I_edge": 0.005,
+        "p_line_end_mg": 0.005,
+        "passed_axes": 6,
+        "raw_H2": 2.1422,
+        "raw_len": 4.9868,
+        "zipf": -0.8415
+      }
+    },
+    "track2_semitic": {
+      "BPE6:ara_abjad": {
+        "hit_types_count": 32,
+        "null_type_hit_mean": 0.0039,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "smfDa",
+          "wym",
+          "xslan",
+          "anwtm",
+          "a",
+          "alm",
+          "afrjh",
+          "agnm",
+          "alan",
+          "xslm",
+          "amkvm",
+          "wy"
+        ],
+        "token_hit_rate": 0.0642,
+        "top10_share": 0.8129,
+        "total_types": 2040,
+        "type_hit_rate": 0.0157
+      },
+      "BPE6:heb_abjad": {
+        "hit_types_count": 41,
+        "null_type_hit_mean": 0.009,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "wmary",
+          "amm",
+          "gwyyh",
+          "yhatm",
+          "h",
+          "hym",
+          "yalxr",
+          "hfhm",
+          "hyyh",
+          "gwym",
+          "ymwdm",
+          "am"
+        ],
+        "token_hit_rate": 0.1446,
+        "top10_share": 0.7584,
+        "total_types": 1784,
+        "type_hit_rate": 0.023
+      },
+      "RAW:ara_abjad": {
+        "hit_types_count": 29,
+        "null_type_hit_mean": 0.0014,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "whbny",
+          "alynh",
+          "awlym",
+          "ymaldh",
+          "g",
+          "glh",
+          "ybkttr",
+          "gkmh",
+          "glym",
+          "awlh",
+          "yhqddh",
+          "alyn"
+        ],
+        "token_hit_rate": 0.0761,
+        "top10_share": 0.8691,
+        "total_types": 2070,
+        "type_hit_rate": 0.014
+      },
+      "RAW:heb_abjad": {
+        "hit_types_count": 24,
+        "null_type_hit_mean": 0.0038,
+        "p_value": 0.005,
+        "q_value": 0.005,
+        "sample_decoded": [
+          "fhbny",
+          "alynh",
+          "aflyt",
+          "ytaldh",
+          "k",
+          "klh",
+          "ybymmr",
+          "kyth",
+          "klyt",
+          "aflh",
+          "yhwddh",
+          "alyn"
+        ],
+        "token_hit_rate": 0.0471,
+        "top10_share": 0.9124,
+        "total_types": 1928,
+        "type_hit_rate": 0.0124
+      }
+    },
+    "val_audit": {
+      "closed_loci_skipped": 1126,
+      "deferred_loci_skipped": 3332,
+      "holdout_access": [],
+      "loci": 926,
+      "outside_loci_skipped": 1,
+      "p_lines": 619,
+      "p_words": 5325,
+      "pages": 46,
+      "split": "Validation"
+    }
+  },
+  "track1_6of6_winners": [],
+  "track1_decision": "TRACK1_NO_6OF6_GENERATOR",
+  "track2_decision": "TRACK2_CALIBRATED_FALSIFICATION",
+  "track2_pass_cells": []
+}
