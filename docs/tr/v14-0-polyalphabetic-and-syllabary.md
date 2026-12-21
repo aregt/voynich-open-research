@@ -1,7 +1,7 @@
 # V14.0 (`Exp18`) — Kalibreli 3-Konumlu Çok-Alfabeli (Polyalphabetic) ve 38–40 Birimli Hece Yazısı (Syllabary) Testi
 
 - **Dal / Tohum:** `v14.0-polyalphabetic-and-syllabary` / `tohum = 20261227` (`199` eşleşmiş-yapılı boş-model permütasyonu)
-- **Ön-Kayıt:** [H14.0-polyalphabetic-and-syllabary.md](../../hypotheses/H14.0-polyalphabetic-and-syllabary.md) (LF SHA-256: `7020298166c12dda7048a4159044599801fbce28b46690b27741ed0179471826`, Commit 1'den beri değişmedi)
+- **Ön-Kayıt:** [H14.0-polyalphabetic-and-syllabary.md](../../hypotheses/H14.0-polyalphabetic-and-syllabary.md) (LF SHA-256: `7020298166c12dda7048a4159044599801fbce28b46690b27741ed0179471826`, Commit 1'den beri değişmedi) + denetim sonrası zeyil: [H14.0-amendment-p1.md](../../hypotheses/H14.0-amendment-p1.md)
 - **Aşama 1 Dondurulmuş Paket SHA-256:** `ffb1bf1534694ecf` (tam özet: [summary.json](../../results/v14_0_poly_syllabary/summary.json))
 - **Veri Kilidi:** İki aşamalı bayt düzeyinde `Development` (`3.332` lokus, `stage1_deferred = 926`) -> görülmemiş `Validation` (`926` lokus, `stage2_deferred = 3.332`). `Prospective Hold-out` (`1.126` lokus) ve `f116v` (`1` lokus) gövdesi **hiç çözülmedi** (`holdout_access = []`).
 - **Ayrık Derlem Bölünmesi:** `[%0..%60]` dil modeli eğitimi, `[%60..%75]` kullanılmayan kalibrasyon tamponu, `[%75..%100]` görülmemiş `Exp18` pozitif kontrol dilimi (`<= 2.000` token/derlem).
@@ -33,7 +33,9 @@
 
 ---
 
-## 3. Görülmemiş `Validation` Sonuçları (Model P `0/6`, Model S `0/6`)
+## 3. Görülmemiş `Validation` Sonuçları (`0/4` Kalibreli Tıp Dili + `2` Kalibresiz Kontrol)
+
+*Kapsam notu (bkz. [H14.0-amendment-p1.md](../../hypotheses/H14.0-amendment-p1.md)):* Yalnızca 4 klasik/Orta Çağ tıp derlemi `PC-P`/`PC-S` ile kalibre edilmiştir; `tur` (`37` birim) ve `fin` (`34` birim; kusursuz çözümlemede dahi `0,1922 < 0,20` verir) kalibresiz kontrollerdir.
 
 ### Model P — 3-Konumlu Çok-Alfabeli (`PC-P` tabanı: `%41,8–%48,1` tip kurtarma, `top10 < 0,35`)
 
@@ -61,5 +63,5 @@
 
 ## 4. Bilimsel Sonuç ve Yeniden Üretim
 
-1. **`%99,95–%100,0` kalibreli güçle her iki aile de kesin yanlışlandı:** Gerçek şifrelerde `Model P` **`%99,95–%99,96`** (`3/4` derlem, `%41,8–%48,1` tip kurtarma) ve `Model S` **`%99,97–%100,0`** (`4/4` derlem, `%32,2–%48,1` tip kurtarma) başarırken, görülmemiş Voynich `Validation` verisinde her ikisi de **`8–30 kat` aşağıda** (`%0,73–%3,97` tip kurtarma, `top10 = %57,1–%98,4`) kaldı ve okunabilir tek bir cümle üretmedi.
+1. **Sınanan her iki model de kalibreli tıp derlemlerinde yanlışlandı (`0/4` kalibreli dil + `2` kalibresiz kontrol):** Gerçek şifrelerde `Model P` geçen `3/4` tıp derleminde **`%99,95–%99,96`** sembol çözümleme doğruluğu (`%41,8–%48,1` tip kurtarma; `med_deu` `%81,32` / `%17,59` ile `PC-P` eşiğinin altında kaldı), `Model S` ise hedef dil birim bölümlemesiyle `4/4` tıp derleminde **`%99,97–%100,0`** birim çözümleme doğruluğu (`%32,2–%48,1` tip kurtarma; bağımsız denetimdeki şifreli-metin bölümleme ve görülmemiş token testleri de 4 tıp dilinin eşiği geçtiğini doğruladı) elde etti. Görülmemiş Voynich `Validation` verisinde sınanan bu iki özgül model **`8–30 kat` aşağıda** (`%0,73–%3,97` tip kurtarma, `top10 = %57,1–%98,4`) kaldı ve okunabilir tek bir cümle üretmedi.
 2. **Yeniden Üretim:** `data/transcriptions/ZL3b-n.txt` sağlandıktan sonra `python -B experiments/exp18_v14_0_poly_syllabary/run.py` ve `pytest tests/test_v14_0_poly_syllabary.py`.
