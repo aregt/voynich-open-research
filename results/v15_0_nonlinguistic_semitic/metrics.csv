@@ -1,0 +1,13 @@
+track,split,model_or_cell,metric_primary,metric_secondary,axes_or_types,top10_or_zipf,p_value,p_adjusted,pass_flag
+Track1_6Axis,Validation,REAL_ZL3b_Val,0.1446,14.7,6/6,-0.8415,0.005,,True
+Track1_6Axis,Validation,N00_stateless_grille,0.0005,0.38,2/6,-1.0581,0.4,,False
+Track1_6Axis,Validation,N01_stateful_grille,0.1021,13.33,4/6,-1.0423,0.005,,False
+Track1_6Axis,Validation,N02_naibbe_lat,0.0008,12.09,2/6,-0.4503,0.365,,False
+Track1_6Axis,Validation,N03_naibbe_edge_lat,0.2084,9.85,4/6,-0.6723,0.005,,False
+Track1_6Axis,Validation,N04_productive_stateful,0.1231,13.69,5/6,-0.7611,0.005,,False
+PC_H_Semitic,PositiveControl,heb_abjad,1.0,0.3322,294,0.2742,,,True
+PC_H_Semitic,PositiveControl,ara_abjad,1.0,0.3876,364,0.2823,,,True
+Track2_Semitic,Validation,RAW:heb_abjad,0.0471,0.0124,24,0.9124,0.005,0.005,False
+Track2_Semitic,Validation,RAW:ara_abjad,0.0761,0.014,29,0.8691,0.005,0.005,False
+Track2_Semitic,Validation,BPE6:heb_abjad,0.1446,0.023,41,0.7584,0.005,0.005,False
+Track2_Semitic,Validation,BPE6:ara_abjad,0.0642,0.0157,32,0.8129,0.005,0.005,False
