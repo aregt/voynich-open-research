@@ -1,0 +1,806 @@
+{
+  "closed_loci_skipped": 1126,
+  "decisions": {
+    "H12_2a": "H12_2A_PARTIAL",
+    "H12_2b": "H12_2B_PASS",
+    "H12_2c": "H12_2C_FAIL"
+  },
+  "dev_groups": 31,
+  "dev_p_lines": 2646,
+  "experiment": "exp16_v12_2_structural_contradictions",
+  "files": {
+    "metrics.csv": "c9744ff0ecc7d362dbc8c26486cc3c3ff743f004c5b243cba805fddd798793c4"
+  },
+  "freeze_sha256": "100b5bf237deec17f4dea2d6464463ccd9664944b81a8f741fcd4ed099231e67",
+  "frozen_bpe14": {
+    "k": 14,
+    "merges": [
+      {
+        "dev_count": 6399,
+        "left": "c",
+        "merged": "ch",
+        "right": "h",
+        "step": 1
+      },
+      {
+        "dev_count": 4378,
+        "left": "d",
+        "merged": "dy",
+        "right": "y",
+        "step": 2
+      },
+      {
+        "dev_count": 4032,
+        "left": "a",
+        "merged": "ai",
+        "right": "i",
+        "step": 3
+      },
+      {
+        "dev_count": 3785,
+        "left": "o",
+        "merged": "ok",
+        "right": "k",
+        "step": 4
+      },
+      {
+        "dev_count": 3212,
+        "left": "o",
+        "merged": "ol",
+        "right": "l",
+        "step": 5
+      },
+      {
+        "dev_count": 3119,
+        "left": "e",
+        "merged": "ee",
+        "right": "e",
+        "step": 6
+      },
+      {
+        "dev_count": 2915,
+        "left": "s",
+        "merged": "sh",
+        "right": "h",
+        "step": 7
+      },
+      {
+        "dev_count": 2573,
+        "left": "i",
+        "merged": "in",
+        "right": "n",
+        "step": 8
+      },
+      {
+        "dev_count": 2537,
+        "left": "ch",
+        "merged": "che",
+        "right": "e",
+        "step": 9
+      },
+      {
+        "dev_count": 2338,
+        "left": "ai",
+        "merged": "aiin",
+        "right": "in",
+        "step": 10
+      },
+      {
+        "dev_count": 2148,
+        "left": "q",
+        "merged": "qok",
+        "right": "ok",
+        "step": 11
+      },
+      {
+        "dev_count": 2020,
+        "left": "o",
+        "merged": "ot",
+        "right": "t",
+        "step": 12
+      },
+      {
+        "dev_count": 1914,
+        "left": "a",
+        "merged": "ar",
+        "right": "r",
+        "step": 13
+      },
+      {
+        "dev_count": 1686,
+        "left": "a",
+        "merged": "al",
+        "right": "l",
+        "step": 14
+      }
+    ],
+    "sha256": "ed67076acb9072c4fbd7c24b55e3bb14737d1a72cd348a4eb88cd7a1d38db55c"
+  },
+  "frozen_r1_rules": {
+    "dev_applied_merges": 1087,
+    "rules_1_count": 6,
+    "rules_2_count": 11,
+    "sha256": "9ac1c4fe91c7a43659c9ffaae15a5691470e88ea89566ee96a2398a562ff5ad2",
+    "val_applied_merges": 276
+  },
+  "h12_2a": {
+    "decision": {
+      "green_passed": 3,
+      "green_total": 4,
+      "val_bpe14_pass": true,
+      "val_raw_pass": true,
+      "verdict": "H12_2A_PARTIAL"
+    },
+    "development": {
+      "bpe14": {
+        "H1_bits": 4.78586608369,
+        "H2_bits": 3.049897050925,
+        "mean_len": 3.084415007112,
+        "n_units": 69387,
+        "n_words": 22496,
+        "vocab_size": 53
+      },
+      "raw": {
+        "H1_bits": 3.907320474704,
+        "H2_bits": 2.041326495028,
+        "mean_len": 4.98795341394,
+        "n_units": 112209,
+        "n_words": 22496,
+        "vocab_size": 39
+      }
+    },
+    "green_controls": {
+      "all_passed": false,
+      "languages": {
+        "fi": {
+          "contradiction_pass": true,
+          "low_h2_ratios": [
+            "2.0",
+            "2.5"
+          ],
+          "min_len_at_low_h2": 12.1714,
+          "plain": {
+            "H1_bits": 3.99068365255,
+            "H2_bits": 3.231917116319,
+            "mean_len": 6.2455,
+            "n_units": 24982,
+            "n_words": 4000,
+            "vocab_size": 22
+          },
+          "plain_pass": true,
+          "verbose": {
+            "1.5": {
+              "H1_bits": 3.732482221753,
+              "H2_bits": 2.279257560203,
+              "H2_bits_max": 2.48328000292,
+              "H2_bits_min": 2.192753178816,
+              "exceeds_len_floor": true,
+              "mean_len": 9.64055,
+              "mean_len_max": 11.20775,
+              "mean_len_min": 8.774,
+              "ratio": 1.5,
+              "reaches_low_h2": false,
+              "replicates": 5
+            },
+            "2.0": {
+              "H1_bits": 3.651816035672,
+              "H2_bits": 2.187115576827,
+              "H2_bits_max": 2.302788016383,
+              "H2_bits_min": 1.98458940509,
+              "exceeds_len_floor": true,
+              "mean_len": 12.1714,
+              "mean_len_max": 14.06825,
+              "mean_len_min": 10.73925,
+              "ratio": 2.0,
+              "reaches_low_h2": true,
+              "replicates": 5
+            },
+            "2.5": {
+              "H1_bits": 3.840553301616,
+              "H2_bits": 2.115569902897,
+              "H2_bits_max": 2.178551280918,
+              "H2_bits_min": 2.079179170101,
+              "exceeds_len_floor": true,
+              "mean_len": 15.991,
+              "mean_len_max": 16.979,
+              "mean_len_min": 15.44725,
+              "ratio": 2.5,
+              "reaches_low_h2": true,
+              "replicates": 5
+            }
+          },
+          "verbose_pass": true,
+          "word_count": 4000
+        },
+        "it": {
+          "contradiction_pass": true,
+          "low_h2_ratios": [
+            "2.0",
+            "2.5"
+          ],
+          "min_len_at_low_h2": 9.4349,
+          "plain": {
+            "H1_bits": 4.053301836808,
+            "H2_bits": 3.054661053565,
+            "mean_len": 4.71775,
+            "n_units": 18871,
+            "n_words": 4000,
+            "vocab_size": 28
+          },
+          "plain_pass": true,
+          "verbose": {
+            "1.5": {
+              "H1_bits": 3.529776391345,
+              "H2_bits": 2.326847986762,
+              "H2_bits_max": 2.432154946042,
+              "H2_bits_min": 2.154670386932,
+              "exceeds_len_floor": false,
+              "mean_len": 6.7944,
+              "mean_len_max": 7.16625,
+              "mean_len_min": 6.55375,
+              "ratio": 1.5,
+              "reaches_low_h2": false,
+              "replicates": 5
+            },
+            "2.0": {
+              "H1_bits": 3.880348880693,
+              "H2_bits": 2.078666139708,
+              "H2_bits_max": 2.194071030897,
+              "H2_bits_min": 2.01067033039,
+              "exceeds_len_floor": true,
+              "mean_len": 9.4349,
+              "mean_len_max": 10.556,
+              "mean_len_min": 7.967,
+              "ratio": 2.0,
+              "reaches_low_h2": true,
+              "replicates": 5
+            },
+            "2.5": {
+              "H1_bits": 3.894351917013,
+              "H2_bits": 2.13213204839,
+              "H2_bits_max": 2.282023580672,
+              "H2_bits_min": 2.007312926722,
+              "exceeds_len_floor": true,
+              "mean_len": 11.8771,
+              "mean_len_max": 12.32975,
+              "mean_len_min": 11.4665,
+              "ratio": 2.5,
+              "reaches_low_h2": true,
+              "replicates": 5
+            }
+          },
+          "verbose_pass": true,
+          "word_count": 4000
+        },
+        "la": {
+          "contradiction_pass": true,
+          "low_h2_ratios": [
+            "2.0",
+            "2.5"
+          ],
+          "min_len_at_low_h2": 12.22375,
+          "plain": {
+            "H1_bits": 3.999675078033,
+            "H2_bits": 3.138284213363,
+            "mean_len": 5.88125,
+            "n_units": 23525,
+            "n_words": 4000,
+            "vocab_size": 23
+          },
+          "plain_pass": true,
+          "verbose": {
+            "1.5": {
+              "H1_bits": 3.559358724101,
+              "H2_bits": 2.277113006708,
+              "H2_bits_max": 2.370639689013,
+              "H2_bits_min": 2.164213936558,
+              "exceeds_len_floor": true,
+              "mean_len": 8.60625,
+              "mean_len_max": 8.89,
+              "mean_len_min": 8.36775,
+              "ratio": 1.5,
+              "reaches_low_h2": false,
+              "replicates": 5
+            },
+            "2.0": {
+              "H1_bits": 3.861795008477,
+              "H2_bits": 2.037959249139,
+              "H2_bits_max": 2.115086531916,
+              "H2_bits_min": 1.953276557161,
+              "exceeds_len_floor": true,
+              "mean_len": 12.22375,
+              "mean_len_max": 13.083,
+              "mean_len_min": 10.9765,
+              "ratio": 2.0,
+              "reaches_low_h2": true,
+              "replicates": 5
+            },
+            "2.5": {
+              "H1_bits": 3.90037100164,
+              "H2_bits": 2.120701806264,
+              "H2_bits_max": 2.231077917227,
+              "H2_bits_min": 2.014451040578,
+              "exceeds_len_floor": true,
+              "mean_len": 14.58445,
+              "mean_len_max": 15.241,
+              "mean_len_min": 13.191,
+              "ratio": 2.5,
+              "reaches_low_h2": true,
+              "replicates": 5
+            }
+          },
+          "verbose_pass": true,
+          "word_count": 4000
+        },
+        "tr": {
+          "contradiction_pass": false,
+          "low_h2_ratios": [],
+          "min_len_at_low_h2": null,
+          "plain": {
+            "H1_bits": 4.328431450594,
+            "H2_bits": 3.147876872003,
+            "mean_len": 6.74,
+            "n_units": 26960,
+            "n_words": 4000,
+            "vocab_size": 33
+          },
+          "plain_pass": true,
+          "verbose": {
+            "1.5": {
+              "H1_bits": 3.796123964941,
+              "H2_bits": 2.352396694501,
+              "H2_bits_max": 2.496379686962,
+              "H2_bits_min": 2.15784273942,
+              "exceeds_len_floor": true,
+              "mean_len": 10.757,
+              "mean_len_max": 11.5695,
+              "mean_len_min": 10.07625,
+              "ratio": 1.5,
+              "reaches_low_h2": false,
+              "replicates": 5
+            },
+            "2.0": {
+              "H1_bits": 3.888615804635,
+              "H2_bits": 2.382224807865,
+              "H2_bits_max": 2.511455030468,
+              "H2_bits_min": 2.180825260064,
+              "exceeds_len_floor": true,
+              "mean_len": 12.1392,
+              "mean_len_max": 13.0205,
+              "mean_len_min": 10.98575,
+              "ratio": 2.0,
+              "reaches_low_h2": false,
+              "replicates": 5
+            },
+            "2.5": {
+              "H1_bits": 3.919727488296,
+              "H2_bits": 2.304088256795,
+              "H2_bits_max": 2.410336442599,
+              "H2_bits_min": 2.23386512245,
+              "exceeds_len_floor": true,
+              "mean_len": 17.3862,
+              "mean_len_max": 18.2215,
+              "mean_len_min": 16.5365,
+              "ratio": 2.5,
+              "reaches_low_h2": false,
+              "replicates": 5
+            }
+          },
+          "verbose_pass": false,
+          "word_count": 4000
+        }
+      },
+      "n_passed": 3,
+      "n_total": 4
+    },
+    "validation": {
+      "bpe14": {
+        "H1_bits": 4.738055350342,
+        "H2_bits": 3.094638138053,
+        "mean_len": 3.196170452412,
+        "n_units": 17026,
+        "n_words": 5327,
+        "vocab_size": 52
+      },
+      "bpe14_threshold_pass": true,
+      "raw": {
+        "H1_bits": 3.917201315528,
+        "H2_bits": 2.151899226264,
+        "mean_len": 5.013328327389,
+        "n_units": 26706,
+        "n_words": 5327,
+        "vocab_size": 38
+      },
+      "raw_threshold_pass": true
+    }
+  },
+  "h12_2b": {
+    "primary_dev_hand2": {
+      "decision": {
+        "prefix2_beats_matched_rand": true,
+        "prefix2_p_ok": true,
+        "suffix2_beats_matched_rand": true,
+        "suffix2_p_ok": true,
+        "verdict": "H12_2B_PASS"
+      },
+      "exact_enumeration": false,
+      "label_a": "Bio-B",
+      "label_b": "Herbal-B",
+      "matched_word_rand": {
+        "prefix2": {
+          "affix_exceeds_matched_mean": true,
+          "affix_ratio": 5.361053865803,
+          "delta_ratio_affix_minus_rand": 0.848239197732,
+          "matched_k": 132,
+          "max_ratio": 5.334319377317,
+          "mean_jsd_null_bits": 0.022525706282,
+          "mean_jsd_obs_bits": 0.101652422284,
+          "mean_p_perm": 0.001,
+          "mean_ratio": 4.512814668071,
+          "min_ratio": 3.898337506224,
+          "n_partitions": 25,
+          "n_partitions_beaten": 25,
+          "sd_ratio": 0.416998670502,
+          "z_affix_vs_rand_partitions": 2.034153242529
+        },
+        "suffix2": {
+          "affix_exceeds_matched_mean": true,
+          "affix_ratio": 4.755339952799,
+          "delta_ratio_affix_minus_rand": 0.171043004593,
+          "matched_k": 113,
+          "max_ratio": 5.718242468612,
+          "mean_jsd_null_bits": 0.019458634601,
+          "mean_jsd_obs_bits": 0.089169840356,
+          "mean_p_perm": 0.001,
+          "mean_ratio": 4.584296948206,
+          "min_ratio": 3.60138069262,
+          "n_partitions": 25,
+          "n_partitions_beaten": 18,
+          "sd_ratio": 0.431481658153,
+          "z_affix_vs_rand_partitions": 0.396408517862
+        }
+      },
+      "n_pages_a": 15,
+      "n_pages_b": 12,
+      "n_perms": 999,
+      "p_min_combinatorial": 0.001,
+      "p_min_symmetric_jsd": 0.001,
+      "stratum_id": "dev_h2",
+      "tokens_a": 4709,
+      "tokens_b": 1387,
+      "views": {
+        "prefix2": {
+          "jsd_null_max_bits": 0.05955913027,
+          "jsd_null_mean_bits": 0.02704737081,
+          "jsd_null_sd_bits": 0.005742090313,
+          "jsd_obs_bits": 0.145002411839,
+          "n_ge": 0,
+          "n_perms": 999,
+          "p_perm": 0.001,
+          "ratio": 5.361053865803,
+          "vocab_size": 132
+        },
+        "stem": {
+          "jsd_null_max_bits": 0.198477480991,
+          "jsd_null_mean_bits": 0.154976289638,
+          "jsd_null_sd_bits": 0.007289745397,
+          "jsd_obs_bits": 0.318824789935,
+          "n_ge": 0,
+          "n_perms": 999,
+          "p_perm": 0.001,
+          "ratio": 2.057248826123,
+          "vocab_size": 903
+        },
+        "suffix2": {
+          "jsd_null_max_bits": 0.041967167793,
+          "jsd_null_mean_bits": 0.021480989701,
+          "jsd_null_sd_bits": 0.003371907838,
+          "jsd_obs_bits": 0.102149408551,
+          "n_ge": 0,
+          "n_perms": 999,
+          "p_perm": 0.001,
+          "ratio": 4.755339952799,
+          "vocab_size": 113
+        },
+        "word": {
+          "jsd_null_max_bits": 0.313419242854,
+          "jsd_null_mean_bits": 0.256104161637,
+          "jsd_null_sd_bits": 0.009350709861,
+          "jsd_obs_bits": 0.467871790331,
+          "n_ge": 0,
+          "n_perms": 999,
+          "p_perm": 0.001,
+          "ratio": 1.826880857154,
+          "vocab_size": 1510
+        }
+      },
+      "word_vocab_size": 1510
+    },
+    "secondary_val_currier_b": {
+      "exact_enumeration": true,
+      "hand_confounded": true,
+      "hands_a": [
+        "2"
+      ],
+      "hands_b": [
+        "3"
+      ],
+      "label_a": "Herbal-B",
+      "label_b": "Pharma-Recipes-B",
+      "matched_word_rand": {
+        "prefix2": {
+          "affix_exceeds_matched_mean": false,
+          "affix_ratio": 1.909049668661,
+          "delta_ratio_affix_minus_rand": -0.312750757726,
+          "matched_k": 110,
+          "max_ratio": 2.618897177403,
+          "mean_jsd_null_bits": 0.050714621911,
+          "mean_jsd_obs_bits": 0.11289914329,
+          "mean_p_perm": 0.028571428571,
+          "mean_ratio": 2.221800426387,
+          "min_ratio": 1.89215353425,
+          "n_partitions": 25,
+          "n_partitions_beaten": 1,
+          "sd_ratio": 0.198449184602,
+          "z_affix_vs_rand_partitions": -1.57597401246
+        },
+        "suffix2": {
+          "affix_exceeds_matched_mean": false,
+          "affix_ratio": 1.896493495603,
+          "delta_ratio_affix_minus_rand": -0.318509333058,
+          "matched_k": 87,
+          "max_ratio": 2.582360250729,
+          "mean_jsd_null_bits": 0.040387112237,
+          "mean_jsd_obs_bits": 0.089338267013,
+          "mean_p_perm": 0.028571428571,
+          "mean_ratio": 2.215002828662,
+          "min_ratio": 1.709887693648,
+          "n_partitions": 25,
+          "n_partitions_beaten": 1,
+          "sd_ratio": 0.215149985609,
+          "z_affix_vs_rand_partitions": -1.480406016096
+        }
+      },
+      "n_pages_a": 4,
+      "n_pages_b": 4,
+      "n_perms": 70,
+      "note": "Secondary out-of-sample control: exact C(8,4)=70 enumeration yields combinatorial p_min=1/70=0.0143 (symmetric JSD p_min=2/70=0.0286 > 0.01), and Herbal-B ($H=2) vs. Pharma-Recipes-B ($H=3) is fully confounded with Davis scribe hand.",
+      "p_min_combinatorial": 0.014285714286,
+      "p_min_symmetric_jsd": 0.028571428571,
+      "stratum_id": "val_currier_b",
+      "tokens_a": 396,
+      "tokens_b": 1614,
+      "views": {
+        "prefix2": {
+          "jsd_null_max_bits": 0.129548684959,
+          "jsd_null_mean_bits": 0.067860300906,
+          "jsd_null_sd_bits": 0.016480246543,
+          "jsd_obs_bits": 0.129548684959,
+          "n_ge": 2,
+          "n_perms": 70,
+          "p_perm": 0.028571428571,
+          "ratio": 1.909049668661,
+          "vocab_size": 110
+        },
+        "stem": {
+          "jsd_null_max_bits": 0.427719974328,
+          "jsd_null_mean_bits": 0.335519300481,
+          "jsd_null_sd_bits": 0.02151803097,
+          "jsd_obs_bits": 0.427719974328,
+          "n_ge": 2,
+          "n_perms": 70,
+          "p_perm": 0.028571428571,
+          "ratio": 1.274799910811,
+          "vocab_size": 627
+        },
+        "suffix2": {
+          "jsd_null_max_bits": 0.108614144689,
+          "jsd_null_mean_bits": 0.057271034644,
+          "jsd_null_sd_bits": 0.012852360747,
+          "jsd_obs_bits": 0.108614144689,
+          "n_ge": 2,
+          "n_perms": 70,
+          "p_perm": 0.028571428571,
+          "ratio": 1.896493495603,
+          "vocab_size": 87
+        },
+        "word": {
+          "jsd_null_max_bits": 0.634145718745,
+          "jsd_null_mean_bits": 0.521522895853,
+          "jsd_null_sd_bits": 0.02759319227,
+          "jsd_obs_bits": 0.634145718745,
+          "n_ge": 2,
+          "n_perms": 70,
+          "p_perm": 0.028571428571,
+          "ratio": 1.215949910901,
+          "vocab_size": 1009
+        }
+      },
+      "word_vocab_size": 1009
+    }
+  },
+  "h12_2c": {
+    "decision": {
+      "all_green_below_val": true,
+      "green_fixed_8_mean_ratio": 0.218038227024,
+      "green_fixed_8_passed": 3,
+      "green_total": 4,
+      "green_val_template_passed": 3,
+      "val_r0_no_suppression": false,
+      "val_r1_no_suppression": false,
+      "verdict": "H12_2C_FAIL"
+    },
+    "development": {
+      "R0_raw": {
+        "draws": 199,
+        "n_lines": 2646,
+        "n_pairs": 19850,
+        "n_tokens": 22496,
+        "obs_hits": 204,
+        "p_suppress": 0.55,
+        "rep_exp": 0.010223156083,
+        "rep_exp_sd": 0.000628801352,
+        "rep_obs": 0.010277078086,
+        "suppression_ratio": 1.005274496694
+      },
+      "R1_merge": {
+        "draws": 199,
+        "n_lines": 2646,
+        "n_pairs": 18763,
+        "n_tokens": 21409,
+        "obs_hits": 191,
+        "p_suppress": 0.645,
+        "rep_exp": 0.009932677832,
+        "rep_exp_sd": 0.000664595543,
+        "rep_obs": 0.010179608805,
+        "suppression_ratio": 1.024860463235
+      }
+    },
+    "green_controls": {
+      "fixed_8": {
+        "fi": {
+          "draws": 199,
+          "n_lines": 500,
+          "n_pairs": 3500,
+          "n_tokens": 4000,
+          "obs_hits": 15,
+          "p_suppress": 0.115,
+          "rep_exp": 0.005590811199,
+          "rep_exp_sd": 0.000964604281,
+          "rep_obs": 0.004285714286,
+          "suppression_ratio": 0.76656394453
+        },
+        "it": {
+          "draws": 199,
+          "n_lines": 500,
+          "n_pairs": 3500,
+          "n_tokens": 4000,
+          "obs_hits": 3,
+          "p_suppress": 0.005,
+          "rep_exp": 0.008117731515,
+          "rep_exp_sd": 0.001305872289,
+          "rep_obs": 0.000857142857,
+          "suppression_ratio": 0.105588963566
+        },
+        "la": {
+          "draws": 199,
+          "n_lines": 500,
+          "n_pairs": 3500,
+          "n_tokens": 4000,
+          "obs_hits": 0,
+          "p_suppress": 0.005,
+          "rep_exp": 0.003231873654,
+          "rep_exp_sd": 0.000763170868,
+          "rep_obs": 0.0,
+          "suppression_ratio": 0.0
+        },
+        "tr": {
+          "draws": 199,
+          "n_lines": 500,
+          "n_pairs": 3500,
+          "n_tokens": 4000,
+          "obs_hits": 0,
+          "p_suppress": 0.005,
+          "rep_exp": 0.007349605169,
+          "rep_exp_sd": 0.001176243754,
+          "rep_obs": 0.0,
+          "suppression_ratio": 0.0
+        }
+      },
+      "fixed_8_mean_ratio": 0.218038227024,
+      "fixed_8_passed": 3,
+      "val_template": {
+        "fi": {
+          "draws": 199,
+          "n_lines": 490,
+          "n_pairs": 3510,
+          "n_tokens": 4000,
+          "obs_hits": 16,
+          "p_suppress": 0.04,
+          "rep_exp": 0.00635943249,
+          "rep_exp_sd": 0.001127198234,
+          "rep_obs": 0.004558404558,
+          "suppression_ratio": 0.71679423683
+        },
+        "it": {
+          "draws": 199,
+          "n_lines": 490,
+          "n_pairs": 3510,
+          "n_tokens": 4000,
+          "obs_hits": 3,
+          "p_suppress": 0.005,
+          "rep_exp": 0.007610703088,
+          "rep_exp_sd": 0.001284474859,
+          "rep_obs": 0.000854700855,
+          "suppression_ratio": 0.11230248307
+        },
+        "la": {
+          "draws": 199,
+          "n_lines": 490,
+          "n_pairs": 3510,
+          "n_tokens": 4000,
+          "obs_hits": 0,
+          "p_suppress": 0.005,
+          "rep_exp": 0.002737333391,
+          "rep_exp_sd": 0.000806690957,
+          "rep_obs": 0.0,
+          "suppression_ratio": 0.0
+        },
+        "tr": {
+          "draws": 199,
+          "n_lines": 490,
+          "n_pairs": 3510,
+          "n_tokens": 4000,
+          "obs_hits": 0,
+          "p_suppress": 0.005,
+          "rep_exp": 0.007526235164,
+          "rep_exp_sd": 0.001257006897,
+          "rep_obs": 0.0,
+          "suppression_ratio": 0.0
+        }
+      },
+      "val_template_mean_ratio": 0.207274179975,
+      "val_template_passed": 3
+    },
+    "validation": {
+      "R0_raw": {
+        "draws": 199,
+        "n_lines": 622,
+        "n_pairs": 4705,
+        "n_tokens": 5327,
+        "obs_hits": 26,
+        "p_suppress": 0.125,
+        "rep_exp": 0.006907011145,
+        "rep_exp_sd": 0.001138541301,
+        "rep_obs": 0.005526036132,
+        "suppression_ratio": 0.800061852482
+      },
+      "R1_merge": {
+        "draws": 199,
+        "n_lines": 622,
+        "n_pairs": 4429,
+        "n_tokens": 5051,
+        "obs_hits": 24,
+        "p_suppress": 0.14,
+        "rep_exp": 0.006649867082,
+        "rep_exp_sd": 0.000997850453,
+        "rep_obs": 0.005418830436,
+        "suppression_ratio": 0.814878007166
+      }
+    }
+  },
+  "holdout_access": [],
+  "outside_loci_skipped": 1,
+  "protocol_file": "hypotheses/H12.2-structural-contradictions.md",
+  "protocol_sha256": "c5a9eb288d0fcb48e9557c43d13e47334d681498328e5e677792f29d1d137d1a",
+  "seed": 20261226,
+  "sources": {
+    "ZL3b": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "green_corpora": "73e482f484b2090b425907d025f1b4637936a63f7029d81663e1ac8d9d69de08",
+    "split_locked": "fe165b54e2d78581cb1ded2d8fdc8b8a687480995d8b995daff0e719a4da86b2"
+  },
+  "stage1_deferred_loci": 926,
+  "stage2_deferred_loci": 3332,
+  "val_groups": 10,
+  "val_p_lines": 622
+}
